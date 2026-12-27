@@ -472,33 +472,19 @@ with open('input/Taisho-K-translations.csv', newline='') as csvfile:
     with open('derived/t_to_trans.json', 'w', encoding='utf-8') as f:
         json.dump(res, f, ensure_ascii=False, indent=4)
 
-with open('input/Derge-Taisho.csv', newline='') as csvfile:
-    tkreader = csv.reader(csvfile)
-    next(tkreader, None) # skip first line
-    for row in tkreader:
-        if len(row) < 2 or (len(row) > 2 and len(row[2]) > 0) or not row[0] or not row[1]:
+# Derge-Taisho-final.csv: Derge-Taisho.csv reviewed against Dharmamitra's mitra-parallel (see mitra-compare/)
+with open('input/Derge-Taisho-final.csv', newline='') as csvfile:
+    for row in csv.DictReader(csvfile):
+        if row['type'] != 'approved':
             continue
-        D = normalize_D_id(row[0])
-        tlist = row[1].split(',')
-        tlistnorm = []
-        group = None
-        for t in tlist:
-            if not t:
-                continue
-            tnorm = normalize_taisho_id(t)
-            tlistnorm.append(tnorm)
-            if tnorm in T_TO_D:
-                print("warning: %s appears several times in T_TO_D" % tnorm)
-            T_TO_D[tnorm] = D
-            if tnorm in T_TO_GROUP:
-                if group is not None and T_TO_GROUP[tnorm] != group:
-                    print("warning: %s appears in incoherent groups (different groups for the same D)" % tnorm)
-                group = T_TO_GROUP[tnorm]
-            elif group is not None:
-                print("warning: %s appears in incoherent groups (some T not in the main group)" % tnorm)
-        if group and set(GROUP_TO_T[group]) != set(tlistnorm):
-            print("warning: %s appears in incoherent groups (missing Ts)" % tnorm)
-        D_TO_T[D] = tlistnorm
+        tlistnorm = [normalize_taisho_id(t) for t in row['T'].split(',') if t]
+        for D in row['D'].split(','):
+            D = normalize_D_id(D)
+            for tnorm in tlistnorm:
+                if tnorm in T_TO_D and T_TO_D[tnorm] != D:
+                    print("warning: %s appears several times in T_TO_D" % tnorm)
+                T_TO_D[tnorm] = D
+            D_TO_T.setdefault(D, []).extend(t for t in tlistnorm if t not in D_TO_T.get(D, []))
 
 with open('input/derge-rkts.csv', newline='') as csvfile:
     tkreader = csv.reader(csvfile)

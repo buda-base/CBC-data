@@ -37,3 +37,10 @@ D_ref	T_ref	verdict	reason	source
 901	1098	approved	D901=D682 (rKTs K676), approved for D682	dharmamitra_new
 682	1092(1)	approved	D682=D901 (rKTs K676), approved for D901	other
 1059a	999	approved	D1059a=D558 (rKTs K553), approved for D558	other
+3836	1654	approved	T1654 contains both Nāgārjuna's verses (D3836, the BDRC list's 1654a) and their commentary (D3837, 1654b): part of	other
+614	1138	drop	the catalog has T1138A and T1138B	other
+614	1138a	approved	T1138 (CBETA 1138a/b, 金剛祕密善門陀羅尼(呪)經, 善門 = Sumukha) matches D614 (reviewed)	other
+614	1138b	approved	T1138 (CBETA 1138a/b, 金剛祕密善門陀羅尼(呪)經, 善門 = Sumukha) matches D614 (reviewed)	other
+915	1138	drop	the catalog has T1138A and T1138B	other
+915	1138a	approved	T1138 (CBETA 1138a/b, 金剛祕密善門陀羅尼(呪)經, 善門 = Sumukha) matches D915 (reviewed)	other
+915	1138b	approved	T1138 (CBETA 1138a/b, 金剛祕密善門陀羅尼(呪)經, 善門 = Sumukha) matches D915 (reviewed)	other

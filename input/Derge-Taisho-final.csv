@@ -397,7 +397,7 @@ D,T,type,source,evidence
 "610,927",1402,approved,dharmamitra_new,mitra alignment + Dharmamitra
 612,943,approved,other,BDRC list + Dharmamitra
 "613,989","1075,1076,1077",rejected,other,"excluded in the BDRC notes, nothing confirms it"
-614,"1137,1138,1139,1140",approved,other,"reviewed: Bodhiruci's 護命法門神呪經 is the Sumukhadhāraṇī; 48%/49% aligned with matching dhāraṇī strings and the ""recite at dawn"" formula.; reviewed: Faxian's 延壽妙門陀羅尼經 is the Sumukhadhāraṇī (bodhimaṇḍa, Vajraketu/Vajragarbha/Vajrapāṇi, Vajrapāṇi's request for protection); unmined by mitra.; reviewed: T1138 (a/b, 金剛祕密善門陀羅尼(呪)經; 善門 = Sumukha) has the same bodhi-tree frame, Vajrapāṇi's request and dhāraṇī sequence as D614.; reviewed: 善法方便陀羅尼經 is the Sumukhadhāraṇī: bodhi-tree setting, Vajraketu/Vajragarbha/Maitreya, Vajrapāṇi requests a protective dhāraṇī, matching D614's opening."
+614,"1137,1138a,1138b,1139,1140",approved,other,"reviewed: Bodhiruci's 護命法門神呪經 is the Sumukhadhāraṇī; 48%/49% aligned with matching dhāraṇī strings and the ""recite at dawn"" formula.; reviewed: Faxian's 延壽妙門陀羅尼經 is the Sumukhadhāraṇī (bodhimaṇḍa, Vajraketu/Vajragarbha/Vajrapāṇi, Vajrapāṇi's request for protection); unmined by mitra.; reviewed: T1138 (CBETA 1138a/b, 金剛祕密善門陀羅尼(呪)經, 善門 = Sumukha) matches D614 (reviewed); reviewed: 善法方便陀羅尼經 is the Sumukhadhāraṇī: bodhi-tree setting, Vajraketu/Vajragarbha/Maitreya, Vajrapāṇi requests a protective dhāraṇī, matching D614's opening."
 617,77,rejected,dharmamitra_new,"reviewed: D617 is set in Rājagṛha with a deva visiting a monk on the Tapodā bank (the MA 165 / MN 133 sūtra), whereas T77 is the Lomasakaṅgiya sūtra (MN 134); they share only the bhadrakarātra verses."
 "617,974",26(165),rejected,other,"excluded in the BDRC notes, nothing confirms it"
 "619,1008",1324,approved,other,mitra alignment + Dharmamitra + BDRC list
@@ -498,7 +498,7 @@ D,T,type,source,evidence
 906,"901,901(14)",rejected,other,"excluded in the BDRC notes, nothing confirms it"
 907,1377,approved,other,"reviewed: T1377 寶帶陀羅尼 is the Mekhalā dhāraṇī (寶帶 = mekhalā): Rāhula is freed from fear, and the four great rākṣasīs and others add their vidyās, as in D907; 25%/25% aligned, mostly in the dhāraṇī sections."
 914,"1009,1011,1012,1013,1014,1015,1016,1017,1018",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D914 is the same Anantamukhanirhāra-dhāraṇī as D525 (same text file, Indic title anantamukha...), and T1011 is a Chinese translation of it.; reviewed: T1013 (Guṇabhadra, transliterated title Anantamukhanirhāra) translates the same dhāraṇī-sūtra as D914 (= D525).; reviewed: T1015 (transliterated title Anantamukhanirhāra-dhāraṇī) is a Chinese version of D914 (= D525; 20%/22% aligned for D525).; reviewed: T1018 出生無邊門陀羅尼經 aligns 53%/34% with D914 (= D525): same Anantamukhanirhāra-dhāraṇī."
-915,"1137,1138,1139,1140",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1137 is a version of the Sumukha (善門) dhāraṇī: it opens under the bodhi tree with Śāriputra, like T1138, and belongs to the T1137-1140 group whose T1139 aligns with D915 (108 beads).; reviewed: T1138 (CBETA 1138a/b, 金剛祕密善門陀羅尼經) has 善門 = Sumukha in the title, with Vajrapāṇi requesting the dhāraṇī, which matches D915 'phags pa sgo bzang po'i gzungs.; reviewed: T1140 (Faxian, 延壽妙門陀羅尼經) is the late Chinese version of the Sumukha dhāraṇī: the bodhimaṇḍa setting, Vajrapāṇi, the same group as T1139, which aligns with D915."
+915,"1137,1138a,1138b,1139,1140",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1137 is a version of the Sumukha (善門) dhāraṇī: it opens under the bodhi tree with Śāriputra, like T1138, and belongs to the T1137-1140 group whose T1139 aligns with D915 (108 beads).; reviewed: T1138 (CBETA 1138a/b, 金剛祕密善門陀羅尼(呪)經, 善門 = Sumukha) matches D915 (reviewed); reviewed: T1140 (Faxian, 延壽妙門陀羅尼經) is the late Chinese version of the Sumukha dhāraṇī: the bodhimaṇḍa setting, Vajrapāṇi, the same group as T1139, which aligns with D915."
 916,1360,approved,other,"reviewed: T1360 (Xuanzang 六門陀羅尼經, Śuddhāvāsa heaven) is the Ṣaṇmukhī-dhāraṇī = D916 (same text as D141/D526)."
 917,1047,approved,other,Dharmamitra (checked) + BDRC notes
 923,943,approved,other,Dharmamitra (checked) + BDRC notes
@@ -563,7 +563,8 @@ D,T,type,source,evidence
 3833,1576,approved,other,mitra alignment + Dharmamitra + BDRC list
 3834,1572,approved,other,BDRC list + Dharmamitra
 3835,1572,approved,other,mitra alignment + Dharmamitra + BDRC list
-3836,"1651,1652,1653,1654",rejected,other,"Dharmamitra keeps them as separate related versions; reviewed: D3836 is Nāgārjuna's 7-verse Pratītyasamutpādahṛdayakārikā (counterpart T1654); T1652 is Ullaṅgha's different treatise 緣生論 (從一生於三…).; reviewed: T1653 is Amoghavajra's version of Ullaṅgha's 緣生論, a different work from Nāgārjuna's Pratītyasamutpādahṛdayakārikā D3836."
+3836,1654,approved,other,"reviewed: T1654 contains both Nāgārjuna's verses (D3836, the BDRC list's 1654a) and their commentary (D3837, 1654b): part of"
+3836,"1651,1652,1653",rejected,other,"Dharmamitra keeps them as separate related versions; reviewed: D3836 is Nāgārjuna's 7-verse Pratītyasamutpādahṛdayakārikā (counterpart T1654); T1652 is Ullaṅgha's different treatise 緣生論 (從一生於三…).; reviewed: T1653 is Amoghavajra's version of Ullaṅgha's 緣生論, a different work from Nāgārjuna's Pratītyasamutpādahṛdayakārikā D3836."
 3837,1651,approved,dharmamitra_new,mitra alignment + Dharmamitra
 3837,1654,approved,other,BDRC list + Dharmamitra
 3840,1574,approved,other,BDRC list + Dharmamitra
