@@ -1,0 +1,67 @@
+D_ref	T_ref	verdict	reason
+901	1092	rejected	T1092 is the 30-juan Amoghapāśakalparāja; D901 (Amoghapāśahṛdaya) only corresponds to its first chapter (all 56 aligned beads are in juan 1, Chinese coverage 1%), so the whole-text pair is wrong (keep 1092(1)).
+901	1092(1)	approved	Chapter 1 of T1092 (母陀羅尼真言序品, Potalaka setting, 20 benefits list) is the Amoghapāśahṛdaya; all alignments fall in juan 1.
+901	1093	approved	Both are the Amoghapāśahṛdaya (Potalaka, Avalokiteśvara's hṛdaya, 20 benefits + 8 dharmas); similar size (5057 syll / 5028 chars), 34%/33% aligned in order.
+901	1094	approved	Xuanzang's 不空羂索神呪心經 is the same Amoghapāśahṛdaya (same Potalaka frame and benefit lists), similar size, 34%/34% aligned.
+901	1095	approved	Bodhiruci's 不空羂索呪心經 is the same Amoghapāśahṛdaya, aligned 30%/24% in order including the homage/dhāraṇī section.
+901	1099	approved	Dānapāla's 聖觀自在菩薩不空王祕密心陀羅尼經 is the same Amoghapāśahṛdaya (title line aligns to the Indic title, 91 kalpas, benefit lists), 35%/28% aligned.
+858	1029	approved	T1029 (colophon title 摩尼羅亶經) is an abridged Agrapradīpa: Buddha 最勝燈王 of the 眾花 world sends two bodhisattvas with a dhāraṇī to Śākyamuni, exactly D858's frame (me tog mtha' yas, sgron ma mchog).
+858	1351	approved	Zhi Qian's 持句神呪經 is the Agrapradīpa: world 無量華 (me tog mtha' yas), buddha 鄧尊王, two bodhisattvas bring the dhāraṇī, 77-koṭi-buddha formula, Maitreya's dhāraṇī.
+858	1352	approved	陀隣尼鉢經 is the Agrapradīpa: world 華積, buddha 最上天王, two envoy bodhisattvas, dhāraṇī taught by 77 koṭis of buddhas, Maitreya adds one.
+858	1353	approved	Jñānagupta's 東方最勝燈王陀羅尼經 is the Agrapradīpadhāraṇī (最勝燈 = sgron ma mchog), same frame as D858 (unmined by mitra; colophon note lists it with the other translations).
+858	1354	approved	東方最勝燈王如來經 is the Agrapradīpa; aligned passages include the world me tog mtha' yas, the envoy bodhisattvas and the 77-koṭi-buddhas dhāraṇī formula.
+614	1137	approved	善法方便陀羅尼經 is the Sumukhadhāraṇī: bodhi-tree setting, Vajraketu/Vajragarbha/Maitreya, Vajrapāṇi requests a protective dhāraṇī, matching D614's opening.
+614	1138	approved	T1138 (a/b, 金剛祕密善門陀羅尼(呪)經; 善門 = Sumukha) has the same bodhi-tree frame, Vajrapāṇi's request and dhāraṇī sequence as D614.
+614	1139	approved	Bodhiruci's 護命法門神呪經 is the Sumukhadhāraṇī; 48%/49% aligned with matching dhāraṇī strings and the "recite at dawn" formula.
+614	1140	approved	Faxian's 延壽妙門陀羅尼經 is the Sumukhadhāraṇī (bodhimaṇḍa, Vajraketu/Vajragarbha/Vajrapāṇi, Vajrapāṇi's request for protection); unmined by mitra.
+231	489	approved	Dharmarakṣa's 除蓋障菩薩所問經 is the Ratnamegha (colophon: 亦名寶雲), 90%/88% aligned; Dharmamitra's "related version" is too cautious.
+231	659	approved	大乘寶雲經 is the Ratnamegha (Gayāśīrṣa, Sarvanīvaraṇaviṣkambhin), 73%/71% aligned throughout.
+231	660	approved	寶雨經 is the Ratnamegha (Gayāśīrṣa, 止一切蓋 = Sarvanīvaraṇaviṣkambhin), 93%/92% aligned.
+271	428	approved	Dharmarakṣa's 八陽神呪經 is the Aṣṭabuddhaka: addressed to Śāriputra, 8 eastern buddhas at 1-8 Ganges distances, first land 不可勝 = gzhan gyis mi thub pa, second buddha 月英幢王 ≈ dbang po'i tog gi rgyal mtshan gyi rgyal po (Rājagṛha setting differs).
+271	429	rejected	八部佛名經 is a different eight-buddha text: Vaiśālī, householder's son 善作 and Śakra as interlocutors, buddhas without Ganges distances and with different names; only the theme is shared.
+271	431	approved	Jñānagupta's 八佛名號經 is the Aṣṭabuddhaka (Śrāvastī, Śāriputra, 1-8 Ganges distances), 36%/54% aligned including the verses.
+507	1022	approved	T1022 (both CBETA variants a/b) is Amoghavajra's Sarvatathāgatādhiṣṭhānahṛdayaguhyadhātukaraṇḍa (寶篋印陀羅尼經), aligned 86%/79% (a) and 80%/47% (b).
+507	1022a	approved	Same Karaṇḍamudrā dhāraṇī sūtra: title line aligns to the Indic title, 86%/79% aligned; Dharmamitra's "related version" is too cautious.
+507	1022b	approved	T1022b is the other edition of Amoghavajra's same translation (寶篋印陀羅尼經), 80% of the Tibetan aligned; the lower Chinese coverage is due to editorial notes.
+694	1069	approved	Amoghavajra's 十一面觀自在菩薩心密言念誦儀軌經 juan 1 is the Ekādaśamukha sūtra (百蓮花眼 buddha, 10 benefits + 4 merits, offering mantras, 11-faced image ritual); juans 2-3 add ritual material.
+694	1070	approved	Yaśogupta's 十一面觀世音神呪經 is the Ekādaśamukha; 106 beads cover the whole Tibetan text up to the image/stūpa ritual, 55% of the Chinese.
+694	901(812)	approved	The part of T901 juan 4 starting at p. 812 is its 十一面觀世音神呪經 section; all 30 alignments fall there, so the chapter-notation pair matches.
+886	1357	approved	師子奮迅菩薩所問經 is the Puṣpakūṭa: Anavatapta nāga palace, 500 monks + 1000 bodhisattvas, Siṃhavikrīḍita as interlocutor (seng ge rnam par rtse ba), same as D886.
+886	1358	approved	花聚陀羅尼呪經 (花聚 = Puṣpakūṭa) has the same Anavatapta setting and Siṃhavikrīḍita interlocutor as D886.
+886	1359	approved	Dānapāla's 花積樓閣陀羅尼經 (Puṣpakūṭa) has the same Anavatapta setting and Siṃhavikrīḍita interlocutor as D886.
+251	772	approved	大乘四法經 is the Caturdharmaka: Śrāvastī, four things never to be given up even at the cost of life (bodhicitta, kalyāṇamitra, kṣānti-sauratya, araṇya), closing lion verse, identical to D251.
+251	773	approved	菩薩修行四法經 (also Divākara) has the same four dharmas in the same order with the closing lion verse, so it is a second rendering of the same Caturdharmaka (T771 is the unrelated 四品學法經).
+3844	1620	rejected	T1620 (Dignāga's 解捲論) is verses + autocommentary (論曰), i.e. the Hastavāla(prakaraṇa)vṛtti that mitra aligns with D3845/D3849; D3844 is only the 6 kārikās.
+3844	1621	rejected	T1621 (掌中論, 頌曰 + 論曰) is verses + autocommentary, matching D3845/D3849 (vṛtti) not D3844, which is the kārikās alone.
+4205	1619	rejected	T1619 (無相思塵論) contains Dignāga's autocommentary and aligns with D4206 (Ālambanaparīkṣāvṛtti); D4205 is only the verses.
+4205	1624	rejected	T1624 (觀所緣緣論) is the verses + vṛtti and aligns with D4206; D4205 is the bare kārikās.
+503	449	rejected	D503 is the Saptatathāgata (seven buddhas') sūtra while T449 is the single-buddha Bhaiṣajyaguru sūtra; T449 = D504, and D503's Chinese counterpart is T451 (D503 has only 31% coverage, the Bhaiṣajyaguru section).
+503	450	rejected	Xuanzang's T450 is the single-buddha Bhaiṣajyaguru sūtra (= D504); it covers only the Bhaiṣajyaguru section of the seven-buddha D503 (30% coverage).
+590	976	approved	Both are the Sitātapatrā aparājitā dhāraṇī-sūtra (Trāyastriṃśa Sudharmā hall, same homage lists and dhāraṇī); about 50% aligned, the rest being transliterated dhāraṇī; recensional differences only.
+590	977	approved	真智's 大白傘蓋總持陀羅尼經 is the same Sitātapatrā dhāraṇī-sūtra (Sudharmā setting, same epithets and benefits), 53%/52% aligned.
+7a	1435	rejected	T1435 is the Sarvāstivāda Daśabhāṇavāravinaya (十誦律), a different school's Vinaya from the Mūlasarvāstivāda Uttaragrantha; only 2%/0% aligned on a stock list.
+7a	1452	approved	Yijing's Mūlasarvāstivāda Nidāna & Mātṛkā (根本說一切有部尼陀那目得迦) correspond to the Uttaragrantha, 78% of D7a / 59% of T1452 aligned in sequence.
+949	1416	approved	T1416 (金剛摧碎陀羅尼 = Vajravidāraṇā) gives D949's dhāraṇī alone (namaś caṇḍavajrapāṇaye mahāyakṣasenāpataye ... oṃ truṭa); it is a dhāraṇī-only rendering of the same text.
+949	1417	approved	Shaluoba's 壞相金剛陀羅尼經 is the Vajravidāraṇā (Vajrapāṇi's mantra + bathing verses for the king), aligned with score 1.0 on the verses.
+1061	1245	approved	Fatian's 毘沙門天王經 calls itself the 阿吒曩胝經 and follows D1061's Āṭānāṭīya structure (Vaiśravaṇa at night, praise verses, four kings, yakṣas' mounts, mantra series); it is an abridged translation.
+147	397(1)	approved	The first section of T397 (瓔珞品 + 陀羅尼自在王品, juans 1-4) is the Tathāgatamahākaruṇānirdeśa: 71% of D147 aligned, all inside juans 1-4; Dharmamitra rejected it against the whole T397.
+1801	1663	approved	菩提心觀釋 is Nāgārjuna's prose Bodhicittavivaraṇa, 83%/76% aligned in sequence; Dharmamitra's rejection is wrong.
+2532	1190	rejected	D2532 is Mañjuśrīmitra's Nāmasaṃgītivṛtti (commentary), while T1190 is the root Nāmasaṃgīti (= D360); the alignments are the commentary's lemmas.
+312	1048	approved	Fatian's 大護明大陀羅尼經 is the Vaiśālīpraveśa: Buddha goes with Ānanda to Vaiśālī's Āmrapālī grove, Ānanda recites "visarata" ×4 at the threshold, same dhāraṇī.
+335	785	approved	得道梯橙錫杖經 is the Khakkhara sūtra (98% of D335 aligned); the lower Chinese coverage is due to the appended 持錫杖法 rules.
+352	21	approved	Zhi Qian's 梵網六十二見經 is the Brahmajāla sūtra (62 views, named 梵網 at the end), a different recension of the same Āgama sūtra as D352 (Mūlasarvāstivāda); T1(21) is a further parallel.
+3816	1510	approved	金剛般若論 (Asaṅga, Dharmagupta's translation; T1510a/b) is the Vajracchedikā saptārthaṭīkā, 94%/96% aligned.
+4017	1723	approved	D4017 says it is "translated from Chinese" (rgya las bsgyur ba) and is an abridged translation of Kuiji's 法華玄贊 (55% of the Tibetan aligned over juans 1-8, incl. the three-gotra and 經「…至…」 lemma style), so the Indic attribution to Sa'i rtsa lag is spurious.
+4065	1590	rejected	D4065 is Vinītadeva's Viṃśatikāṭīkā (a subcommentary); T1590 is Vasubandhu's Viṃśatikā itself (= D4056/4057).
+4156	192	approved	Both are Aśvaghoṣa's Buddhacarita (colophon: rta dbyangs), 90%/93% aligned; Dharmamitra's "related version" is too cautious.
+4383	1662	rejected	D4383 is only the praṇidhāna of the Bodhicaryāvatāra (ch. 10), which occurs in juan 4 of T1662; the whole T1662 corresponds to D3871, as the curator note suspected.
+489	220(10)	approved	T220(10) (般若理趣分) is the Adhyardhaśatikā Prajñāpāramitānaya: Vajrapāṇi, the series of 般若理趣 sections, and the "kill beings of the three realms yet not fall" passage, all as in D489 (=D17).
+564	1256	approved	摩利支天陀羅尼呪經 is the Mārīcī dhāraṇī: Śrāvastī, Mārīcī goes before sun and moon, cannot be seen or seized, "knowing her name I too…" formula and protective dhāraṇī, same as D564.
+593	976	approved	D593 (Sitātapatrā aparājitā dhāraṇī) and T976 are the same Sitātapatrā dhāraṇī-sūtra; the title line, homage list and epithets are aligned (48%/38%); recensional differences only.
+657	991	approved	大雲輪請雨經 is the rain-making chapter of the Mahāmegha (nāga palace, cloud-buddha names, cloud dhāraṇīs) that D657 contains (colophon: chapter 64 "char dbab pa rlung gi dkyil 'khor gyi le'u"), aligned 24%/43% in sequence.
+664	1165	approved	施護's 聖持世陀羅尼經 is the Vasudhārā kalpa: same mudrās (flower, incense, lamp, bali), the painting with Avalokiteśvara and Vajrapāṇi, field-sowing, harvest, and granary rites with two potbellied figures, in the same order as D664.
+691	1058	rejected	D691 (translated from Chinese) is a compilation: its first part translates T1060 (80% aligned) and its second part T1058 (95% of T1058 aligned, 48% of D691), so T1058 is only part of D691, not the same work.
+770	1283	approved	寶藏神大明曼拏羅儀軌經 is the Jambhalajalendrayathālabdhakalpa: Laṅkā, the Buddha descends from the sky to a tree, an assembly of yakṣa/asura/nāga/rākṣasa (Kilikila) kings, Jambhala's mantras and mudrās; the Chinese is abridged.
+807	893	approved	蘇悉地羯囉經 (T893a/b/c) is the Susiddhikara (Kuṇḍalī asks Vajrapāṇi), 89%/82% aligned.
+877	1127	approved	Fatian's 普賢菩薩陀羅尼經 is the same text up to the end of the dhāraṇī and its merits (samādhi, buddhas stroking his head, same dhāraṇī, same benefits, ending "soon enter Samantabhadra's ground"), but it lacks D877's 108-name hymn.
+95	190	rejected	T190 佛本行集經 is the Abhiniṣkramaṇasūtra (a Dharmaguptaka-related biography in 60 juans), a different work from the Lalitavistara (only 3%/1% aligned); D95's parallels are T186/T187.

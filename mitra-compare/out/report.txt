@@ -1,0 +1,36 @@
+## csv_imported: 564 claims in 323 rows
+claims: confirmed 344, weak 77, suspicious 3, unconfirmed 18, untestable 122
+rows (best claim): confirmed 229, weak 38, suspicious 1, unconfirmed 3, untestable 52
+claim relation: [('equivalent', 243), ('containment', 67), ('partial_overlap', 51), ('near_equivalent', 34), ('shared_passages', 26)]
+
+## csv_noted: 550 claims in 234 rows
+claims: confirmed 176, weak 91, suspicious 0, unconfirmed 17, untestable 266
+rows (best claim): confirmed 106, weak 35, suspicious 0, unconfirmed 0, untestable 93
+claim relation: [('equivalent', 101), ('partial_overlap', 68), ('near_equivalent', 55), ('shared_passages', 22), ('containment', 20), ('unknown', 8)]
+
+## csv_note_candidate: 74 claims in 54 rows
+claims: confirmed 23, weak 7, suspicious 1, unconfirmed 6, untestable 37
+rows (best claim): confirmed 21, weak 6, suspicious 1, unconfirmed 4, untestable 22
+claim relation: [('containment', 16), ('equivalent', 5), ('shared_passages', 4), ('partial_overlap', 3), ('near_equivalent', 2)]
+
+## taisho_k_translations: 30 claims in 28 rows
+claims: confirmed 23, weak 1, suspicious 0, unconfirmed 0, untestable 6
+rows (best claim): confirmed 21, weak 1, suspicious 0, unconfirmed 0, untestable 6
+claim relation: [('equivalent', 13), ('containment', 5), ('near_equivalent', 5), ('partial_overlap', 1), ('unknown', 1)]
+
+noted/candidate claims confirmed by mitra: 199 (noted_confirmed.tsv)
+missing strong pairs: 179 total; by relation [('containment', 118), ('near_equivalent', 32), ('equivalent', 29)]
+work-level missing (equivalent/near): 61; by kind [('D_in_csv_new_T', 25), ('new_D', 18), ('T_claimed_for_other_D', 13), ('other_translation_of_claimed_group', 4), ('duplicate_D_claimed', 1)]; by collection [('K', 36), ('T', 25)]
+
+## cross-check: dharmamitra status x our mitra relation
+status	equivalent	near_equivalent	containment	partial_overlap	shared_passages	none
+not the same work (rejected on checking)	3	7	3	3	7	50
+partial (one is part of, or contains, the oth	0	0	7	5	1	17
+related version (catalogue says same work; ke	25	6	16	6	3	29
+same work	335	73	11	74	29	187
+shares passages (parallel mining)	2	15	144	28	1	4
+our work-level pairs not in dharmamitra table: 31
+dharmamitra "not the same work" that are imported BDRC claims: 23
+  of which our verdict: Counter({'untestable': 17, 'confirmed': 2, 'weak': 2, 'unconfirmed': 1, 'suspicious': 1})
+dharmamitra "same work" absent from BDRC csv: 69; our relation [('none', 27), ('equivalent', 22), ('near_equivalent', 9), ('containment', 4), ('shared_passages', 3), ('partial_overlap', 2), ('unknown', 2)]
+our work-level missing also in dharmamitra as same/partial/related: 32 of 61

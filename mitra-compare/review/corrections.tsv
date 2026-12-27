@@ -1,0 +1,39 @@
+D_ref	T_ref	verdict	reason	source
+85	310(42)	approved	D85 aligns only with assembly 42 of T310 (175 lines, juan 111); the BDRC list had D85/D86 swapped	dharmamitra_new
+86	310(41)	approved	D86 aligns only with assembly 41 of T310 (73 lines, juan 111); the BDRC list had D85/D86 swapped	dharmamitra_new
+86	348	approved	T348 lists the eight dharmas of the Maitreya eight-dharma text = D86 (Dharmamitra note); the BDRC list had D85/D86 swapped	dharmamitra_new
+682	1098	approved	short Amoghapasahrdaya ritual, counterpart of D682 rather than D686 (review)	dharmamitra_new
+4066	1613	unclear	T1613 is usually identified as Sthiramati's Pancaskandhaka commentary (= D4066) but only 21%/52% aligned and Dharmamitra rejected it	other
+86	310(42)	rejected	D86 aligns with assembly 41, not 42 (73 vs 1 lines); assembly 42 is D85	other
+8	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+9	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+10	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+12	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+14	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+16	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+17	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+24	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+90	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+489	220	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+438	1108	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+644	1168	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+882	1168	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+506	1005	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+885	1005	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+507	1022	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+883	1022	drop	Dharmamitra cites the whole Taisho number, the BDRC list already has the more precise reference	dharmamitra_new
+539	1411	unclear	D539 (A-G) is a set of short offering mantras and its duplicate D774=D1074 is rejected by Dharmamitra; T1411 is the Padmanetra dhāraṇī	other
+17	244	approved	T244 juan 1 opens with the Adhyardhaśatikā (D17=D489), the rest is the Paramādya: part of	other
+489	244	approved	T244 juan 1 opens with the Adhyardhaśatikā (D17=D489), the rest is the Paramādya: part of	other
+691	1058	approved	95% of T1058 is contained in D691=D897 (same file), which also translates T1060: part of	other
+897	1058	approved	95% of T1058 is contained in D691=D897 (same file), which also translates T1060: part of	other
+699	1038	approved	D699=D904, reviewed under D904 (same Samantabhadra dhāraṇī)	other
+506	1007	unclear	D506=D885: Dharmamitra says same work, but T1007 is a frameless ritual manual with the same dhāraṇīs and no sentence alignment	other
+885	1007	unclear	D506=D885: Dharmamitra says same work, but T1007 is a frameless ritual manual with the same dhāraṇīs and no sentence alignment	other
+513	1346	approved	D513=D856 (rKTs K512), approved for D856	dharmamitra_new
+513	1347	approved	D513=D856 (rKTs K512), approved for D856	dharmamitra_new
+896	1181	approved	D896=D550 (rKTs K548), approved for D550	dharmamitra_new
+896	1182	approved	D896=D550 (rKTs K548), approved for D550	dharmamitra_new
+901	1098	approved	D901=D682 (rKTs K676), approved for D682	dharmamitra_new
+682	1092(1)	approved	D682=D901 (rKTs K676), approved for D901	other
+1059a	999	approved	D1059a=D558 (rKTs K553), approved for D558	other

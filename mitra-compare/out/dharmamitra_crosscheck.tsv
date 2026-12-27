@@ -1,0 +1,1104 @@
+Toh	Taisho	D	T	dm_status	dm_sources	dm_bdrc_agrees	our_relation	cov_bo	cov_zh	in_bdrc_csv	bdrc_verdict	dm_note
+1	41	D1	T41	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.003	0.675	False		
+1	715	D1	T715	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.002	0.901	False		
+1	1048	D1	T1048	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.002	0.686	False		
+1	1428	D1	T1428	not the same work (rejected on checking)	DharmaNexus vetting		shared_passages	0.006	0.004	False		not the same work (toh:D0001)
+1	1444	D1	T1444	same work			partial_overlap	0.032	0.578	True	weak	
+1	1446	D1	T1446	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.009	0.897	True	confirmed	
+1	1447	D1	T1447	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.016	0.793	True	confirmed	
+1	1449	D1	T1449	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		containment	0.003	0.725	False		
+1	1450	D1	T1450	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.193	0.835	True	confirmed	
+2	1422b	D2	T1422b	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.614	0.712	False		
+2	1436	D2	T1436	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.776	0.787	False		
+2	1454	D2	T1454	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus parallel mining; DharmaNexus vetting	yes	equivalent	0.936	0.979	True	confirmed	curated target of a detached file
+2	1455	D2	T1455	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		partial_overlap	0.575	0.502	False		
+2	1460	D2	T1460	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.709	0.763	False		
+3	505	D3	T505	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.002	0.94	False		
+3	1442	D3	T1442	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.038	0.052	True	weak	Both Mūlasarvāstivāda Bhikṣu-vibhaṅga (Tib. opening vinayavibhaṅga, Jinamitra/Klu'i rgyal mtshan; T1442 Yijing 50 juan)
+4	1426	D4	T1426	not the same work (rejected on checking)	DharmaNexus vetting		shared_passages	0.045	0.071	False		not the same work (toh:D0004)
+4	1429	D4	T1429	not the same work (rejected on checking)	DharmaNexus vetting		shared_passages	0.043	0.078	False		not the same work (toh:D0004)
+4	1430	D4	T1430	not the same work (rejected on checking)	DharmaNexus vetting		shared_passages	0.073	0.115	False		not the same work (toh:D0004)
+4	1436	D4	T1436	not the same work (rejected on checking)	DharmaNexus vetting		shared_passages	0.157	0.225	False		not the same work (toh:D0004)
+4	1437	D4	T1437	not the same work (rejected on checking)	DharmaNexus vetting		partial_overlap	0.567	0.53	False		not the same work (toh:D0004)
+4	1454	D4	T1454	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		near_equivalent	0.533	0.667	False		not the same work (toh:D0004)
+4	1455	D4	T1455	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.782	0.778	True	confirmed	
+5	1443	D5	T1443	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.005	0.003	True	weak	Bhikṣuṇīvinayavibhaṅga = Mūlasarvāstivāda bhikṣuṇī vinaya, Yijing; same MSV text
+6	110	D6	T110	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.002	0.908	False		
+6	549	D6	T549	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.028	0.928	False		
+6	780	D6	T780	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.003	0.808	False		
+6	781	D6	T781	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.003	0.768	False		
+6	1451	D6	T1451	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	equivalent	0.787	0.837	True	confirmed	
+7	1435	D7	T1435	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 7 Vinayottaragrantha is Mulasarvastivada (Upali questions, 'dul ba gzhung bla ma); T1435 Shisong lu is the complete Sarvastivada Vinaya of another school
+8	220	D8	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Toh 8 Śatasāhasrikā = first assembly (juan 1-400) of T220, a 16-assembly compilation
+8	221	D8	T221	not the same work (rejected on checking)	DharmaNexus vetting		shared_passages	0.001	0.003	False		not the same work (toh:D0008)
+8	222	D8	T222	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0008)
+8	223	D8	T223	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0008)
+8	1509	D8	T1509	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0008)
+9	220	D9	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Pañcaviṃśatisāhasrikā = T220 second assembly (fasc. 401-478) of Xuanzang's compilation
+9	221	D9	T221	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	unconfirmed	Both Pancavimsatisahasrika (Tib. title pany+tsa bing sha ti sA ha sri kA; T221 Fangguang bore jing, Moksala 291)
+9	222	D9	T222	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.002	0.029	True	weak	T222 Guangzan jing (Dharmarakṣa, 10 juan, 118k chars) is an incomplete translation covering only the opening chapters of the Pañcaviṃśati (Toh 9, 1.33M chars)
+9	223	D9	T223	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.002	0.009	True	weak	Kumārajīva's 摩訶般若波羅蜜經 = Pañcaviṃśatisāhasrikā (different recension)
+10	220	D10	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Toh 10 Astadasasahasrika corresponds to one assembly (third assembly) of the 600-juan T220
+12	220	D12	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Aṣṭasāhasrikā = 4th assembly of T220 (juan 538-555)
+12	224	D12	T224	same work	BDRC	yes	none			True	untestable	
+12	225	D12	T225	same work	BDRC	yes	none			True	untestable	
+12	226	D12	T226	same work	BDRC	yes	none			True	untestable	
+12	227	D12	T227	same work	BDRC	yes	none			True	unconfirmed	
+12	228	D12	T228	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.88	0.901	True	confirmed	
+13	229	D13	T229	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.99	0.97	True	confirmed	
+14	220	D14	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Suvikrāntavikrāmiparipṛcchā = T220 16th assembly (fasc. 593-600)
+14	220a	D14	T220a	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+14	220o	D14	T220o	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.753	0.628	True	confirmed	
+14	231	D14	T231	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+15	260	D15	T260	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	partial_overlap	0.488	0.419	True	weak	
+16	220	D16	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Toh 16 Vajracchedika = T220 ninth assembly (Nengduan jingang fen)
+16	220h	D16	T220h	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.977	0.926	True	confirmed	
+16	235	D16	T235	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.973	0.977	True	confirmed	
+16	236	D16	T236	same work	BDRC	yes	none			False		
+16	236a	D16	T236a	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.977	0.964	True	confirmed	
+16	236b	D16	T236b	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.95	0.962	True	confirmed	
+16	237	D16	T237	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.961	0.95	True	confirmed	
+16	238	D16	T238	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.983	0.978	True	confirmed	
+16	239	D16	T239	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.972	0.985	True	confirmed	
+17	220	D17	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Adhyardhaśatikā (naya) = 10th assembly of T220 (般若理趣分, juan 578)
+17	240	D17	T240	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.404	0.921	True	confirmed	
+17	241	D17	T241	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.395	0.836	True	confirmed	
+17	242	D17	T242	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.355	0.742	True	confirmed	
+17	243	D17	T243	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.359	0.807	True	confirmed	
+17	244	D17	T244	not the same work (rejected on checking)	BDRC; DharmaNexus vetting	yes	none			True	unconfirmed	not the same work (toh:D0017)
+18	248	D18	T248	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Prajñāpāramitā in 50 lines/verses; Dānapāla's 五十頌聖般若 matches title and scope
+19	249	D19	T249	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)	yes	none			True	unconfirmed	
+21	250	D21	T250	same work	BDRC	yes	none			True	untestable	
+21	251	D21	T251	same work	BDRC	yes	none			True	untestable	
+21	252	D21	T252	same work	BDRC	yes	none			True	untestable	
+21	253	D21	T253	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.441	0.949	True	confirmed	
+21	254	D21	T254	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.474	1.0	True	confirmed	
+21	255	D21	T255	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.472	0.993	True	confirmed	
+21	256	D21	T256	same work	BDRC	yes	none			True	untestable	
+21	257	D21	T257	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.466	0.989	True	confirmed	
+22	258	D22	T258	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	near_equivalent	0.498	0.964	True	confirmed	
+24	220	D24	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Toh 24 Saptasatika = T220 seventh assembly (Manshushili fen)
+24	220f	D24	T220f	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		near_equivalent	0.399	0.784	True	confirmed	
+24	232	D24	T232	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.44	0.9	True	confirmed	
+24	233	D24	T233	same work	BDRC	yes	shared_passages	0.099	0.239	True	weak	
+24	310	D24	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.441	0.01	True	weak	
+25	230	D25	T230	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Both: opening verses (mother of past/future buddhas), list of 108 names (sarvajñatā, tathatā, emptinesses...), same dhāraṇī oṃ prajñe prajñe mahāprajñe ... tiṣṭha tiṣṭha kampa kampa cala cala ... āgaccha bhagavati mā vilamba svāhā
+31	109	D31	T109	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Dharmacakrapravartana; An Shigao's 轉法輪經 is an early recension of the same sutta
+31	110	D31	T110	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	suspicious	Both Dharmacakrapravartana at Varanasi to the five monks, four truths in three turnings/twelve aspects (lan gsum ... rnam pa bcu gnyis = 三轉十二相), Kaundinya obtains dharma eye
+33	1244	D33	T1244	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 33 is the Āṭānāṭiya translated from Pali (Ānandaśrī/Nyi ma rgyal mtshan); T1244 (Amoghavajra) is a Vaiśravaṇa heart-mantra and mudrā ritual, not the Āṭānāṭiya
+33	1245	D33	T1245	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	both Vaiśravaṇa at night reciting the Āṭānāṭīya protection (T1245 names 阿吒曩胝經); Toh 33 is the Pali-based recension
+34	19	D34	T19	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	unconfirmed	Mahasamaya-sutra (Tib. ma hA sa ma ya sU tra, from Pali) and T19 Da sanmore jing (Mahasamaja) both the great assembly of devas at Kapilavastu
+36	138	D36	T138	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 36 (from Pali, Mettānisaṃsa: 11 benefits of maitrī at Śrāvastī) matches only the second of the two short sūtras in T138 (11 benefits of 慈心解脫 at Śrāvastī); the first is on 11 recollections of the Tathāgata
+39	597	D39	T597	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Nandopananda-nāgarāja-damana; Zhi Qian's 龍王兄弟經 is the same story
+44	278	D44	T278	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.029	0.037	True	weak	Buddhavatamsaka (Tib. 45 ch.) and T278 60-juan Huayan jing (Buddhabhadra)
+44	279	D44	T279	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.112	0.13	True	weak	Buddhāvataṃsaka; T279 Śikṣānanda 80-juan version is the closest Chinese recension of the Tibetan
+44	287	D44	T287	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.07	0.946	True	confirmed	
+44	295	D44	T295	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.006	0.968	True	confirmed	
+44	296	D44	T296	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.001	0.97	True		
+44	298	D44	T298	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.004	1.0	False		
+45	310	D45	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.85	0.022	True	confirmed	
+45	311	D45	T311	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.931	0.931	True	confirmed	
+45	330	D45	T330	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0045)
+45	331	D45	T331	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0045)
+46	310	D46	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.835	0.029	True	confirmed	
+47	310	D47	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.796	0.049	True	confirmed	
+47	312	D47	T312	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.926	0.908	True	confirmed	
+48	310	D48	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.802	0.013	True	confirmed	
+49	310	D49	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.695	0.012	True	confirmed	
+49	360	D49	T360	same work	BDRC	yes	partial_overlap	0.44	0.285	True	weak	
+49	361	D49	T361	same work	BDRC	yes	shared_passages	0.082	0.044	True	weak	
+49	362	D49	T362	same work	BDRC	yes	none			True	untestable	
+49	363	D49	T363	same work	BDRC	yes	partial_overlap	0.528	0.551	True	weak	
+49	364	D49	T364	same work	BDRC	yes	none			True	untestable	
+50	310	D50	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.778	0.015	True	confirmed	
+50	313	D50	T313	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.727	0.867	True	confirmed	
+51	310	D51	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.911	0.035	True	confirmed	
+52	310	D52	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.888	0.011	True	confirmed	
+53	310	D53	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.944	0.011	True	confirmed	
+53	314	D53	T314	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.97	0.98	True	confirmed	
+54	310	D54	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.957	0.005	True	confirmed	
+54	315	D54	T315	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Ratnakūṭa 10 Samantamukhaparivarta; T315a/b 普門品經 (Dharmarakṣa) has same frame: bodhisattva Vimalagarbha/離垢藏 from buddha Kusumita/普華
+55	310	D55	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.94	0.033	True	confirmed	
+56	310	D56	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.882	0.163	True	confirmed	
+56	316	D56	T316	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.937	0.928	True	confirmed	
+57	310	D57	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.984	0.016	True	confirmed	
+57	1451	D57	T1451	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.846	0.044	False		
+58	310	D58	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.915	0.006	True	confirmed	
+58	317	D58	T317	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 58 (Ratnakuta ch.14, Nanda in the womb) and T317 Baotai jing: Nanda with 500 monks, 38 weeks of embryonic development (zhag bdun phrag sum cu rtsa brgyad)
+59	310	D59	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.975	0.021	True	confirmed	
+59	318	D59	T318	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.626	0.827	True	confirmed	
+59	319	D59	T319	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.911	0.911	True	confirmed	
+60	310	D60	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.931	0.105	True	confirmed	
+60	320	D60	T320	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.007	0.009	True	weak	Pitāputrasamāgama (Ratnakūṭa 16); T320 父子合集經 is the Song separate translation
+60	577	D60	T577	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.006	0.507	False		
+61	310	D61	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.989	0.032	True	confirmed	
+62	170	D62	T170	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		near_equivalent	0.454	0.859	False		
+62	310	D62	T310	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	containment	0.974	0.019	True	confirmed	
+62	321	D62	T321	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.891	0.896	True	confirmed	
+62	371	D62	T371	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0062)
+62	372	D62	T372	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0062)
+63	310	D63	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.924	0.012	True	confirmed	
+63	322	D63	T322	same work	BDRC	yes	partial_overlap	0.29	0.406	True	weak	
+63	323	D63	T323	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.56	0.66	True	confirmed	
+64	310	D64	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.995	0.008	True	confirmed	
+65	310	D65	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.744	0.007	True	confirmed	
+65	324	D65	T324	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.831	0.886	True	confirmed	
+66	310	D66	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.776	0.011	True	confirmed	
+66	591	D66	T591	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.396	0.934	False		
+67	310	D67	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.979	0.02	True	confirmed	
+68	310	D68	T310	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	containment	0.961	0.008	True	confirmed	
+68	325	D68	T325	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.972	0.966	True	confirmed	
+68	326	D68	T326	not the same work (rejected on checking)	BDRC; DharmaNexus vetting	yes	containment	0.089	0.885	True	confirmed	not the same work (toh:D0068)
+69	310	D69	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.821	0.01	True	confirmed	
+69	327	D69	T327	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.893	0.855	True	confirmed	
+70	310	D70	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.952	0.012	True	confirmed	
+71	310	D71	T310	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	unconfirmed	Suratapariprcchā = T310 assembly 27 (善順菩薩會)
+71	328	D71	T328	same work	BDRC	yes	none			True	untestable	
+71	329	D71	T329	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.903	0.842	True	confirmed	
+72	310	D72	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.929	0.004	True	confirmed	
+72	330	D72	T330	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Viradattagrhapatipariprccha (Ratnakuta 28) and T330 Pusa xiuxing jing aka 威施長者問觀身行經 (householder Viradatta)
+72	331	D72	T331	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	equivalent	0.815	0.813	True	confirmed	Tib. Ratnakūṭa 28 Vīradattagṛhapatiparipṛcchā; T331 無畏授所問 (Dānapāla); mined coverage 0.85/0.77
+73	310	D73	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.781	0.004	True	confirmed	
+73	332	D73	T332	same work	BDRC	yes	none			True	untestable	
+73	333	D73	T333	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.804	0.854	True	confirmed	
+74	310	D74	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.96	0.003	True	confirmed	
+74	334	D74	T334	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.845	0.844	True	confirmed	
+74	335	D74	T335	same work	BDRC	yes	partial_overlap	0.402	0.374	True	weak	
+74	336	D74	T336	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.966	0.985	True	confirmed	
+75	310	D75	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.946	0.001	True	confirmed	
+76	310	D76	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.763	0.006	True	confirmed	
+76	337	D76	T337	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.701	0.655	True	confirmed	
+77	310	D77	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.93	0.011	True	confirmed	
+77	338	D77	T338	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.845	0.845	True	confirmed	
+77	339	D77	T339	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.981	0.969	True	confirmed	
+78	310	D78	T310	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	containment	0.969	0.002	True	confirmed	Guṇaratnasaṃkusumitaparipṛcchā = T310 assembly 34 (功德寶華敷菩薩會)
+79	310	D79	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.672	0.006	True	confirmed	
+79	340	D79	T340	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.975	0.972	True	confirmed	
+80	310	D80	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.731	0.024	True	confirmed	
+80	341	D80	T341	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	equivalent	0.786	0.771	True	confirmed	
+80	342	D80	T342	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Susthitamatidevaputrapariprccha (Ratnakuta 36) and T342 Ruhuan sanmei jing (Dharmaraksa) are the same sutra
+81	310	D81	T310	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.35	0.001	True	weak	"Toh 81 = Ratnakūṭa chapter 37 Siṃhaparipṛcchā (Tib. heading ""le'u sum cu rtsa bdun pa""), = T310 assembly 37 (阿闍世王子會)"
+81	343	D81	T343	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Ratnakūṭa 37 Siṃhaparipṛcchā: prince of Ajātaśatru questions Buddha on Gṛdhrakūṭa; T343 太子刷護 same frame
+81	344	D81	T344	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Simhapariprccha (Ratnakuta 37, 60 slokas) and T344 Taizi hexiu jing (prince's questions) are versions of the same sutra
+82	310	D82	T310	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	containment	0.973	0.02	True	confirmed	"Toh 82 = Ratnakūṭa chapter 38 Jñānottarabodhisattvaparipṛcchā (Tib. heading ""le'u sum cu rtsa brgyad pa"") = T310 assembly 38 大乘方便會"
+82	345	D82	T345	same work	BDRC	yes	none			True	unconfirmed	
+82	346	D82	T346	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.792	0.846	True	confirmed	
+83	310	D83	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.877	0.012	True	confirmed	
+83	347	D83	T347	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.966	0.969	True	confirmed	
+84	310	D84	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.987	0.005	True	confirmed	
+85	310	D85	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.595	0.003	True	weak	
+85	348	D85	T348	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	T348 lists the eight dharmas (內性清淨...智慧成就) of 'byams pas chos brgyad zhus pa' = Toh 86 (Ratnakūṭa 42); Toh 85 is the longer Maitreyaparipṛcchā (Ratnakūṭa 41)
+85	349	D85	T349	same work	DharmaNexus parallel mining		equivalent	0.759	0.879	False		
+86	310	D86	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.91	0.002	True	confirmed	
+86	349	D86	T349	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	suspicious	Toh 86 is the eight-dharma text (byams pas chos brgyad zhus pa, bodhisattva with eight dharmas is irreversible), = T310(41)/T348; T349 Benyuan jing (original vow, four things) matches Toh 85 (chos bzhi ... ngan song spong, sdig pa'i grogs)
+87	310	D87	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.778	0.011	True	confirmed	
+87	350	D87	T350	same work	BDRC	yes	none			True	untestable	
+87	351	D87	T351	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.743	0.906	True	confirmed	
+87	352	D87	T352	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.845	0.879	True	confirmed	
+87	659	D87	T659	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.73	0.151	False		
+88	310	D88	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.887	0.013	True	confirmed	
+89	310	D89	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.89	0.004	True	confirmed	
+90	220	D90	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Saptaśatikā = 7th assembly of T220 (ZH_T07_0220f, mined coverage 0.77/0.76)
+90	220f	D90	T220f	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		near_equivalent	0.392	0.758	True		
+90	232	D90	T232	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.471	0.947	True		
+90	233	D90	T233	same work	BDRC	yes	shared_passages	0.088	0.183	True		
+90	310	D90	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.459	0.01	True		
+91	310	D91	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.909	0.022	True	confirmed	
+91	397	D91	T397	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.82	0.024	False		
+92	310	D92	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.976	0.009	True	confirmed	
+92	353	D92	T353	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.985	0.968	True	confirmed	
+93	310	D93	T310	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.852	0.009	True	confirmed	
+93	354	D93	T354	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.886	0.87	True	confirmed	
+94	425	D94	T425	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.118	0.327	True	weak	Bhadrakalpika; Dharmarakṣa's 賢劫經
+95	186	D95	T186	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	partial_overlap	0.359	0.515	True	weak	
+95	187	D95	T187	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	near_equivalent	0.574	0.615	True	confirmed	
+95	190	D95	T190	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		shared_passages	0.026	0.011	False		
+96	817	D96	T817	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.949	0.973	True	confirmed	
+96	818	D96	T818	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.906	0.94	True	confirmed	
+97	589	D97	T589	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.964	0.952	True	confirmed	
+98	1375	D98	T1375	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	containment	0.142	0.825	True	confirmed	
+100	357	D100	T357	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.916	0.946	True	confirmed	
+100	358	D100	T358	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)	yes	none			True	untestable	
+100	359	D100	T359	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.969	0.972	True	confirmed	
+101	657	D101	T657	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.315	0.299	True	weak	Kusalamulasamparigraha and T657 Huashou jing, which gives alternative title 攝諸善根經
+102	423	D102	T423	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.945	0.94	True	confirmed	
+102	424	D102	T424	same work	BDRC	yes	equivalent	0.774	0.769	True	confirmed	
+103	484	D103	T484	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.9	0.901	True	confirmed	
+104	289	D104	T289	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Tathāgatānāṃ buddhakṣetraguṇoktadharmaparyāya; T289 顯無邊佛土功德經 (Xuanzang)
+104	290	D104	T290	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Buddhakṣetraguṇokta (comparison of buddha-fields); Fatian's 較量一切佛剎功德經
+105	486	D105	T486	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Mandalastaka: bodhisattva seng ge'i rgyal po bkod pa (Simhavyuharaja) asks; T486 Shizi zhuangyan wang pusa qingwen jing (Nadi) same interlocutor at Grdhrakuta
+106	675	D106	T675	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		equivalent	0.881	0.885	True		
+106	676	D106	T676	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		equivalent	0.969	0.966	True		
+106	677	D106	T677	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.161	0.876	True		
+106	678	D106	T678	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.188	0.982	True		
+106	679	D106	T679	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.12	0.986	True		
+107	670	D107	T670	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.654	0.924	True	confirmed	
+107	671	D107	T671	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.929	0.907	True	confirmed	
+107	672	D107	T672	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.913	0.963	True	confirmed	
+108	670	D108	T670	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.879	0.868	True	confirmed	
+108	671	D108	T671	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.861	0.564	True	confirmed	
+108	672	D108	T672	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.924	0.631	True	confirmed	
+109	464	D109	T464	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.657	0.63	True	confirmed	
+109	465	D109	T465	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.77	0.756	True	confirmed	
+109	466	D109	T466	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.765	0.759	True	confirmed	
+109	467	D109	T467	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.9	0.95	True	confirmed	
+110	681	D110	T681	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.924	0.98	True	confirmed	
+110	682	D110	T682	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.929	0.965	True	confirmed	
+111	380	D111	T380	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.894	0.886	True	confirmed	
+112	157	D112	T157	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.857	0.821	True	confirmed	
+112	158	D112	T158	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.905	0.867	True	confirmed	
+113	262	D113	T262	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.916	0.936	True	confirmed	
+113	263	D113	T263	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.799	0.82	True	confirmed	
+113	264	D113	T264	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.96	0.964	True	confirmed	
+114	1374	D114	T1374	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.783	0.813	True	confirmed	
+115	366	D115	T366	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.95	0.849	True	confirmed	
+115	367	D115	T367	same work	BDRC	yes	equivalent	0.67	0.627	True	confirmed	
+115	2827	D115	T2827	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+116	1050	D116	T1050	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.868	0.966	True	confirmed	
+117	461	D117	T461	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.968	0.971	True	confirmed	
+117	462	D117	T462	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.859	0.857	True	confirmed	
+118	355	D118	T355	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.877	0.914	True	confirmed	
+118	356	D118	T356	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Same frame: Mañjuśrī comes at night to the Buddha's door on Gṛdhrakūṭa while the Buddha is in the Ratnakoṭi (寶積) samādhi, is called in; T356 ends naming the text 寶積
+119	374	D119	T374	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.949	0.986	True	confirmed	
+119	375	D119	T375	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.95	0.987	True	confirmed	
+119	376	D119	T376	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	unconfirmed	Toh 119 is translated from Chinese (Wang Phab zhun, colophon: rgya nag nas bsgyur) = Dharmakṣema long version T374/T375; T376 (Faxian, 6 fasc.) corresponds only to its first part
+119	377	D119	T377	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.045	0.931	False		
+119	390	D119	T390	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 119 is the large Mahaparinirvanasutra translated from Chinese (= T374, 18003 segs); T390 Fozhi niepan ji fazhu jing is a 1-juan prophecy of the Dharma's duration
+120	374	D120	T374	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	containment	0.812	0.201	True	confirmed	"Toh 120 (from Sanskrit, Jinamitra/Jñānagarbha/Devacandra, 3900 ślokas, ends with the ""questions of the assembly"" chapter) corresponds only to the first part (juan 1-10) of the 40-juan T374"
+120	375	D120	T375	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	containment	0.805	0.2	True	confirmed	Toh 120 is the Sanskrit-based translation (Jinamitra, Jñānagarbha, Devacandra) = short recension T376; T375 is the long southern version containing it
+120	376	D120	T376	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.893	0.925	True	confirmed	
+120	390	D120	T390	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 120 Mahayana Mahaparinirvana (Jinamitra et al., 3900 slokas, = T376/T374 first part); T390 is a short prophecy text
+121	374	D121	T374	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 121 is a short sūtra (62 segs) at Kuśinagara in which the Buddha predicts to Ānanda the decline of the teaching century by century; T374 is the Mahāyāna Mahāparinirvāṇa
+121	375	D121	T375	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 121 is a 2-folio prophecy to Ānanda of the decline of the teaching by centuries after the parinirvāṇa (Kamalagupta/Rin chen bzang po), not the Mahāyāna Mahāparinirvāṇa
+121	376	D121	T376	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 121 (Kamalagupta/Rin chen bzang po, 62 segs) is a short prophecy at Kusinagara to Ananda on the Dharma per hundred years after the nirvana, King Asoka in the first century, = T390 (我涅槃後第一百年 ... 阿輸迦); T376 Faxian's 6-juan Mahayana Da banniyuan jing parallels Toh 120
+121	390	D121	T390	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Both: Buddha at Kuśinagara, Śāla grove, before nirvāṇa tells Ānanda how the dharma will fare in each of the ten centuries after his nirvāṇa (Tib. lo brgya phrag dang po..., Chin. 第十百年); Tib. Kamalagupta/Rin chen bzang po, T390 Xuanzang
+123	653	D123	T653	same work	DharmaNexus parallel mining		equivalent	0.962	0.961	True		
+127	639	D127	T639	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.823	0.903	True	confirmed	
+127	640	D127	T640	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.034	0.88	False		
+127	641	D127	T641	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+129	648	D129	T648	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.19	0.572	True	weak	
+130	371	D130	T371	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	equivalent	0.825	0.988	True	confirmed	Māyopamasamādhi; 觀世音菩薩授記經 (Dharmodgata) is its Chinese translation
+130	372	D130	T372	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	equivalent	0.829	0.926	True	confirmed	Mayopamasamadhi and T372 Ruhuan sanmodi wuliangyin famen jing: both set at Varanasi, Rsipatana deer park
+131	631	D131	T631	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0131)
+131	632	D131	T632	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.892	0.96	True	confirmed	
+131	633	D131	T633	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.913	0.966	True	confirmed	
+131	634	D131	T634	same work	BDRC	yes	partial_overlap	0.432	0.416	True	weak	
+132	642	D132	T642	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.849	0.967	True	confirmed	
+133	414	D133	T414	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0133)
+133	415	D133	T415	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0133)
+133	416	D133	T416	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.582	0.626	True	confirmed	
+133	417	D133	T417	same work	BDRC	yes	none			True	untestable	
+133	418	D133	T418	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.57	0.694	True	confirmed	
+133	419	D133	T419	same work	BDRC	yes	none			True	untestable	
+134	381	D134	T381	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.756	0.756	True	confirmed	
+134	382	D134	T382	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.989	0.977	True	confirmed	
+135	273	D135	T273	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.902	0.878	True	confirmed	
+136	378	D136	T378	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.735	0.55	True	confirmed	
+136	379	D136	T379	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.948	0.96	True	confirmed	
+138	397	D138	T397	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	containment	0.698	0.046	True	confirmed	Ratnaketudhāraṇī = 寶幢分 within the Mahāsaṃnipāta compilation T397
+138	402	D138	T402	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.835	0.8	True	confirmed	
+139	1344	D139	T1344	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.706	0.707	True	confirmed	
+139	1345	D139	T1345	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.847	0.84	True	confirmed	
+140	1009	D140	T1009	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.797	0.717	True	confirmed	
+140	1011	D140	T1011	same work	BDRC	yes	none			True	untestable	
+140	1012	D140	T1012	same work	BDRC	yes	none			True	unconfirmed	
+140	1013	D140	T1013	same work	BDRC	yes	none			True	untestable	
+140	1014	D140	T1014	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.631	0.68	True	confirmed	
+140	1015	D140	T1015	same work	BDRC	yes	none			True	unconfirmed	
+140	1016	D140	T1016	same work	BDRC	yes	none			True	unconfirmed	
+140	1017	D140	T1017	same work	BDRC	yes	partial_overlap	0.56	0.432	True	weak	
+140	1018	D140	T1018	same work	BDRC	yes	partial_overlap	0.341	0.206	True	weak	
+141	1360	D141	T1360	same work	BDRC	yes	none			True	untestable	
+142	654	D142	T654	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.894	0.962	True	confirmed	
+145	299	D145	T299	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.94	0.936	True	confirmed	
+146	270	D146	T270	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0146)
+146	271	D146	T271	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.693	0.863	True	confirmed	
+146	272	D146	T272	same work	BDRC; DharmaNexus vetting	yes	near_equivalent	0.703	0.472	True	confirmed	curated target of a detached file
+147	397	D147	T397	not the same work (rejected on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus vetting	yes	containment	0.706	0.048	True	confirmed	not the same work (toh:D0147)
+147	398	D147	T398	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.835	0.848	True	confirmed	
+148	397	D148	T397	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.289	0.022	True	weak	Gaganagañjaparipṛcchā = 虛空藏菩薩品 of the Mahāsaṃnipāta T397
+148	404	D148	T404	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.878	0.752	True	confirmed	
+151	544	D151	T544	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.81	0.882	True	confirmed	
+152	397	D152	T397	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.579	0.043	True	weak	Sagaramatipariprccha corresponds to one section (Haihui pusa pin) of the 60-juan Mahasamnipata T397
+152	400	D152	T400	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.884	0.893	True	confirmed	
+153	598	D153	T598	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.751	0.76	True	confirmed	
+153	600	D153	T600	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.062	0.958	False		
+154	598	D154	T598	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.719	0.057	False		
+154	600	D154	T600	same work	DharmaNexus parallel mining		equivalent	0.637	0.694	False		
+154	601	D154	T601	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.693	0.704	True	confirmed	
+155	599	D155	T599	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Both very short: at Sāgara's palace, four dharma-seals (all conditioned impermanent, all with outflows suffering, no self, nirvāṇa peace) equal to 84,000 dharma-heaps; T599 Yijing
+156	635	D156	T635	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.863	0.795	True	confirmed	
+157	570	D157	T570	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.02	0.487	False		
+157	624	D157	T624	same work	BDRC	yes	partial_overlap	0.477	0.464	True	weak	
+157	625	D157	T625	same work	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.563	0.554	True	weak	
+160	585	D160	T585	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.974	0.979	True	confirmed	
+160	586	D160	T586	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.902	0.911	True	confirmed	
+160	587	D160	T587	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.903	0.893	True	confirmed	
+161	588	D161	T588	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.588	0.628	True	confirmed	
+163	433	D163	T433	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.815	0.691	True	confirmed	
+164	437	D164	T437	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Ratnacandraparipṛcchā; Shihu's 寶月童子問法經
+165	533	D165	T533	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Ksemankarapariprccha and T533 Pusa shengdi jing: Sakya son 差摩竭 (Ksemankara) at Kapilavastu
+167	420	D167	T420	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.984	0.974	True	confirmed	
+167	421	D167	T421	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.971	0.976	True	confirmed	
+169	397	D169	T397	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.598	0.019	True	weak	
+169	399	D169	T399	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.768	0.758	True	confirmed	
+170	567	D170	T567	same work	BDRC	yes	none			True	untestable	
+170	568	D170	T568	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.984	0.99	True	confirmed	
+171	559	D171	T559	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Old woman (bgres mo / 老女人) questions the Buddha, Ānanda intervenes; T559 Zhi Qian is a much shorter early recension
+171	560	D171	T560	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Mahālalikāparipṛcchā (old woman's questions); 老母女六英經
+171	561	D171	T561	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.338	0.4	True	weak	Mahalalikapariprccha (old woman's questions) and T561 Laomu jing
+172	473	D172	T473	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.69	0.653	True	confirmed	
+172	661	D172	T661	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Both: Śrāvastī, Mañjuśrī asks the measure of the Tathāgata's merit; answer multiplies merit of all Jambudvīpa beings with ten wholesome acts ×100 = a cakravartin with seven jewels and 1000 sons, etc.
+172	662	D172	T662	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Śrāvastī, Mañjuśrī asks about the Tathāgata's great merit (bsod nams chen po / 大福聚); Divākara's 大乘百福莊嚴相經
+173	846	D173	T846	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.967	0.887	True	confirmed	
+174	481	D174	T481	same work	BDRC	yes	none			True	untestable	
+174	482	D174	T482	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.959	0.95	True	confirmed	
+175	397	D175	T397	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.787	0.057	True	confirmed	
+175	403	D175	T403	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.749	0.759	True	confirmed	
+176	474	D176	T474	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.901	0.947	True	confirmed	
+176	475	D176	T475	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.929	0.937	True	confirmed	
+176	476	D176	T476	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.933	0.924	True	confirmed	
+178	472	D178	T472	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.184	0.135	True	weak	Bodhipaksanirdesa: Buddha at Grdhrakuta to Manjusri on the four inversions/four truths and bodhipaksa dharmas; T472 Wenshushili wenfa jing same frame and lists
+179	460	D179	T460	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.53	0.943	True	confirmed	
+179	1489	D179	T1489	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.671	0.752	True	confirmed	
+179	1490	D179	T1490	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.787	0.867	True	confirmed	
+180	650	D180	T650	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.941	0.947	True	confirmed	
+180	651	D180	T651	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.859	0.835	True	confirmed	
+180	652	D180	T652	same work	BDRC	yes	none			True	untestable	
+183	705	D183	T705	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.921	0.592	True	confirmed	
+184	488	D184	T488	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.883	0.916	True	confirmed	
+185	302	D185	T302	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Tathāgataguṇajñānācintyaviṣayāvatāranirdeśa; T302 度諸佛境界智光嚴經 (also T303)
+185	303	D185	T303	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.256	0.457	True	weak	Tathāgataguṇajñānācintyaviṣayāvatāranirdeśa; Jñānagupta's 入如來德智不思議境界經
+185	304	D185	T304	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Tathagatagunajnanacintyavisayavataranirdesa and T304 Da fangguang ru rulai zhide busiyi jing (Siksananda): same title
+190	565	D190	T565	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.787	0.786	True	confirmed	
+190	566	D190	T566	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.907	0.92	True	confirmed	
+191	480	D191	T480	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.967	0.967	True	confirmed	
+192	573	D192	T573	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.994	0.984	True	confirmed	
+193	1253	D193	T1253	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		near_equivalent	0.712	0.564	False		
+195	190	D195	T190	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+196	470	D196	T470	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.939	0.981	True	confirmed	
+196	471	D196	T471	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.951	0.921	True	confirmed	
+199	452	D199	T452	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.988	0.99	True	confirmed	
+200	807	D200	T807	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.705	0.818	True	confirmed	
+201	305	D201	T305	same work	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.543	0.558	True	weak	
+202	645	D202	T645	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.979	0.984	True	confirmed	
+202	646	D202	T646	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.973	0.97	True	confirmed	
+204	702	D204	T702	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.852	0.823	True	confirmed	
+207	813	D207	T813	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.897	0.898	True	confirmed	
+207	814	D207	T814	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.969	0.973	True	confirmed	
+209	835	D209	T835	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.986	0.981	True	confirmed	
+209	836	D209	T836	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.986	0.995	True	confirmed	
+210	708	D210	T708	same work	BDRC	yes	none			True	untestable	
+210	709	D210	T709	same work	BDRC	yes	equivalent	0.872	0.875	True	confirmed	
+210	710	D210	T710	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	1.0	0.988	True	confirmed	
+210	711	D210	T711	same work	BDRC	yes	equivalent	0.908	0.835	True	confirmed	
+210	712	D210	T712	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.984	0.91	True	confirmed	
+211	99	D211	T99	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.882	0.001	False		
+211	123	D211	T123	not the same work (rejected on checking)	BDRC; DharmaNexus vetting	yes	none			True	untestable	not the same work (toh:D0211)
+211	124	D211	T124	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.906	0.861	True	confirmed	
+211	125	D211	T125	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.576	0.001	False		
+211	718	D211	T718	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		near_equivalent	0.746	0.578	False		not the same work (toh:D0211)
+213	118	D213	T118	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	T118 (Dharmarakṣa, 3k chars) is the āgama-type Aṅgulimāla conversion story; Toh 213 (287k chars) is the Mahāyāna Aṅgulimālīya, whose Chinese counterpart is T120 央掘魔羅經
+213	119	D213	T119	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 213 is the long Mahāyāna Aṅgulimālīya (4560 segs, = T120 央掘魔羅經); T119 is the short Āgama-type Aṅgulimāla story (180 segs)
+213	120	D213	T120	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.926	0.979	True	confirmed	
+216	626	D216	T626	same work	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.533	0.535	True	weak	
+216	627	D216	T627	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.954	0.936	True	confirmed	
+216	628	D216	T628	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.842	0.825	True	confirmed	
+216	629	D216	T629	same work	BDRC	yes	none			True	untestable	
+217	545	D217	T545	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Srigupta and T545 Dehu zhangzhe jing (Narendrayasas): householder Srigupta's plot, Candraprabha
+218	1494	D218	T1494	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.984	0.986	True	confirmed	
+219	1491	D219	T1491	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.902	0.856	True	confirmed	
+219	1493	D219	T1493	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.38	0.361	True	weak	Both: Śāriputra asks how those in the three vehicles should confess karmic obscurations; Śakra (Kauśika) and a woman who changes her sex, buddha name ensures last female birth; T1493 Jñānagupta
+220	653	D220	T653	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	equivalent	0.917	0.926	True	confirmed	Buddhapiṭakaduḥśīlanigraha; Kumārajīva's 佛藏經
+221	514	D221	T514	same work			none			True		
+221	515	D221	T515	same work	DharmaNexus parallel mining		equivalent	0.662	0.89	True		
+221	516	D221	T516	same work			partial_overlap	0.464	0.435	True		
+222	270	D222	T270	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	near_equivalent	0.594	0.809	True	confirmed	Mahabheriharakaparivarta and T270 Da fagu jing (Gunabhadra)
+223	815	D223	T815	same work	DharmaNexus parallel mining		equivalent	0.878	0.984	False		
+223	816	D223	T816	same work	DharmaNexus parallel mining		equivalent	0.928	0.897	False		
+226	575	D226	T575	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.79	0.877	True	confirmed	
+226	576	D226	T576	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.767	0.888	True	confirmed	
+226	577	D226	T577	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.935	0.977	True	confirmed	
+227	274	D227	T274	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.948	0.962	True	confirmed	
+227	275	D227	T275	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.891	0.907	True	confirmed	
+228	810	D228	T810	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.866	0.861	True	confirmed	
+230	397	D230	T397	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.937	0.029	True	confirmed	
+231	489	D231	T489	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus parallel mining	yes	equivalent	0.899	0.876	True	confirmed	
+231	658	D231	T658	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	unconfirmed	Ratnamegha; T658 寶雲經 (Mandrasena), other versions T659, T660
+231	659	D231	T659	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus parallel mining	yes	equivalent	0.734	0.71	True	confirmed	
+231	660	D231	T660	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.933	0.923	False		
+232	387	D232	T387	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.168	0.178	True	weak	Mahāmegha sūtra; Dharmakṣema's 大方等無想經 (大雲經)
+232	989	D232	T989	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0232)
+232	991	D232	T991	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0232)
+232	992	D232	T992	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0232)
+232	993	D232	T993	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0232)
+235	989	D235	T989	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.071	0.081	True	weak	Toh 235 is the rain-making chapter 64 of the Mahamegha (colophon: char dbab pa rlung gi dkyil 'khor gyi le'u drug cu rtsa bzhi pa); T989 Dayunlun qingyu jing (Amoghavajra), Nanda-Upananda naga palace
+235	991	D235	T991	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.038	0.064	True	weak	"Toh 235 is the Mahāmegha rain-making chapter 64 with ritual (colophon ""char dbab pa rlung gi dkyil 'khor gyi le'u ... drug cu rtsa bzhi pa""), at the abode of nāga kings Nanda and Upananda = T991 大雲輪請雨經 (Narendrayaśas)"
+235	992	D235	T992	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	near_equivalent	0.335	0.713	True	confirmed	colophon: Mahāmegha ch. 64 rain-making wind-maṇḍala chapter with rite; T992 大雲經請雨品第六十四
+235	993	D235	T993	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.044	0.082	True	weak	Toh 235 = Mahamegha ch.64 rain chapter; T993 Dayun jing qingyu pin di liushisi
+236	945	D236	T945	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.962	0.158	True	confirmed	
+236	1799_10a	D236		shares passages (parallel mining)	DharmaNexus parallel mining		none			False		
+238	761	D238	T761	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.9	0.903	True	confirmed	
+239	410	D239	T410	same work	BDRC	yes	shared_passages	0.133	0.157	True	weak	
+239	411	D239	T411	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.958	0.936	True	confirmed	
+240	266	D240	T266	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.782	0.722	True	confirmed	
+240	267	D240	T267	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.704	0.653	True	confirmed	
+240	268	D240	T268	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.846	0.751	True	confirmed	
+241	355	D241	T355	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 241 Samādhicakra: Buddha enters samādhicakra, Mañjuśrī dialogue on bhūtakoṭi/dharmadhātu (5.6k chars); T355 opens with Mañjuśrī waiting at the door at night like the Ratnakoṭi (Toh 118/T356) and is a parallel of Ratnakūṭa 8 (Dharmadhātuprakṛtyasaṃbheda)
+241	356	D241	T356	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Buddha in samādhi, Mañjuśrī asks; 'do you know the reality-limit' (yang dag pa'i mtha' / 本際) dialogue in both; T356 An Shigao archaic recension
+242	997	D242	T997	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.38	0.018	False		
+242	998	D242	T998	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.497	0.99	True	confirmed	
+243	2883	D243	T2883	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 243 Saddharmaraja translated from Chinese (colophon: sngon rgya las 'gyur ba'i rnying pa); T2883 Fawang jing, Dunhuang
+245	1537	D245	T1537	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0245)
+246	833	D246	T833	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.996	0.995	True	confirmed	
+246	834	D246	T834	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.962	0.956	True	confirmed	
+252	774	D252	T774	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.841	0.83	True	confirmed	
+256	1484	D256	T1484	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.965	0.502	True	confirmed	
+257	397	D257	T397	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.845	0.135	True	confirmed	
+258	666	D258	T666	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.891	0.949	True	confirmed	
+258	667	D258	T667	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.969	0.959	True	confirmed	
+259	828	D259	T828	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.983	0.995	True	confirmed	
+259	829	D259	T829	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.841	0.896	True	confirmed	
+259	830	D259	T830	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.785	0.852	True	confirmed	
+260	405	D260	T405	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.928	0.832	True	confirmed	
+260	406	D260	T406	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.951	0.987	True	confirmed	
+260	407	D260	T407	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.826	0.967	True	confirmed	
+260	408	D260	T408	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.941	0.915	True	confirmed	
+261	310	D261	T310	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	containment	0.966	0.019	True	confirmed	"Toh 261 Upāyakauśalya (Ānanda and bodhisattva Jñānottara, named ""secret chapter of skill in means of all buddhas"") = another translation of the Ratnakūṭa 38 text, i.e. T310 assembly 38 大乘方便會"
+261	345	D261	T345	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.784	0.764	True	confirmed	
+261	346	D261	T346	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.841	0.85	True	confirmed	
+262	443	D262	T443	same work	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.573	0.498	True	weak	
+266	434	D266	T434	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.918	0.885	True	confirmed	
+268	289	D268	T289	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Magadha, bodhimaṇḍa; bodhisattva Acintyarāja/不可思議光王: one kalpa in one buddha-field = one day-night in the next; T289 Xuanzang
+268	290	D268	T290	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Bodhisattva Acintyaraja (不思議光王) at Magadha bodhimanda compares one kalpa in Saha to a day in Sukhavati etc.; T290 Jiaoliang yiqie focha gongde jing identical frame
+269	435	D269	T435	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.677	0.712	True	confirmed	
+270	1147	D270	T1147	same work	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.278	0.507	True	weak	
+270	1333	D270	T1333	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.349	0.624	True	confirmed	
+270	1334	D270	T1334	same work	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.292	0.474	True	weak	
+271	427	D271	T427	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Aṣṭabuddhaka; T427 八吉祥神呪經 (Zhi Qian)
+271	428	D271	T428	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	suspicious	Aṣṭabuddhaka; Dharmarakṣa's 八陽神呪經
+271	429	D271	T429	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 271 Astabuddhaka: Sravasti, addressed to Sariputra, eight eastern buddhas at 1-8 Ganges distances; T429 Babu foming jing: Vaisali, householder's son 善作, eight eastern buddhas with different names
+271	430	D271	T430	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	unconfirmed	Aṣṭabuddhaka; T430 八吉祥經
+271	431	D271	T431	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.365	0.54	True	weak	
+273	1348	D273	T1348	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.167	0.32	True	weak	Dvādaśabuddhaka; Jñānagupta's 十二佛名神呪經
+273	1349	D273	T1349	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Dvadasabuddhaka and T1349 Chengzan rulai gongde shenzhou jing (Yijing): twelve buddhas in the ten directions, first eastern buddha 無垢光 = dri med ...
+274	438	D274	T438	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.993	0.855	True	confirmed	
+275	680	D275	T680	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.985	0.988	True	confirmed	
+276	811	D276	T811	same work	DharmaNexus parallel mining		equivalent	0.61	0.65	False		
+276	831	D276	T831	same work	DharmaNexus parallel mining		equivalent	0.956	0.986	False		
+277	427	D277	T427	same work			none			False		
+277	428	D277	T428	same work	DharmaNexus parallel mining		equivalent	0.626	0.61	False		
+277	429	D277	T429	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0277)
+277	430	D277	T430	same work	DharmaNexus parallel mining		equivalent	0.846	0.884	True		
+277	431	D277	T431	same work	DharmaNexus parallel mining		equivalent	0.666	0.66	True		
+278	429	D278	T429	same work	DharmaNexus vetting		none			True		curated target of a detached file
+287	721	D287	T721	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		shared_passages	0.032	0.034	False		
+287	728	D287	T728	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		shared_passages	0.002	0.02	True		
+289	26	D289	T26	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.649	0.003	False		
+289	41	D289	T41	same work	DharmaNexus parallel mining		equivalent	0.942	0.981	True		
+289	1482	D289	T1482	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.919	0.103	False		
+290	26	D290	T26	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.875	0.002	False		
+291	26	D291	T26	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.921	0.007	False		
+292	99	D292	T99	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.735	0.002	False		
+293	99	D293	T99	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+295	780	D295	T780	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.173	0.962	False		
+295	781	D295	T781	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.175	0.913	False		
+296	99	D296	T99	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.731	0.001	False		
+296	100	D296	T100	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.872	0.004	False		
+296	191	D296	T191	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.764	0.009	False		
+296	1450	D296	T1450	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.851	0.005	False		
+297	1537	D297	T1537	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.873	0.02	False		
+301	99	D301	T99	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+303	1497	D303	T1497	same work	DharmaNexus parallel mining		equivalent	0.923	0.904	False		
+306	1648	D306	T1648	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.919	0.037	False		
+307	759	D307	T759	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.963	0.987	True	confirmed	
+309	801	D309	T801	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 309: four pairs dear/undear to the world (health/sickness, youth/old age, prosperity/ruin, life/death); T801 (Yijing 三啟經): three undesirable things (old age, sickness, death) framed by verses and funeral rites; different discourses
+310	758	D310	T758	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.881	0.887	True	confirmed	
+310	801	D310	T801	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+312	1048	D312	T1048	same work			partial_overlap	0.215	0.43	False		
+313	1362	D313	T1362	same work	DharmaNexus parallel mining		equivalent	0.885	0.927	True		
+317	762	D317	T762	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	partial_overlap	0.214	0.349	True	weak	
+317	763	D317	T763	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	shared_passages	0.166	0.15	True	weak	
+318	97	D318	T97	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.942	0.88	True	confirmed	
+318	98	D318	T98	same work	BDRC	yes	none			True	untestable	
+319	688	D319	T688	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)	yes	none			True	untestable	
+319	689	D319	T689	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)	yes	none			True	untestable	
+319	704	D319	T704	not the same work (rejected on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus vetting		partial_overlap	0.588	0.461	False		not the same work (toh:D0319)
+321	700	D321	T700	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.673	0.84	True	confirmed	
+325	203	D325	T203	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.925	0.031	False		
+326	213	D326	T213	same work	DharmaNexus parallel mining		equivalent	0.827	0.872	True	confirmed	
+329	592	D329	T592	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.805	0.927	True	confirmed	
+330	99	D330	T99	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.931	0.001	False		
+330	100	D330	T100	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.904	0.003	False		
+331	99	D331	T99	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+331	100	D331	T100	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+332	704	D332	T704	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	equivalent	0.98	0.915	True	confirmed	Kūṭāgārasūtra; Tianxizai's 樓閣正法甘露鼓經
+334	791	D334	T791	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.678	0.579	False		
+335	785	D335	T785	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.983	0.511	True	confirmed	
+337	99	D337	T99	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.988	0.001	False		
+337	109	D337	T109	same work			none			True		
+337	110	D337	T110	same work	DharmaNexus parallel mining		equivalent	0.875	0.865	True		
+337	1435	D337	T1435	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.936	0.001	False		
+337	1450	D337	T1450	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.931	0.006	False		
+337	1451	D337	T1451	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.901	0.002	False		
+337	1537	D337	T1537	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.967	0.009	False		
+337	1547	D337	T1547	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.845	0.003	False		
+339	80	D339	T80	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.504	0.578	False		
+339	81	D339	T81	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.674	0.546	True		
+339	791	D339	T791	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.068	0.686	False		
+340	41	D340	T41	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.011	0.921	False		
+340	110	D340	T110	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.004	0.857	False		
+341	202	D341	T202	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.377	0.279	True	weak	mDzangs blun translated from Chinese and T202 Xianyu jing
+342	584	D342	T584	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.761	0.79	True	confirmed	
+343	163	D343	T163	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.007	0.877	False		
+343	200	D343	T200	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)	yes	none			True	untestable	
+343	1448	D343	T1448	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		shared_passages	0.004	0.005	False		
+345	595	D345	T595	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.379	0.335	True	weak	Sūkarikāvadāna (deva to be reborn as a pig takes the three refuges); T595
+346	128	D346	T128	same work			none			False		
+346	129	D346	T129	same work			none			False		
+346	130	D346	T130	same work			shared_passages	0.207	0.134	False		
+347	173	D347	T173	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.936	0.969	True	confirmed	
+348	166	D348	T166	same work	DharmaNexus parallel mining		equivalent	0.711	0.936	True		
+350	162	D350	T162	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.997	0.955	True	confirmed	
+351	171	D351	T171	same work	DharmaNexus parallel mining		equivalent	0.947	0.931	True		
+353	156	D353	T156	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.995	0.991	True	confirmed	
+354	2881	D354	T2881	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 354 translated from Chinese apocryphon 善惡因果經
+358	551	D358	T551	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 358 Sardulakarna (2333 segs, Matanga story plus astrology); T551 Modeng nü jing is a short sutra telling only Ananda and the Matanga girl
+358	552	D358	T552	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	T552 (anon., 1.3k chars) tells only the Ānanda/Mātaṅga girl story with the Buddha's teaching on the body; Toh 358 Śārdūlakarṇāvadāna (164k chars) uses this as frame for the astrological avadāna; counterparts are T1300/T1301
+358	1300	D358	T1300	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.261	0.357	True	weak	Śārdūlakarṇāvadāna; 摩登伽經 is a (reworked) recension of the same avadāna
+358	1301	D358	T1301	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	partial_overlap	0.255	0.449	True	weak	
+359A	784	D359A	T784	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	1.0	0.878	True	confirmed	
+359A	1794	D359A	T1794	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	1.0	0.759	False		
+360	1187	D360	T1187	same work	DharmaNexus parallel mining		equivalent	0.896	0.897	True		
+360	1188	D360	T1188	same work	DharmaNexus parallel mining		equivalent	0.827	0.869	True		
+360	1189	D360	T1189	same work	DharmaNexus parallel mining		equivalent	0.972	0.982	True		
+360	1190	D360	T1190	same work	DharmaNexus parallel mining		equivalent	0.95	0.741	True		
+417	892	D417	T892	same work	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.316	0.371	True	weak	
+418	892	D418	T892	same work	DharmaNexus parallel mining		unknown		0.476	False		
+438	1108	D438	T1108	same work			none			False		
+438	1108A	D438	T1108a	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.914	0.834	True		
+438	1108B	D438	T1108b	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.936	0.601	True		
+442	885	D442	T885	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.821	0.838	True	confirmed	
+443	885	D443	T885	shares passages (parallel mining)	DharmaNexus parallel mining		unknown		0.114	False		
+452	887	D452	T887	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.834	0.969	True	confirmed	
+466	890	D466	T890	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.789	0.817	True	confirmed	
+479	865	D479	T865	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.225	0.967	True	confirmed	
+479	866	D479	T866	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.136	0.321	True	weak	Toh 479 is the full Sarvatathagatatattvasamgraha; T866 Jingangding yuqie zhonglüe chu niansong jing (Vajrabodhi) is a ritual manual abridged from it
+479	882	D479	T882	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.824	0.787	True	confirmed	
+481	888	D481	T888	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.811	0.824	True	confirmed	
+482	1040	D482	T1040	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.036	0.694	False		
+486	1418	D486	T1418	same work	DharmaNexus parallel mining		equivalent	0.708	0.676	False		
+487	244	D487	T244	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		near_equivalent	0.943	0.348	False		
+488	244	D488	T244	partial (one is part of, or contains, the other)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		partial_overlap	0.39	0.552	False		T244 (Faxian, 25 sections) covers Toh 487 Paramādya (mined coverage 0.94) plus part of Toh 488 (Toh 488 coverage 0.43, T244 0.58)
+489	220	D489	T220	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Adhyardhaśatikā (naya-śatapañcāśatikā) = T220 10th assembly 般若理趣分 (fasc. 578)
+489	240	D489	T240	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.421	0.967	True		
+489	241	D489	T241	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.384	0.735	True		
+489	242	D489	T242	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.382	0.745	True		
+489	243	D489	T243	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.415	0.947	True		
+489	244	D489	T244	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Toh 489 Adhyardhasatika (17 pure states of prajnaparamita); T244 juan 1 opens with the same 一切清淨法門般若波羅蜜多 section, then expands into the Paramadya
+490	240	D490	T240	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.043	0.65	False		
+490	886	D490	T886	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	containment	0.055	0.656	True	confirmed	
+494	848	D494	T848	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.645	0.751	True	confirmed	
+494	880	D494	T880	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.005	0.55	False		
+503	449	D503	T449	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		near_equivalent	0.306	0.798	True		not the same work (toh:D0503)
+503	450	D503	T450	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		containment	0.299	0.744	True		not the same work (toh:D0503)
+503	451	D503	T451	same work	DharmaNexus parallel mining		equivalent	0.918	0.862	True		
+504	449	D504	T449	same work	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.979	0.983	False		Bhaiṣajyaguru pūrvapraṇidhāna; T449 (Dharmagupta); mined coverage 0.98/0.98
+504	450	D504	T450	same work	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.977	0.923	False		Bhaiṣajyaguru pūrvapraṇidhāna (single buddha version); Xuanzang's T450
+505	1022A	D505	T1022a	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 505 Tathagatavaiduryaprabha balādhānasamādhi dhāraṇī (Bhaisajyaguru); T1022A is the Karandamudra (寶篋印) dharani
+505	1023	D505	T1023	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 505 is a Bhaiṣajyaguru-vaiḍūryaprabha dhāraṇī; T1023 (Dānapāla) is a Karaṇḍamudrā text (篋印, brahmin 無垢妙光, Magadha)
+506	1005	D506	T1005	same work			none			False		
+506	1005A	D506	T1005a	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus parallel mining	yes	equivalent	0.91	0.647	True	confirmed	
+506	1005B	D506	T1005b	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0506)
+506	1006	D506	T1006	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.911	0.651	True	confirmed	
+506	1007	D506	T1007	same work	BDRC	yes	none			True	untestable	
+507	1022	D507	T1022	same work			none			False		
+507	1022A	D507	T1022a	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.86	0.786	True		
+507	1022B	D507	T1022b	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.804	0.467	False		
+507	1023	D507	T1023	same work	DharmaNexus parallel mining		equivalent	0.73	0.618	True		
+508	1008	D508	T1008	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.907	0.935	True	confirmed	
+510	1024	D510	T1024	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.948	0.942	True	confirmed	
+511	1348	D511	T1348	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.178	0.333	True		Dvādaśabuddhaka; T1348
+511	1349	D511	T1349	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Toh 511 is the duplicate of Toh 273 Dvadasabuddhaka, = T1349
+512	1147	D512	T1147	same work	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.317	0.544	True		
+512	1333	D512	T1333	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.353	0.607	True		
+512	1334	D512	T1334	same work	BDRC	yes	partial_overlap	0.283	0.456	True		
+514	918	D514	T918	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.62	0.789	True	confirmed	
+514	919	D514	T919	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Buddhahṛdayadhāraṇī: dhāraṇī ... ha ra ha ra, cara cara, saṃcara, cala cala, ... riṇe riṇe ... lokadhāriṇe ... hana hana sarvabuddhe matches T919 second dhāraṇī (賀囉賀囉 左羅左羅 散左羅 ... 路迦馱哩 ... 賀曩賀曩 薩哩嚩沒馱)
+516	1356	D516	T1356	same work			partial_overlap	0.55	0.332	True		
+516	1357	D516	T1357	same work	DharmaNexus parallel mining		equivalent	0.845	0.886	True		
+516	1358	D516	T1358	same work			none			True		
+516	1359	D516	T1359	same work			none			True		
+518	1387	D518	T1387	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Candanāṅga dhāraṇī; Fatian's 栴檀香身陀羅尼經
+522	443	D522	T443	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.768	0.022	False		
+522	1397	D522	T1397	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Jnanolka dharani sarvagatiparisodhani and T1397 Zhiju tuoluoni jing (Devaprajna): same title
+522	1398	D522	T1398	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Jñānolkā dhāraṇī: same list of tathāgatas (Jñānolkā 智光, Suvarṇaprabhāsakūṭa 金光聚, Satyavāc 真實, roaring king 甚深聲王 ...)
+525	1009	D525	T1009	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.971	0.953	True		
+525	1011	D525	T1011	same work	BDRC	yes	none			True		
+525	1012	D525	T1012	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.802	0.836	True		
+525	1013	D525	T1013	same work	BDRC	yes	none			True		
+525	1014	D525	T1014	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.862	0.85	True		
+525	1015	D525	T1015	same work	BDRC	yes	shared_passages	0.197	0.224	True		
+525	1016	D525	T1016	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.795	0.777	True		
+525	1017	D525	T1017	same work	BDRC	yes	partial_overlap	0.497	0.384	True		
+525	1018	D525	T1018	same work	BDRC	yes	partial_overlap	0.547	0.341	True		
+526	1360	D526	T1360	same work	BDRC	yes	none			True		
+527	1374	D527	T1374	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.816	0.843	True		
+528	1029	D528	T1029	same work			none			False		
+528	1351	D528	T1351	same work			none			False		
+528	1352	D528	T1352	same work			none			False		
+528	1353	D528	T1353	same work			none			False		
+528	1354	D528	T1354	same work			none			False		
+528	1355	D528	T1355	same work	DharmaNexus parallel mining		near_equivalent	0.338	0.663	False		
+529	1371	D529	T1371	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.379	0.455	True	weak	Jetavana; Ānanda returns after rains retreat; Mahādhāraṇī; heads of violators split in seven like arjaka branch; T1371 Shihu
+530	258	D530	T258	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	near_equivalent	0.496	0.964	True		
+531	250	D531	T250	same work	BDRC	yes	none			True		
+531	251	D531	T251	same work	BDRC	yes	none			True		
+531	252	D531	T252	same work	BDRC	yes	none			True		
+531	253	D531	T253	same work	BDRC	yes	none			True		
+531	254	D531	T254	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.455	0.972	True		
+531	255	D531	T255	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.474	1.0	True		
+531	256	D531	T256	same work	BDRC	yes	none			True		
+531	257	D531	T257	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.465	0.989	True		
+540	1386	D540	T1386	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Surupa dharani and T1386 Miaose tuoluoni jing: mantra 蘇嚕播 = surupa, rebirth in Sukhavati
+542	1408	D542	T1408	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Viśeṣavatī: monk meets 30-cubit giant who is Mañjuśrī on the road from China, at Kapotaka (phug ron can = 救鴿城); T1408
+542	1409	D542	T1409	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	bhikṣu travelling toward China (rgya yul / 支那城) meets Mañjuśrī as a giant 30 cubits tall; T1409 Shihu
+543	1191	D543	T1191	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		near_equivalent	0.454	0.685	True		
+543	1215	D543	T1215	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.01	1.0	True		
+550	1181	D550	T1181	same work	DharmaNexus vetting		none			False		curated target of a detached file
+550	1182	D550	T1182	same work	DharmaNexus vetting		none			False		curated target of a detached file
+552	1190	D552	T1190	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 552 is a 35-line praise of Manjusri by eight girls; T1190 is the Manjusrinamasamgiti
+553	230	D553	T230	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Same text as Toh 25 (108 names of Prajñāpāramitā with dhāraṇī) = T230
+554	249	D554	T249	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	partial_overlap	0.308	0.485	True		
+555	663	D555	T663	same work			near_equivalent	0.363	0.799	True		
+555	664	D555	T664	same work	DharmaNexus parallel mining		equivalent	0.682	0.841	True		
+555	665	D555	T665	same work	DharmaNexus parallel mining		equivalent	0.832	0.833	True		
+556	664	D556	T664	same work	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.702	0.791	True		Suvarṇaprabhāsottama; T664 合部金光明經 is a composite recension
+556	665	D556	T665	same work	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.764	0.74	True		Suvarnaprabhasottamasutrendraraja (Jinamitra et al., expanded recension) and T665 Jin guangming zuishengwang jing (Yijing)
+557	663	D557	T663	same work	DharmaNexus parallel mining		equivalent	0.857	0.89	True		
+557	664	D557	T664	same work	DharmaNexus parallel mining		near_equivalent	0.641	0.36	True		
+557	665	D557	T665	same work			partial_overlap	0.296	0.151	True		
+558	999	D558	T999	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.633	0.609	True	confirmed	
+559	982	D559	T982	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	partial_overlap	0.406	0.428	True	weak	
+559	983	D559	T983	same work			none			False		
+559	983A	D559	T983a	not the same work (rejected on checking)	BDRC; DharmaNexus vetting	yes	none			True	untestable	not the same work (toh:D0559)
+559	984	D559	T984	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	partial_overlap	0.431	0.48	True	weak	
+559	985	D559	T985	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	shared_passages	0.211	0.229	True	weak	
+561	1153	D561	T1153	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	partial_overlap	0.582	0.336	True	weak	
+561	1154	D561	T1154	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)	yes	none			True	untestable	
+562	1392	D562	T1392	not the same work (rejected on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus vetting		none			False		not the same work (toh:D0562)
+564	1256	D564	T1256	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+564	1257	D564	T1257	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+566	1257	D566	T1257	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.57	0.263	True		
+575	1047	D575	T1047	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Ṣaḍakṣaravidyā: Śrāvastī, Buddha gives Ānanda the six-syllable vidyā taught by past buddhas; T1047 (Dānapāla)
+585	1021	D585	T1021	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	same heart mantra oṃ kiṇi kiṇi tathāgatodbhava śānte varade (唵枳那枳那...); reciting = reading whole Gaṇḍavyūha/Avataṃsaka
+590	976	D590	T976	same work			partial_overlap	0.45	0.494	True		
+590	977	D590	T977	same work			partial_overlap	0.528	0.522	True		
+591	976	D591	T976	same work	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		near_equivalent	0.57	0.609	False		Tathagatosnisa Sitatapatra aparajita dharani and T976 Foding da baisangai tuoluoni jing (Shaluoba)
+591	977	D591	T977	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.659	0.583	False		
+592	976	D592	T976	same work	DharmaNexus parallel mining		near_equivalent	0.623	0.566	True		
+592	977	D592	T977	same work			near_equivalent	0.713	0.522	True		
+594	971	D594	T971	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.377	0.527	True		
+594	978	D594	T978	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.417	0.586	True		
+595	978	D595	T978	same work	DharmaNexus parallel mining		equivalent	0.722	0.618	True		
+597	971	D597	T971	same work	DharmaNexus parallel mining		near_equivalent	0.673	0.598	False		
+599	1025	D599	T1025	same work	DharmaNexus parallel mining		equivalent	0.939	0.909	True		
+604	1217	D604	T1217	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.554	0.932	True	confirmed	
+606	1392	D606	T1392	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus text check 2026-12-27	yes	none			True	untestable	Mahādaṇḍadhāraṇī: Rāhula in the Śītavana cemetery at Rājagṛha harassed by spirits; T1392
+609	1373	D609	T1373	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Sarvābhayapradā dhāraṇī; Dānapāla's 施一切無畏陀羅尼經
+610	1402	D610	T1402	same work	DharmaNexus parallel mining		equivalent	0.865	0.763	False		
+612	943	D612	T943	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)	yes	none			True	untestable	
+614	1137	D614	T1137	same work			none			True		
+614	1138	D614	T1138	same work			none			False		
+614	1139	D614	T1139	same work			partial_overlap	0.476	0.493	True		
+614	1140	D614	T1140	same work			none			True		
+617	1362	D617	T1362	same work	DharmaNexus parallel mining		equivalent	0.821	0.878	True		
+619	1324	D619	T1324	same work	DharmaNexus parallel mining		equivalent	0.893	0.832	True		
+619	1380	D619	T1380	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.52	0.466	False		
+621	1325	D621	T1325	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Arsaprasamani sutra and T1325 Liao zhibing jing (Yijing): hemorrhoids, monks at Rajagrha
+622	1323	D622	T1323	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Sarvarogapraśamanī: Jetavana, dhāraṇī ci li mi ... vana kokili śrīmati ... against indigestion, haemorrhoids, fevers, headache = T1323 (尾摩黎... 嚩曩俱枳黎 室唎...)
+628	1048	D628	T1048	same work	DharmaNexus parallel mining		near_equivalent	0.424	0.844	False		
+637	1127	D637	T1127	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	same opening homage, Samantabhadra's samādhi, buddhas touch his head, same dhāraṇī (asama sama, amita sama, ananta sama...); T1127 lacks the 108-name verse hymn that forms the second half of Toh 637
+642	1190	D642	T1190	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.931	0.081	True		
+643	1143	D643	T1143	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Maitreyapratijna dharani and T1143 Cishi pusa shiyuan tuoluoni jing (Faxian)
+644	1167	D644	T1167	same work			none			True		
+644	1168	D644	T1168	same work			none			False		
+644	1168A	D644	T1168a	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.707	0.665	True		
+653	19	D653	T19	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.217	0.337	False		Mahāsamājasūtra (DN 20); T19 大三摩惹經 (Faxian)
+656	1244	D656	T1244	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	T1244 (Amoghavajra) is a Vaiśravaṇa wealth mantra and ritual (son 赦儞娑 brings 100 coins daily), not the Āṭānāṭīya-mahāsūtra
+656	1245	D656	T1245	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.308	0.592	True	weak	
+657	989	D657	T989	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.07	0.092	True		Toh 657 is the Mahamegha rain chapter (duplicate of Toh 235), = T989
+657	991	D657	T991	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.236	0.433	True		
+657	992	D657	T992	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	near_equivalent	0.377	0.634	True		Same Mahāmegha chapter 64 rain ritual as Toh 235; T992 請雨品第六十四; mined coverage 0.67/0.59
+657	993	D657	T993	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.041	0.08	True		Mahāmegha ch. 64 rain-making chapter; T993 大雲經請雨品第六十四
+660	1302	D660	T1302	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		equivalent	0.603	0.948	True		
+660	1303	D660	T1303	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			True		
+661	1302	D661	T1302	same work			equivalent	0.639	0.964	True		
+661	1303	D661	T1303	same work	DharmaNexus parallel mining		near_equivalent	0.534	0.752	True		
+662	1162	D662	T1162	same work			none			True		
+662	1163	D662	T1163	same work	DharmaNexus parallel mining		equivalent	1.0	0.643	True		
+662	1164	D662	T1164	same work	DharmaNexus parallel mining		near_equivalent	1.0	0.491	True		
+662	1165	D662	T1165	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D0662)
+674	936	D674	T936	same work	DharmaNexus parallel mining		near_equivalent	0.568	0.642	True		
+674	937	D674	T937	same work			none			True		
+675	936	D675	T936	same work	DharmaNexus parallel mining		equivalent	0.642	0.73	True		
+675	937	D675	T937	same work			none			True		
+676	370	D676	T370	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.833	0.875	True	confirmed	
+682	1092	D682	T1092	not the same work (rejected on checking)	DharmaNexus vetting		none			True		not the same work (toh:D0682)
+682	1093	D682	T1093	same work			shared_passages	0.208	0.223	True		
+682	1094	D682	T1094	same work			partial_overlap	0.341	0.308	True		
+682	1095	D682	T1095	same work			partial_overlap	0.45	0.464	True		
+682	1099	D682	T1099	same work			partial_overlap	0.39	0.357	True		
+686	1092	D686	T1092	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		shared_passages	0.018	0.018	True		
+690	1057a	D690	T1057a	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.356	0.838	True		
+690	1057b	D690	T1057b	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.353	0.832	True		
+690	1059	D690	T1059	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.078	0.542	False		
+690	1060	D690	T1060	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.474	0.796	True		
+691	1058	D691	T1058	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.482	0.949	True		
+691	1059	D691	T1059	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.066	0.567	False		
+692	1080	D692	T1080	same work			partial_overlap	0.578	0.31	True		
+692	1081	D692	T1081	same work			none			True		
+692	1082	D692	T1082	same work	DharmaNexus parallel mining		equivalent	0.968	0.988	True		
+692	1083	D692	T1083	same work			none			True		
+693	901	D693	T901	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.741	0.008	True		
+693	1069	D693	T1069	same work	DharmaNexus parallel mining		containment	0.826	0.103	False		
+693	1070	D693	T1070	same work	DharmaNexus parallel mining		near_equivalent	0.808	0.301	True		
+693	1071	D693	T1071	same work	DharmaNexus parallel mining		near_equivalent	0.821	0.34	True		
+694	1069	D694	T1069	same work			unknown		0.092	False		
+694	1070	D694	T1070	same work			unknown		0.555	True		
+694	1071	D694	T1071	same work	DharmaNexus parallel mining		unknown		0.924	True		
+699	1037	D699	T1037	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.495	0.483	True		
+700	1051	D700	T1051	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.552	0.518	False		
+707	1057b	D707	T1057b	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.831	0.161	False		
+721	1375	D721	T1375	same work	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.103	0.552	True		
+724	1182	D724	T1182	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.004	0.655	False		
+726	1108A	D726	T1108a	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.057	0.773	False		
+727	1106	D727	T1106	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		equivalent	0.767	0.97	True		
+739	1253	D739	T1253	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		near_equivalent	0.489	0.74	True		
+745	1106	D745	T1106	same work			equivalent	0.758	0.945	True		
+747	1129	D747	T1129	same work	DharmaNexus parallel mining		equivalent	0.75	0.775	True		
+750	1416	D750	T1416	same work			none			True		
+750	1417	D750	T1417	same work			partial_overlap	0.274	0.493	True		
+772	1377	D772	T1377	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.429	0.641	True		
+774	1411	D774	T1411	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Toh 774 is a 5-line ratna-offering mantra (rin po che brdar ba'i gzungs, om smara smara); T1411 is the Padmanetra dharani
+805	895	D805	T895	same work			none			False		
+805	895a	D805	T895a	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		near_equivalent	0.622	0.579	True		
+805	896	D805	T896	same work	DharmaNexus parallel mining		equivalent	0.768	0.784	True		
+806	897	D806	T897	same work	DharmaNexus parallel mining		equivalent	0.893	0.897	True		
+807	893	D807	T893	same work	BDRC	yes	none			False		
+807	893a	D807	T893a	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.886	0.823	True		
+807	893b	D807	T893b	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.816	0.806	True		
+809	998	D809	T998	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	equivalent	0.912	0.908	True	confirmed	Pariṇāmanācakra: Buddha addresses Vajra(maṇi) bodhisattva on bodhisattva who has taken the vows and wishes to protect beings; T998 迴向輪經 opens identically
+816	1448	D816	T1448	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.968	0.003	False		
+847	299	D847	T299	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.961	0.947	True		
+848	443	D848	T443	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.777	0.022	False		
+848	1397	D848	T1397	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Jñānolkā dhāraṇī sarvagatipariśodhanī; 智炬陀羅尼經
+848	1398	D848	T1398	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Jnanolka dharani sarvagatiparisodhani and T1398 Zhiguang mie yiqie yezhang tuoluoni jing (Danapala), set in the sun-moon palace
+849	936	D849	T936	same work	DharmaNexus parallel mining		partial_overlap	0.459	0.572	True		
+849	937	D849	T937	same work			none			True		
+850	370	D850	T370	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.889	0.879	True		
+852	1147	D852	T1147	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.149	0.251	True		Saptabuddhaka: mountain-top near the sages' abode, bodhisattvas Maitreya, Ākāśagarbha, Samantabhadra, Anantapuṣpa; possessed naked monk(s) weeping; T1147
+852	1333	D852	T1333	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.225	0.306	True		Saptabuddhaka; 虛空藏菩薩問七佛陀羅尼呪經
+852	1334	D852	T1334	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.288	0.421	True		Saptabuddhaka (Akasagarbha asks, seven buddhas) and T1334 Rulai fangbian shanqiao zhou jing (Jnanagupta)
+853	1348	D853	T1348	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.178	0.349	True		Dvādaśabuddhaka: Gṛdhrakūṭa, 12,000 bodhisattvas led by Ajita, Buddha tells Maitreya of a world in the east; T1348
+853	1349	D853	T1349	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Dvādaśabuddhaka; Yijing's 稱讚如來功德神呪經 (twelve buddhas' names)
+854	918	D854	T918	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.217	0.371	True		Buddhahrdaya dharani dharmaparyaya and T918 Zhufo xin tuoluoni jing (Xuanzang): same title
+854	919	D854	T919	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Duplicate of Toh 514 (Buddhahṛdayadhāraṇī) = T919
+856	1346	D856	T1346	same work	DharmaNexus parallel mining		near_equivalent	0.796	0.538	True		
+856	1347	D856	T1347	same work			none			True		
+857	1387	D857	T1387	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Candanāṅga dhāraṇī; T1387
+858	1029	D858	T1029	same work			none			True		
+858	1351	D858	T1351	same work			none			True		
+858	1352	D858	T1352	same work			none			True		
+858	1353	D858	T1353	same work			none			True		
+858	1354	D858	T1354	same work			shared_passages	0.159	0.163	True		
+858	1355	D858	T1355	same work	DharmaNexus parallel mining		near_equivalent	0.441	0.847	True		
+872	1408	D872	T1408	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Visesavati dharani, Buddha at Kapotaka (yul phug ron can); T1408 Zuishangyi tuoluoni jing at 救鴿城 (Kapotaka)
+872	1409	D872	T1409	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Viśeṣavatī (duplicate of Toh 542): monk in the month after summer on the way to China, Sumeru; T1409 聖最勝陀羅尼經
+877	1127	D877	T1127	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.466	0.882	True		
+882	1167	D882	T1167	same work			none			True		
+882	1168	D882	T1168	same work			none			False		
+882	1168A	D882	T1168a	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.754	0.622	True		
+883	1022	D883	T1022	same work			none			False		
+883	1022A	D883	T1022a	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.862	0.733	True		
+883	1022B	D883	T1022b	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		near_equivalent	0.819	0.517	False		
+883	1023	D883	T1023	same work	DharmaNexus parallel mining		equivalent	0.805	0.737	True		
+885	1005	D885	T1005	same work			none			False		
+885	1005A	D885	T1005a	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus parallel mining	yes	equivalent	0.902	0.652	True		
+885	1006	D885	T1006	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.916	0.65	True		
+885	1007	D885	T1007	same work	BDRC	yes	none			True		
+886	1356	D886	T1356	same work	DharmaNexus parallel mining		equivalent	0.865	0.826	True		
+886	1357	D886	T1357	same work			none			True		
+886	1358	D886	T1358	same work			none			True		
+886	1359	D886	T1359	same work			none			True		
+888	1371	D888	T1371	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.357	0.448	True		Mahādhāraṇī (dup. of Toh 529); T1371
+890	1143	D890	T1143	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Maitreyapratijna dharani (duplicate of Toh 643) and T1143
+897	1058	D897	T1058	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.471	0.905	True		
+897	1059	D897	T1059	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.067	0.569	False		
+897	1060	D897	T1060	shares passages (parallel mining)	DharmaNexus parallel mining		near_equivalent	0.356	0.726	True		
+898	1080	D898	T1080	same work			shared_passages	0.136	0.087	True		
+898	1081	D898	T1081	same work			none			True		
+898	1082	D898	T1082	same work	DharmaNexus parallel mining		equivalent	0.963	0.931	True		
+898	1083	D898	T1083	same work	DharmaNexus parallel mining		near_equivalent	0.596	0.731	True		
+899	901	D899	T901	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.802	0.01	True		
+899	1069	D899	T1069	same work	DharmaNexus parallel mining		containment	0.976	0.161	False		
+899	1070	D899	T1070	same work	DharmaNexus parallel mining		containment	0.698	0.267	True		
+899	1071	D899	T1071	same work			containment	0.801	0.299	True		
+901	1093	D901	T1093	same work			partial_overlap	0.341	0.333	True		
+901	1094	D901	T1094	same work			partial_overlap	0.337	0.336	True		
+901	1095	D901	T1095	same work			partial_overlap	0.304	0.238	True		
+901	1099	D901	T1099	same work			partial_overlap	0.346	0.278	True		
+904	1037	D904	T1037	same work	DharmaNexus parallel mining		equivalent	0.715	0.661	True		
+904	1038	D904	T1038	same work			none			True		
+914	1009	D914	T1009	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.834	0.783	True		
+914	1011	D914	T1011	same work	BDRC	yes	none			True		
+914	1012	D914	T1012	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.708	0.686	True		
+914	1013	D914	T1013	same work	BDRC	yes	none			True		
+914	1014	D914	T1014	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.65	0.65	True		
+914	1015	D914	T1015	same work	BDRC	yes	none			True		
+914	1016	D914	T1016	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.803	0.797	True		
+914	1017	D914	T1017	same work	BDRC	yes	near_equivalent	0.67	0.516	True		
+914	1018	D914	T1018	same work	BDRC	yes	partial_overlap	0.526	0.338	True		
+915	1137	D915	T1137	same work			none			True		
+915	1138	D915	T1138	same work			none			False		
+915	1139	D915	T1139	same work	DharmaNexus parallel mining		equivalent	0.684	0.766	True		
+915	1140	D915	T1140	same work			none			True		
+916	1360	D916	T1360	same work	BDRC	yes	none			True		
+917	1047	D917	T1047	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Duplicate of Toh 575 Ṣaḍakṣaravidyā = T1047
+919	1057b	D919	T1057b	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.755	0.138	False		
+923	943	D923	T943	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Dhvajāgrakeyūra dhāraṇī; 無能勝幡王如來莊嚴陀羅尼經
+925	1373	D925	T1373	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Sarvabhayapradana dharani and T1373 Shi yiqie wuwei tuoluoni jing: same title
+927	1402	D927	T1402	same work	DharmaNexus parallel mining		equivalent	0.857	0.817	False		
+941	1021	D941	T1021	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Same mantra oṃ kiṇi kiṇi tathāgata udbhava śānte varde ... (唵枳那枳那怛他伽頭踟婆陛珊隱底...); both say reciting it equals reading the whole Gaṇḍavyūha/Avataṃsaka
+947	1243	D947	T1243	same work	DharmaNexus parallel mining		equivalent	0.7	0.604	True		
+949	1416	D949	T1416	same work			none			True		
+949	1417	D949	T1417	same work			partial_overlap	0.275	0.493	True		
+958	1392	D958	T1392	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.352	0.318	True		Mahādaṇḍa dhāraṇī; 大寒林聖難拏(daṇḍa)陀羅尼經
+974	1362	D974	T1362	same work	DharmaNexus parallel mining		equivalent	0.863	0.902	True		
+982	1024	D982	T1024	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.982	0.977	True		
+983	1025	D983	T1025	same work	DharmaNexus parallel mining		equivalent	0.968	0.959	True		
+984	971	D984	T971	same work			near_equivalent	0.675	0.541	False		
+985	976	D985	T976	same work	DharmaNexus parallel mining		near_equivalent	0.516	0.634	True		
+985	977	D985	T977	same work	DharmaNexus parallel mining		near_equivalent	0.622	0.573	True		
+986	976	D986	T976	same work	DharmaNexus parallel mining		unknown		0.498	True		
+986	977	D986	T977	same work	DharmaNexus parallel mining		unknown		0.521	True		
+988	1256	D988	T1256	same work			none			True		
+997	1302	D997	T1302	same work	DharmaNexus parallel mining		near_equivalent	0.484	0.877	True		
+997	1303	D997	T1303	same work	DharmaNexus parallel mining		near_equivalent	0.391	0.645	True		
+998	1302	D998	T1302	same work			equivalent	0.622	0.969	True		
+998	1303	D998	T1303	same work	DharmaNexus parallel mining		near_equivalent	0.581	0.891	True		
+1000	1106	D1000	T1106	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		equivalent	0.734	0.901	True		
+1007	1162	D1007	T1162	same work			none			True		
+1007	1163	D1007	T1163	same work	DharmaNexus parallel mining		equivalent	1.0	0.913	True		
+1007	1164	D1007	T1164	same work	DharmaNexus parallel mining		near_equivalent	1.0	0.492	True		
+1008	1324	D1008	T1324	same work	DharmaNexus parallel mining		equivalent	0.907	0.841	True		
+1014	1323	D1014	T1323	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Sarvarogaprasamani dharani and T1323 Chu yiqie jibing tuoluoni jing (Amoghavajra)
+1020	1325	D1020	T1325	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Arśapraśamanī (haemorrhoids); T1325 療痔病經 (Yijing)
+1061	1244	D1061	T1244	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		T1244 is Amoghavajra's Vaiśravaṇa wealth ritual, not the Āṭānāṭīya-mahāsūtra (dup. of Toh 656)
+1061	1245	D1061	T1245	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	partial_overlap	0.27	0.55	True		
+1062	19	D1062	T19	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.21	0.335	True	weak	Mahasamajasutra (Sanskrit recension, Jinamitra et al.) and T19 Da sanmore jing (Fatian): Kapilavastu assembly of devas
+1063	989	D1063	T989	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.076	0.108	True		Same Mahāmegha chapter 64 rain ritual as Toh 235; T989 (Amoghavajra)
+1063	991	D1063	T991	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.168	0.327	True		Mahāmegha ch. 64 rain-making chapter; T991 大雲輪請雨經
+1063	992	D1063	T992	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	near_equivalent	0.346	0.675	True		Mahamegha rain chapter 64 and T992 Dafangdeng dayun jing qingyu pin di liushisi (Jnanayasas)
+1063	993	D1063	T993	same work	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.082	0.125	True		Same Mahāmegha chapter 64 rain ritual; T993 大雲經請雨品第六十四
+1067	2897	D1067	T2897	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Tibetan translation of Chinese apocryphon 天地八陽神呪經 (snang brgyad)
+1074	1411	D1074	T1411	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Toh 1074 is the 5-line ratna-offering mantra (duplicate of Toh 774); T1411 is the Padmanetra dharani
+1078	1386	D1078	T1386	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		Surūpa dhāraṇī: namaḥ surūpāya tathāgatāya (那謨婆誐嚩帝蘇嚕播野怛他誐多野); food offering to pretas before eating
+1079	1314	D1079	T1314	same work	DharmaNexus parallel mining		equivalent	0.927	0.988	True		
+1093	1048	D1093	T1048	same work	DharmaNexus parallel mining		near_equivalent	0.404	0.762	False		
+1095	293	D1095	T293	shares passages (parallel mining)	DharmaNexus parallel mining		unknown		0.005	False		
+1095	296	D1095	T296	same work	DharmaNexus parallel mining		unknown		0.97	True		
+1095	297	D1095	T297	same work	DharmaNexus parallel mining		unknown		0.775	True		
+1096	310	D1096	T310	shares passages (parallel mining)	DharmaNexus parallel mining		unknown		0.001	False		
+1096	1144	D1096	T1144	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True		same verse prayer: homage to buddhas, seers with divine eye, bodhisattvas, śrāvakas, bodhicitta; T1144 Gönpo Kyab (Qing) translated from Tibetan
+1115	1593	D1115	T1593	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.868	0.016	False		
+1115	1594	D1115	T1594	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.822	0.016	False		
+1115	1596	D1115	T1596	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.888	0.005	False		
+1115	1597	D1115	T1597	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.841	0.006	False		
+1118	413	D1118	T413	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.868	0.693	False		
+1118	1675	D1118	T1675	same work	BDRC	yes	partial_overlap	0.345	0.424	True	weak	
+1123	1678	D1123	T1678	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Kayatrayastotra and T1678 Fo sanshen zan (Faxian), praises of the dharmakaya, sambhogakaya and nirmanakaya
+1133	1685	D1133	T1685	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 1133 is a hymn of praise to the eight stūpas ascribed to Nāgārjuna (colophon klu sgrub kyis mdzad pa); T1685 is a sūtra spoken by the Buddha listing the eight stūpas plus verses on years spent at places; same topic, different texts
+1147	1680	D1147	T1680	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.916	0.967	True	confirmed	
+1149	1683	D1149	T1683	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Gaṇḍīstotragāthā (Aśvaghoṣa); T1683 is Faxian's transliteration of the same hymn ending with gaṇḍī verse
+1152	625	D1152	T625	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.917	0.013	False		
+1165	1682	D1165	T1682	same work	DharmaNexus vetting		none			False		curated target of a detached file
+1168	1684	D1168	T1684	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Astamahasthanacaityavandanastava by Kashmiri king Sri Harsadeva for his mother; T1684 Ba da lingta fanzan by 戒日王 (Harsa), Sanskrit in transcription
+1169	425	D1169	T425	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.843	0.036	False		
+1169	440	D1169	T440	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.915	0.058	False		
+1169	441	D1169	T441	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.802	0.028	False		
+1800	1661	D1800	T1661	same work	DharmaNexus parallel mining		equivalent	0.921	0.908	False		
+1801	1663	D1801	T1663	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		equivalent	0.828	0.759	False		not the same work (toh:D1801)
+2277	1574	D2277	T1574	same work	DharmaNexus parallel mining		equivalent	1.0	0.977	False		
+2635	939	D2635	T939	same work	DharmaNexus parallel mining		equivalent	0.683	0.726	False		
+2663	880	D2663	T880	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.003	0.594	False		
+2663A	848	D2663A	T848	shares passages (parallel mining)	DharmaNexus parallel mining		shared_passages	0.228	0.183	False		
+2664	848	D2664	T848	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.937	0.16	False		
+2690	999	D2690	T999	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		partial_overlap	0.226	0.313	False		Toh 2690 is Karmavajra's commentary ('bum 'grel) on the Mahāsahasrapramardanī; T999 is the root sūtra (root = Toh 558)
+2694	1361	D2694	T1361	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.684	0.113	False		
+3133	925	D3133	T925	same work	DharmaNexus parallel mining		equivalent	0.861	0.913	False		
+3133	927	D3133	T927	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		near_equivalent	0.786	0.546	False		not the same work (toh:D3133)
+3477	1181	D3477	T1181	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D3477)
+3477	1182	D3477	T1182	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		near_equivalent	0.796	0.492	False		not the same work (toh:D3477)
+3661A	1257	D3661A	T1257	shares passages (parallel mining)	DharmaNexus parallel mining		containment	1.0	0.019	False		
+3721	1687	D3721	T1687	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.974	0.958	True	confirmed	
+3809	1518	D3809	T1518	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.926	0.951	True	confirmed	
+3810	1517	D3810	T1517	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.953	0.934	True	confirmed	
+3813	1516	D3813	T1516	same work	DharmaNexus parallel mining		equivalent	0.755	0.626	True		
+3816	1510	D3816	T1510	same work	BDRC	yes	none			False		
+3816	1510a	D3816	T1510a	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		equivalent	0.936	0.96	True	confirmed	
+3824	1564	D3824	T1564	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		unknown		0.272	True		
+3825	1575	D3825	T1575	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.892	0.813	True	confirmed	
+3828	1631	D3828	T1631	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	containment	0.875	0.124	True	confirmed	
+3829	1564	D3829	T1564	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		partial_overlap	0.573	0.528	False		Akutobhayā vs 中論 (Piṅgala's commentary, Kumārajīva): different commentaries on the same Mūlamadhyamakakārikā
+3832	1631	D3832	T1631	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.866	0.715	True		Vigrahavyavartanivrtti (verses + autocommentary) and T1631 Huizheng lun, which contains verses and commentary
+3833	1576	D3833	T1576	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.898	0.849	True	confirmed	
+3834	1572	D3834	T1572	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Toh 3834 is the bare Akṣaraśataka (28 segs); T1572 百字論 (Bodhiruci) is the text with its commentary, closing verses match (dream, name not thing...)
+3835	1572	D3835	T1572	same work	DharmaNexus parallel mining		equivalent	0.744	0.77	True		
+3836	1651	D3836	T1651	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			True		
+3836	1654	D3836	T1654	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+3837	1651	D3837	T1651	same work	DharmaNexus parallel mining		equivalent	0.743	0.704	False		
+3837	1654	D3837	T1654	same work	DharmaNexus parallel mining		equivalent	0.987	0.878	False		
+3837	1654B	D3837	T1654b	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	T1654B 因緣心論釋 = Pratītyasamutpādahṛdayavyākhyā; same closing verses (rkyen las skyes pa'i don ma mthong / 未見緣生義)
+3840	1574	D3840	T1574	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Bhavasamkranti (Nagarjuna, colophon klu sgrub) and T1574 Dasheng poyou lun (Nagarjuna, Danapala): same opening argument (no birth from non-existence) and close
+3842	1564	D3842	T1564	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		partial_overlap	0.38	0.449	False		Both commentaries on the Mūlamadhyamakakārikā: Buddhapālita (Toh 3842) vs Piṅgala/Kumārajīva 中論; shared verses only (coverage 0.41/0.47)
+3845	1620	D3845	T1620	same work	DharmaNexus parallel mining		equivalent	0.913	0.963	True		
+3845	1621	D3845	T1621	same work	DharmaNexus parallel mining		equivalent	0.919	0.94	True		
+3846	1570	D3846	T1570	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	near_equivalent	0.483	0.987	True	confirmed	
+3849	1620	D3849	T1620	same work	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.978	1.0	True		Hastavāla(prakaraṇa)vṛtti: opening purpose statement (三界...唯以言名 / khams gsum tha snyad tsam) and rope-snake verse; T1620 attributes it to Dignāga, Tib to Āryadeva
+3849	1621	D3849	T1621	same work	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.948	0.998	True		Hastavalavrtti opening (khams gsum pa tha snyad tsam ...) matches T1621 Zhangzhong lun 三界但有假名... with verses and commentary
+3853	1566	D3853	T1566	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.718	0.783	True	confirmed	
+3862	575	D3862	T575	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.006	0.509	False		
+3865	1570	D3865	T1570	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus text check 2026-12-27		none			False		Toh 3865 is Candrakīrti's Catuḥśatakaṭīkā; T1570 廣百論本 is Āryadeva's root verses (chapters 9-16 only)
+3871	1662	D3871	T1662	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.803	0.97	True	confirmed	
+3880	1662	D3880	T1662	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		partial_overlap	0.268	0.491	False		Toh 3880 is a commentary (tātparyapañjikā) on the Bodhicaryāvatāra; T1662 菩提行經 is the root text
+3905	1637	D3905	T1637	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.951	0.93	True	confirmed	
+3913	1663	D3913	T1663	same work	BDRC; DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	equivalent	0.783	0.873	True	confirmed	Bodhicittabhavana opens as a commentary on bodhicitta from 'chos thams cad sems kyis bsgrubs' and the verse dngos po thams cad dang bral ba; T1663 Putixin guanshi opens 如佛所說從心生一切法 ... 離一切性 蘊處界
+3915	1664	D3915	T1664	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.812	0.757	True	confirmed	
+3916	1664	D3916	T1664	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+3917	1664	D3917	T1664	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+3932	411	D3932	T411	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.815	0.011	True		
+3934	1635	D3934	T1635	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.826	0.913	True	confirmed	
+3939	1636	D3939	T1636	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			True		
+3940	1636	D3940	T1636	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		equivalent	0.874	0.92	True		
+3941	1636	D3941	T1636	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.925	0.007	True		
+3958	727	D3958	T727	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		equivalent	0.9	0.955	True		not the same work (toh:D3958)
+3989	1361	D3989	T1361	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.98	0.152	False		
+3991	1531	D3991	T1531	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Both Vasubandhu's commentary on the Gayāśīrṣa (Tib. colophon dbyig gnyen; T1531 天親菩薩造), both end with threefold purity of speaker, teaching and fruit
+3993	1522	D3993	T1522	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.716	0.631	True	confirmed	
+3996	124	D3996	T124	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.006	0.685	False		
+4009	1523	D4009	T1523	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.709	0.821	True	confirmed	
+4011	297	D4011	T297	related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		near_equivalent	0.569	0.809	False		Toh 4011 is a commentary (nibandhana) on the Bhadracarīpraṇidhāna; T297 is the root verses
+4017	1723_02a	D4017		shares passages (parallel mining)	DharmaNexus parallel mining		none			False		
+4017	1723_06b	D4017		shares passages (parallel mining)	DharmaNexus parallel mining		none			False		
+4017	1723_08b	D4017		shares passages (parallel mining)	DharmaNexus parallel mining		none			False		
+4020	1604	D4020	T1604	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	shared_passages	0.127	0.059	True	weak	
+4021	1601	D4021	T1601	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		equivalent	0.894	0.972	True		
+4024	1611	D4024	T1611	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.338	0.069	True	weak	Toh 4024 is the Ratnagotravibhaga verses only; T1611 Jiujing yisheng baoxing lun is the verses with the vyakhya
+4025	1611	D4025	T1611	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		equivalent	0.71	0.633	True		
+4026	1604	D4026	T1604	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		equivalent	0.846	0.791	False		
+4027	1599	D4027	T1599	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.937	0.938	True	confirmed	
+4027	1600	D4027	T1600	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.927	0.909	True	confirmed	
+4035	1579	D4035	T1579	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.981	0.19	False		
+4036	1579	D4036	T1579	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.973	0.135	False		
+4037	1500	D4037	T1500	same work	DharmaNexus vetting		containment	0.042	0.864	False		curated target of a detached file
+4037	1501	D4037	T1501	same work	DharmaNexus vetting		containment	0.056	0.985	False		curated target of a detached file
+4037	1579	D4037	T1579	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.984	0.161	False		
+4037	1581	D4037	T1581	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		partial_overlap	0.538	0.49	True		
+4037	1582	D4037	T1582	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		partial_overlap	0.447	0.484	True		
+4037	1583	D4037	T1583	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+4038	524	D4038	T524	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.019	0.894	False		
+4038	1579	D4038	T1579	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.975	0.275	False		
+4038	1584	D4038	T1584	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.111	0.828	False		
+4038	1615	D4038	T1615	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.033	0.995	False		
+4039	1579	D4039	T1579	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	1.0	0.188	False		
+4040	1579	D4040	T1579	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.85	0.014	False		
+4041	1579	D4041	T1579	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.988	0.02	False		
+4042	1579	D4042	T1579	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		containment	0.956	0.015	False		
+4048	1592	D4048	T1592	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.93	0.953	True	confirmed	
+4048	1593	D4048	T1593	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.949	0.941	True	confirmed	
+4048	1594	D4048	T1594	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.947	0.957	True	confirmed	
+4049	1605	D4049	T1605	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.896	0.883	True	confirmed	
+4049	1606	D4049	T1606	not the same work (rejected on checking)	DharmaNexus vetting		near_equivalent	0.771	0.426	False		not the same work (toh:D4049)
+4050	1595	D4050	T1595	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.27	0.123	True	weak	Vasubandhu Mahāyānasaṃgrahabhāṣya; T1595 (Paramārtha), also T1596/T1597
+4050	1596	D4050	T1596	same work	BDRC; DharmaNexus text check 2026-12-27	yes	partial_overlap	0.535	0.4	True	weak	Vasubandhu's Mahāyānasaṃgrahabhāṣya; Dharmagupta's 攝大乘論釋論
+4050	1597	D4050	T1597	same work	BDRC; DharmaNexus text check 2026-12-27	yes	near_equivalent	0.612	0.426	True	confirmed	Mahayanasamgrahabhasya by Vasubandhu (colophon: dbyig gnyen gyis mdzad) and T1597 She dasheng lun shi by Vasubandhu (Xuanzang)
+4051	1598	D4051	T1598	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.711	0.597	True	confirmed	
+4053	1606	D4053	T1606	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus text check 2026-12-27	yes	equivalent	0.913	0.729	True	confirmed	Abhidharmasamuccayabhāṣya / 大乘阿毘達磨雜集論 (root embedded); mined coverage 0.91/0.71
+4054	1606	D4054	T1606	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.971	0.945	True		T1606 opens with the same dedicatory verses as Toh 4054 (gone beyond ocean of conduct, lord over all dharmas / 超聖行海昇彼岸, 證得一切法自在)
+4055	1586	D4055	T1586	same work	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		near_equivalent	0.952	0.596	True		
+4055	1587	D4055	T1587	not the same work (rejected on checking)	DharmaNexus vetting		none			True		not the same work (toh:D4055)
+4056	1589	D4056	T1589	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			True		
+4056	1591	D4056	T1591	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+4057	1588	D4057	T1588	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.626	0.481	True	confirmed	
+4057	1589	D4057	T1589	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.982	0.835	True	confirmed	
+4057	1590	D4057	T1590	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.961	0.926	True	confirmed	
+4059	1612	D4059	T1612	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.989	0.988	True	confirmed	
+4062	1608	D4062	T1608	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.971	0.979	True	confirmed	
+4062	1609	D4062	T1609	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.984	0.952	True	confirmed	
+4063	1614	D4063	T1614	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.892	1.0	True	confirmed	
+4064	1585	D4064	T1585	not the same work (rejected on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus vetting		none			False		成唯識論 is Xuanzang's compilation of commentaries on the Triṃśikā, not a translation of Sthiramati's bhāṣya
+4066	1613	D4066	T1613	not the same work (rejected on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus vetting	yes	partial_overlap	0.207	0.517	True	weak	not the same work (toh:D4066)
+4082	1500	D4082	T1500	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		near_equivalent	0.516	0.832	False		not the same work (toh:D4082)
+4082	1501	D4082	T1501	not the same work (rejected on checking)	DharmaNexus parallel mining; DharmaNexus vetting		equivalent	0.692	0.936	False		not the same work (toh:D4082)
+4087	1538	D4087	T1538	shares passages (parallel mining)	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.448	0.974	True	confirmed	
+4088	499	D4088	T499	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.038	0.799	False		
+4089	1560	D4089	T1560	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.974	0.975	True	confirmed	
+4090	1558	D4090	T1558	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.88	0.842	True	confirmed	
+4090	1559	D4090	T1559	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.965	0.957	True	confirmed	
+4091	1563	D4091	T1563	not the same work (rejected on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	shared_passages	0.093	0.047	True	weak	Toh 4091 ('dus bzang, 'mdo dang mthun pa') is a brief summary commentary on the Abhidharmakosa (Eltschinger 2019, Brill EB II; Sasaki 1958; de Jong 1962); T1563 is Sanghabhadra's Samayapradipika with its own opening verses
+4092	780	D4092	T780	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.002	0.815	False		
+4092	781	D4092	T781	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.002	0.871	False		
+4092	845	D4092	T845	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.002	0.71	False		
+4094	105	D4094	T105	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.005	0.981	False		
+4094	110	D4094	T110	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.003	0.894	False		
+4094	124	D4094	T124	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.003	0.854	False		
+4094	759	D4094	T759	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.015	0.948	False		
+4094	845	D4094	T845	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.007	0.919	False		
+4098	1554	D4098	T1554	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.904	0.879	True	confirmed	
+4099	213	D4099	T213	same work	DharmaNexus parallel mining		equivalent	0.826	0.884	True		
+4105	1458	D4105	T1458	same work	BDRC; DharmaNexus parallel mining	yes	near_equivalent	0.632	0.592	True	confirmed	
+4123	1459	D4123	T1459	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.888	0.892	True	confirmed	
+4124	1473	D4124	T1473	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D4124)
+4127	1473	D4127	T1473	same work	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.91	0.905	False		Śrāmaṇerakārikā: same verse sequence (homage, rising at night, recitation, washing face and teeth, knocking softly at the teacher's door, water-straining, lion's posture sleep); mined coverage 0.91/0.91; Tib. ascribes to Nāgārjuna
+4144	550	D4144	T550	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.96	0.953	True	confirmed	
+4145	2042	D4145	T2042	not the same work (rejected on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus vetting		none			False		not the same work (toh:D4145)
+4145	2043	D4145	T2043	not the same work (rejected on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus vetting	yes	none			True	untestable	not the same work (toh:D4145)
+4146	2030	D4146	T2030	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Nandimitrāvadāna; Xuanzang's 難提蜜多羅所說法住記
+4150	3	D4150	T3	related version (catalogue says same work; kept separate on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)		none			False		
+4150	160	D4150	T160	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan)	yes	none			True	untestable	
+4152	160	D4152	T160	not the same work (rejected on checking)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus text check 2026-12-27		none			False		Toh 4152 is Haribhatta's Jatakamala; T160 Pusa bensheng man lun is Aryasura's Jatakamala (plus other material)
+4156	192	D4156	T192	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.897	0.935	True	confirmed	
+4158	1656	D4158	T1656	same work	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	equivalent	0.967	0.982	True	confirmed	
+4162	1574	D4162	T1574	same work	DharmaNexus parallel mining		equivalent	0.893	0.958	True		
+4178	727	D4178	T727	same work	DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		equivalent	0.917	0.989	True		Daśākuśalakarmapathanirdeśa by Aśvaghoṣa (Tib. rta dbyangs; T727 馬鳴菩薩集)
+4179	725	D4179	T725	same work	DharmaNexus parallel mining		equivalent	1.0	0.912	True		
+4179	726	D4179	T726	same work	DharmaNexus parallel mining		equivalent	1.0	0.894	True		
+4182	1672	D4182	T1672	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.762	0.792	True	confirmed	
+4182	1673	D4182	T1673	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.865	0.921	True	confirmed	
+4182	1674	D4182	T1674	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.973	0.934	True	confirmed	
+4196	201	D4196	T201	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.812	0.017	False		
+4206	1624	D4206	T1624	same work	DharmaNexus parallel mining		equivalent	0.805	0.88	True		
+4208	1630	D4208	T1630	same work	BDRC; DharmaNexus parallel mining	yes	equivalent	0.951	0.749	True	confirmed	
+4316	1419	D4316	T1419	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	T1419 is the Buddha-spoken iconometry to Śāriputra (Saṃbuddhabhāṣita-pratimālakṣaṇa, root of Toh 4315) with Gönpo Kyab's commentary; Toh 4316 is Ātreya's separate verse treatise
+4346	2131	D4346	T2131	not the same work (rejected on checking)	DharmaNexus vetting		none			False		not the same work (toh:D4346)
+4357	575	D4357	T575	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.007	0.596	False		
+4357	576	D4357	T576	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.007	0.625	False		
+4357	577	D4357	T577	shares passages (parallel mining)	DharmaNexus parallel mining		partial_overlap	0.007	0.577	False		
+4377	293	D4377	T293	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.918	0.006	False		
+4377	296	D4377	T296	same work	DharmaNexus parallel mining		equivalent	0.65	0.948	True		
+4377	297	D4377	T297	same work	DharmaNexus parallel mining		equivalent	0.885	0.775	True		
+4378	310	D4378	T310	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.915	0.001	False		
+4378	1144	D4378	T1144	same work	BDRC; DharmaNexus text check 2026-12-27	yes	none			True	untestable	Arya-maitreya-pranidhanaraja (from the Maitreyapariprccha) and T1144 Mile pusa fayuanwang ji, translated from Tibetan in 1743, gives the Sanskrit title 聖彌勒願王
+4379	663	D4379	T663	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.98	0.084	True		
+4379	664	D4379	T664	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.975	0.045	True		
+4379	665	D4379	T665	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.826	0.033	True		
+4380	663	D4380	T663	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.996	0.014	False		
+4380	664	D4380	T664	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.967	0.007	False		
+4383	1662	D4383	T1662	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.748	0.063	False		
+4388	1656	D4388	T1656	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining	yes	containment	0.92	0.045	True		
+4394	893	D4394	T893	partial (one is part of, or contains, the other)	BDRC; DharmaNexus text check 2026-12-27	yes	none			False		Toh 4394 is a short praṇidhāna excerpted from the Susiddhikara; T893 is the whole tantra (coverage 0.91 vs 0.01)
+4394	893a	D4394	T893a	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.937	0.012	True	confirmed	
+4395	1676	D4395	T1676	same work	DharmaNexus parallel mining		equivalent	0.844	0.991	False		
+4406	1448	D4406	T1448	shares passages (parallel mining)	DharmaNexus parallel mining		containment	0.716	0.002	False		
+4462	1516	D4462	T1516	partial (one is part of, or contains, the other)	DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining; DharmaNexus text check 2026-12-27		containment	0.923	0.126	True		Navaślokī (nine verses): Toh 4462 is the root verses only; T1516 (勝德赤衣=Kambala) is the nine verses with a 2-fascicle commentary; first verse matches

@@ -1,0 +1,67 @@
+D_ref	T_ref	verdict	reason
+525	1011	approved	D525 is the Anantamukhanirhāra-dhāraṇī (Indic title in text) and T1011 (Zhi Qian, Vaiśālī, Maudgalyāyana) is the earliest Chinese translation of the same sūtra; D525 aligns with the sibling versions T1012/T1014/T1016/T1017/T1018.
+525	1013	approved	T1013 (Guṇabhadra, 阿難陀目佉尼呵離陀 = Anantamukhanirhāra transliterated, Vaiśālī) is a translation of the same Anantamukhanirhāra-dhāraṇī as D525.
+525	1015	approved	T1015 (阿難陀目佉尼呵離陀隣尼 = Anantamukhanirhāra-dhāraṇī transliterated) is another Chinese version of D525, 20%/22% aligned despite uneven mining.
+525	1017	approved	T1017 (Jñānagupta, Vaiśālī) aligns 50%/38% with D525 with in-order parallels (mount Sumeru miracle, Amitābha past-life verses): same Anantamukhanirhāra-dhāraṇī.
+525	1018	approved	T1018 出生無邊門陀羅尼經 = Anantamukhanirhāra-dhāraṇī, 55%/34% aligned with D525.
+686	1093	rejected	D686 is the huge Amoghapāśakalparāja (290k syllables, 0.5% aligned); T1093 is only the Amoghapāśahṛdaya, which corresponds to D682 (or to the first chapter of D686, but the pair is not written with chapter notation).
+686	1094	rejected	T1094 (Xuanzang) is the short Amoghapāśahṛdaya matching only folios 3a-6a of the 290k-syllable Kalparāja D686 (0%/22%); its counterpart is D682.
+686	1095	rejected	T1095 (Bodhiruci 不空羂索呪心經) is the Amoghapāśahṛdaya, matching only the opening of D686 (1%/46%); it belongs with D682, not the Kalparāja.
+686	1098	rejected	T1098 is a short Amoghapāśa ritual manual (Amoghavajra) sharing only a few passages with the Kalparāja D686 (0.4%/9%).
+686	1099	rejected	T1099 (Shihu) is the Amoghapāśa(parama)hṛdaya, which corresponds only to D686's opening folios (1%/35%); its counterpart is D682.
+4099	210	rejected	D4099 is Dharmatrāta's Udānavarga (colophon chos skyob, aligns 1301 beads only with T213 法集要頌經); T210 法句經 is a different Dharmapada recension.
+4099	211	rejected	T211 法句譬喻經 is a story-commentary on a Dharmapada, not the Udānavarga D4099 (whose Chinese counterpart is T213).
+4099	212	rejected	T212 出曜經 is a commentary embedding Udānavarga verses, not a translation of the Udānavarga D4099 (counterpart T213).
+4099	326	rejected	T326 is the 35-Buddha confession (extract of the Upāliparipṛcchā); the curator note 'same as 326' refers to Derge D326 (Udānavarga), not Taisho 326.
+914	1011	approved	D914 is the same Anantamukhanirhāra-dhāraṇī as D525 (same text file, Indic title anantamukha...), and T1011 is a Chinese translation of it.
+914	1013	approved	T1013 (Guṇabhadra, transliterated title Anantamukhanirhāra) translates the same dhāraṇī-sūtra as D914 (= D525).
+914	1015	approved	T1015 (transliterated title Anantamukhanirhāra-dhāraṇī) is a Chinese version of D914 (= D525; 20%/22% aligned for D525).
+914	1018	approved	T1018 出生無邊門陀羅尼經 aligns 53%/34% with D914 (= D525): same Anantamukhanirhāra-dhāraṇī.
+438	1108	approved	Taisho 1108 is the 21 Tārā homage praise (CBETA 1108A/1108B), and D438 (Namastāre ekaviṃśati-stotra) aligns 91%/83% and 94%/60% with both parts.
+438	1108a	approved	T1108A 聖救度佛母二十一種禮讚經 (Anzang) is the 21 Tārā praise, 91%/83% aligned verse by verse with D438 (Indic title namastāre ekaviṃśati stotra).
+438	1108b	approved	T1108B is a second Yuan translation of the same 21 Tārā praise, 94% of D438 aligned.
+692	1080	approved	D692 (translated from Chinese by Chos grub) is the Padmacintāmaṇi/如意輪 dhāraṇī-sūtra, and T1080 (Bodhiruci 如意輪陀羅尼經) is a translation of the same sūtra, 58%/31% aligned.
+692	1081	approved	T1081 (Yijing 如意心陀羅尼呪經) is an abridged translation of the same Cintāmaṇicakra dhāraṇī-sūtra as D692, in the T1080-T1083 group (D692 aligns with T1080/T1082).
+692	1083	approved	T1083 (Ratnacinta) names the 秘密無礙…如意摩尼轉輪心陀羅尼, matching D692's title gsang ba'i mdzod thogs pa med pa'i yid bzhin 'khor lo, and the duplicate D898 aligns with it (102 beads).
+885	1005	approved	Taisho 1005 (CBETA 1005A, Amoghavajra 大寶廣博樓閣善住祕密陀羅尼經) is the Mahāmaṇivipulavimāna, aligned 725 beads (90%/65%) with D885.
+885	1005a	approved	T1005A is a translation of the Mahāmaṇivipulavimāna… kalparāja D885 (90%/65%, 725 beads); a different translator is not a reason to keep them separate.
+885	1007	rejected	T1007 牟梨曼陀羅呪經 contains the same root and heart dhāraṇīs (vipulagarbhe maṇiprabhe…), but it is a frameless ritual manual with no sentence alignment, unlike T1005A/T1006 (725 beads): a related text, not a translation of D885.
+16	1703	rejected	T1703 is a Ming commentary (宗泐/如玘 註解) on Kumārajīva's Vajracchedikā, not a translation of D16.
+16	236	approved	T236 (Bodhiruci) is a translation of the Vajracchedikā, 98%/96% aligned with D16, so it is the same work, not merely a related version.
+221	514	approved	T514 諫王經 (Prasenajit admonished on impermanence, five precepts) is the earliest version of the Rājāvavādaka D221, the same sūtra as T515/T516 that align with D221.
+221	516	approved	T516 (Shihu 勝軍王所問經) is the Rājāvavādaka addressed to Prasenajit of Kośala, 46%/43% aligned with D221 (Indic title rājāvavādaka).
+3836	1652	rejected	D3836 is Nāgārjuna's 7-verse Pratītyasamutpādahṛdayakārikā (counterpart T1654); T1652 is Ullaṅgha's different treatise 緣生論 (從一生於三…).
+3836	1653	rejected	T1653 is Amoghavajra's version of Ullaṅgha's 緣生論, a different work from Nāgārjuna's Pratītyasamutpādahṛdayakārikā D3836.
+4082	1500	rejected	D4082 is Śāntarakṣita's Saṃvaraviṃśakavṛtti (colophon), a commentary that quotes the Bodhisattvabhūmi śīla rules; T1500 is the extract of the Bodhisattvabhūmi itself.
+4082	1501	rejected	T1501 is Xuanzang's extract of the Bodhisattvabhūmi śīlapaṭala, quoted in Śāntarakṣita's commentary D4082 (69%/94%), not a translation of that commentary.
+482	1171	rejected	D482 is the full Trailokyavijaya-mahākalparāja (37k syllables); T1171 is a short Mañjuśrī five-syllable ritual sharing one passage (2%/17%).
+482	1172	rejected	T1172 is a one-page Mañjuśrī five-syllable mantra text, not a translation of the Trailokyavijaya-kalparāja D482.
+557	665	approved	D557 is the 21-chapter Suvarṇaprabhāsottama (aligning best with T663/T664), and T665 is Yijing's expanded 31-chapter recension of the same sūtra, 584 beads aligned.
+557	999	rejected	T999 守護大千國土經 is the Mahāsahasrapramardanī, matching D558 (702 beads), not the Suvarṇaprabhāsa D557.
+750	1416	approved	T1416 (Cixian 金剛摧碎陀羅尼) gives the Vajravidāraṇā dhāraṇī (namaś caṇḍavajrapāṇaye… hulu hulu tiṣṭha… amṛte hūṃ phaṭ), the same as D750.
+750	1417	approved	T1417 (Shaluoba, 壞相金剛陀羅尼經) is the Vajravidāraṇā-dhāraṇī with matching mantra and closing verses (bathing the king 108 times), 27%/49% aligned.
+90	233	approved	D90 is the Saptaśatikā Prajñāpāramitā (Ratnakūṭa 46, Mañjuśrī), and T233 (Saṅghabhara) is a translation of the same sūtra; low coverage reflects a doubled Tibetan file and mining gaps.
+90	310(46)	approved	D90's colophon calls it Ratnakūṭa assembly 46 (Saptaśatikā), the exact counterpart of T310(46) 文殊說般若會; 46% of the Tibetan is aligned.
+1043	901	rejected	D1043 is an 83-syllable spell for memorizing 100 ślokas; T901 is the 12-juan 陀羅尼集經 anthology.
+1118	413	approved	T413 法身讚 is Nāgārjuna's Dharmadhātustava D1118 verse by verse (87%/69% aligned) despite its sūtra-style title, so it is the same work.
+177	774	rejected	D177 is the short Mañjuśrīnirdeśa (568 syllables), while T774 大乘四法經 aligns only with D252 (253 beads); this is a wrong catalog link.
+24	310(46)	approved	D24 is the same Saptaśatikā text as D90 (shared file), and its colophon identifies it as Ratnakūṭa assembly 46 = T310(46).
+31	110	approved	Both texts are the Dharmacakrapravartana at Ṛṣipatana to the five monks (four truths in three turnings); D31 is translated from the Pali tradition, so the wording differs from Yijing's T110.
+334	791	approved	T791 (Nandi the upāsaka, ten evils of killing, etc.) is the Nandika-sūtra D334, 68%/58% aligned.
+3477	1182	approved	D3477 Ekākṣarakatipayaprayoga gives the same one-syllable vidyārāja praise and remedies in the same order as T1182 (toothstick, ear, arrow, barren woman; 80% of the Tibetan aligned), and T1182 adds a sūtra frame.
+3812	1516	rejected	D3812 is Kambala's nine root verses only; T1516 (by 勝德赤衣 = Kambala) is the verses plus commentary, aligning with Kambala's ṭīkā D3813 (75%/63%).
+4011	297	rejected	D4011 is Nāgārjuna's nibandhana commentary on the Bhadracaryāpraṇidhāna; T297 is the root verses only.
+4049	1606	rejected	T1606 is Sthiramati's Abhidharmasamuccayavyākhyā 雜集論 (root plus bhāṣya blended), a commentary embedding D4049's root text; the root text's counterpart is T1605.
+4095	1559	rejected	D4095 is Dignāga's Abhidharmakośa-Marmapradīpa (colophon phyogs kyi glang po), a digest of the Kośa; T1559 is Paramārtha's Kośabhāṣya (counterpart D4090).
+4316	1419	rejected	D4316 is Ātreya's verse treatise Pratimāmānalakṣaṇa; T1419 is the Saṃbuddhabhāṣita iconometry with Gönpo Kyab's Qing commentary.
+479	866	rejected	T866 (Vajrabodhi) is an abridged ritual manual drawn from the Sarvatathāgatatattvasaṃgraha (14%/32%); the full counterpart of D479 is T882.
+559	983	rejected	T983A is Amoghavajra's painting and maṇḍala ritual for the peacock queen, and T983B is a list of Sanskrit mantras; D559 Mahāmāyūrī corresponds to T982/T984/T985.
+591	977	approved	T977 (Yuan, translated from Tibetan) is the Sitātapatrā aparājitā dhāraṇī with the same mantra and text as D591 (66%/58%), plus a ritual preface and praise.
+617	77	rejected	D617 is set in Rājagṛha with a deva visiting a monk on the Tapodā bank (the MA 165 / MN 133 sūtra), whereas T77 is the Lomasakaṅgiya sūtra (MN 134); they share only the bhadrakarātra verses.
+662	1162	approved	D662 Vasudhārā-dhāraṇī for the householder Sucandra matches T1162 (Xuanzang, Kauśāmbī, 持世 = Vasudhārā); D662 aligns with sibling versions T1163/T1164.
+68	326	rejected	T326 is only the 35-Buddha confession extracted from the Upāliparipṛcchā (89% of it is contained in D68's folios 120a-121b, i.e. 9% of D68); the full counterpart is T310(24).
+757	1243	approved	T1243 (Fahu 大力明王經) is the Mahābala-sūtra D757 (Vajrapāṇi, Subhūti dialogue), 59%/45% aligned.
+805	895	approved	Taisho 895 (CBETA 895a/895b) is the Subāhuparipṛcchā, aligned with D805 (389 and 182 beads; also T896 with 422).
+856	1347	approved	T1347 (Shihu, Ganges bank, four guardian kings, averting untimely death) is a late translation of the Sarvabuddhāṅgavatī D856, whose earlier version T1346 aligns 80%/54%.
+916	1360	approved	T1360 (Xuanzang 六門陀羅尼經, Śuddhāvāsa heaven) is the Ṣaṇmukhī-dhāraṇī = D916 (same text as D141/D526).
+988	1256	approved	Both texts are the Mārīcī-dhāraṇī spoken to the monks at Jetavana, Śrāvastī (the goddess who goes before sun and moon and is unseen and ungraspable), so they are the same sūtra.

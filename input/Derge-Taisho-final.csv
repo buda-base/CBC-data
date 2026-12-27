@@ -1,0 +1,672 @@
+D,T,type,source,evidence
+1,"1428,1449",rejected,dharmamitra_new,"Dharmamitra keeps them as separate related versions; Dharmamitra rejected the pair, no alignment support"
+1-1,1444,approved,other,BDRC list + Dharmamitra
+1-17,1450,approved,other,mitra alignment + BDRC list
+1-3,1446,approved,other,mitra alignment + BDRC list
+1-4,1445,approved,other,mitra alignment + BDRC list
+1-5,1447,approved,other,mitra alignment + BDRC list
+1-6,1448,approved,other,"reviewed: Chapter 6 of the Mūlasarvāstivāda Vinayavastu is the bhaiṣajyavastu (sman gyi gzhi), the same text as T1448 根本說一切有部毘奈耶藥事; the low coverage is the usual mitra recall problem for vinaya."
+2,1454,approved,other,"reviewed: Both are the Mūlasarvāstivāda bhikṣu-prātimokṣa (D2 colophon; T1454 根本說一切有部戒經), 94%/98% aligned; Dharmamitra's 'related version' is wrong."
+2,"1422b,1436,1455,1460",rejected,dharmamitra_new,"Dharmamitra keeps them as separate related versions; reviewed: T1422b is the Mahīśāsaka (五分/彌沙塞) prātimokṣa, while D2 is explicitly Mūlasarvāstivāda (colophon); they are different schools' prātimokṣas despite shared rule formulas.; reviewed: T1436 is the Sarvāstivāda (十誦) bhikṣu-prātimokṣa, a distinct school version from D2's Mūlasarvāstivāda prātimokṣa; the 78% alignment reflects the shared rule wording.; reviewed: T1460 解脫戒經 is explicitly the Kāśyapīya (出迦葉毘部) prātimokṣa, a different school text from D2's Mūlasarvāstivāda one."
+3,1442,approved,other,BDRC list + Dharmamitra
+4,1455,approved,other,mitra alignment + Dharmamitra + BDRC list
+4,"1426,1429,1430,1436,1437,1454",rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support; reviewed: D4 is the bhikṣuṇī-prātimokṣa (dge slong ma'i so sor thar pa'i mdo) whereas T1454 is the bhikṣu prātimokṣa; D4's counterpart is T1455."
+5,1443,approved,other,BDRC list + Dharmamitra
+6,1451,approved,other,"reviewed: Both are the Mūlasarvāstivāda Kṣudrakavastu (T1451 Yijing 毘奈耶雜事), 79%/84% aligned over all 40 juans (13488 beads); Dharmamitra's 'shares passages' is wrong."
+7,1435,rejected,other,"reviewed: D7 is the Mūlasarvāstivāda Vinaya-uttaragrantha, whereas T1435 Shisong lü is the complete Sarvāstivāda Vinaya of another school; there is no alignment."
+7a,1452,approved,dharmamitra_new,"reviewed: Yijing's Mūlasarvāstivāda Nidāna & Mātṛkā (根本說一切有部尼陀那目得迦) correspond to the Uttaragrantha, 78% of D7a / 59% of T1452 aligned in sequence."
+7a,1435,rejected,other,"reviewed: T1435 is the Sarvāstivāda Daśabhāṇavāravinaya (十誦律), a different school's Vinaya from the Mūlasarvāstivāda Uttaragrantha; only 2%/0% aligned on a stock list."
+8,220(1),approved,other,BDRC list + low-coverage mutual-best alignment
+8,"221,222,223,1509",rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+9,"220(2),221,222,223",approved,other,BDRC list + Dharmamitra; BDRC list + low-coverage mutual-best alignment
+10,220(3),approved,other,BDRC list only (not testable with mitra)
+12,"220(4),220(5),224,225,226,227,228",approved,other,BDRC list + Dharmamitra; BDRC list only (not testable with mitra); mitra alignment + Dharmamitra + BDRC list
+13,229,approved,other,mitra alignment + Dharmamitra + BDRC list
+14,220(16),approved,other,mitra alignment + BDRC list
+14,231,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+15,260,approved,other,BDRC list + Dharmamitra
+16,"220(9),235,236,237,238,239",approved,other,"mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list; reviewed: T236 (Bodhiruci) is a translation of the Vajracchedikā, 98%/96% aligned with D16, so it is the same work, not merely a related version."
+16,1703,rejected,dharmamitra_new,"reviewed: T1703 is a Ming commentary (宗泐/如玘 註解) on Kumārajīva's Vajracchedikā, not a translation of D16."
+17,"220(10),240,241,242,243,244",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D17 Adhyardhaśatikā Prajñāpāramitānaya matches the 10th assembly 般若理趣分: the aligned passages (purity of all dharmas, abhiṣeka gift, vajra-samādhi) are the same text, and coverage is low only because the D17 file merges editions.; reviewed: T244 juan 1 opens with the Adhyardhaśatikā (D17=D489), the rest is the Paramādya: part of"
+18,248,approved,other,BDRC list + Dharmamitra
+19,249,approved,other,BDRC list + Dharmamitra
+21,"250,251,252,253,254,255,256,257",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+"22,530",258,approved,other,mitra alignment + Dharmamitra + BDRC list
+24,"220(7),232,233,310(46)",approved,other,"BDRC list + Dharmamitra; mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list; reviewed: D24 is the same Saptaśatikā text as D90 (shared file), and its colophon identifies it as Ratnakūṭa assembly 46 = T310(46)."
+25,230,approved,other,BDRC list + Dharmamitra
+31,"109,110",approved,other,"BDRC list + Dharmamitra; reviewed: Both texts are the Dharmacakrapravartana at Ṛṣipatana to the five monks (four truths in three turnings); D31 is translated from the Pali tradition, so the wording differs from Yijing's T110."
+33,1245,approved,other,BDRC list + Dharmamitra
+"33,656,1061",1244,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+"34,1062",19,approved,other,BDRC list + Dharmamitra
+36,138,approved,other,BDRC list + Dharmamitra
+39,597,approved,other,BDRC list + Dharmamitra
+44,"278,279",approved,other,BDRC list + Dharmamitra
+44-31,"285,286,287",approved,other,"mitra alignment + BDRC list; reviewed: D44 chapter 31 is 'sa bcu'i le'u' (the Daśabhūmika; colophon 'sum cu rtsa gcig pa', 67a-234b in the third volume), and T285 aligns with that chapter (23% of the Chinese, score 0.94).; reviewed: T286 十住經 (Kumārajīva) is the Daśabhūmika and aligns with D44 chapter 31, sa bcu'i le'u (559 beads, score 0.97)."
+44-37,"289,290",approved,other,BDRC list only (not testable with mitra)
+44-45,"293,294,295",approved,other,"BDRC list only (not testable with mitra); mitra alignment + BDRC list; reviewed: D44 chapter 45 is the Gaṇḍavyūha (sdong pos brgyan pa), and T293 (Prajña, 40 juan) is the Gaṇḍavyūha; the Bhadracarī at the end of ch. 45 aligns with T293 juan 40."
+44-45E,"296,297",approved,other,mitra alignment + BDRC list
+45,"310(1),311",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+45,"330,331",rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+46,310(2),approved,other,mitra alignment + BDRC list
+47,"310(3),312",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+48,310(4),approved,other,mitra alignment + BDRC list
+49,"310(5),360,361,362,363,364",approved,other,BDRC list + Dharmamitra; mitra alignment + BDRC list
+50,"310(6),313",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+51,310(7),approved,other,mitra alignment + BDRC list
+52,310(8),approved,other,mitra alignment + BDRC list
+53,"310(9),314",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+54,"310(10),315",approved,other,BDRC list + Dharmamitra; mitra alignment + BDRC list
+55,310(11),approved,other,mitra alignment + BDRC list
+56,"310(12),316",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+57,310(14),approved,other,mitra alignment + BDRC list
+58,"310(13),317",approved,other,BDRC list + Dharmamitra; mitra alignment + BDRC list
+59,"310(15),318,319",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+60,"310(16),320",approved,other,BDRC list + Dharmamitra; mitra alignment + BDRC list
+61,310(17),approved,other,mitra alignment + BDRC list
+62,170,approved,dharmamitra_new,mitra alignment + Dharmamitra
+62,"310(18),321",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+62,"371,372",rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+63,"310(19),322,323",approved,other,BDRC list + Dharmamitra; mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+64,310(20),approved,other,mitra alignment + BDRC list
+65,"310(21),324",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+66,310(22),approved,other,mitra alignment + BDRC list
+66,591,rejected,dharmamitra_new,"reviewed: T591 aligns (93%) only with the last ~40% of D66 (mitra folios 55a-67b out of 36a-67b, the part where Mañjuśrī teaches the merchant-devaputra); it is a partial text, and D66's full parallel is T310(22)."
+67,310(23),approved,other,mitra alignment + BDRC list
+68,"310(24),325",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+68,326,rejected,other,"reviewed: T326 is only the 35-Buddha confession extracted from the Upāliparipṛcchā (89% of it is contained in D68's folios 120a-121b, i.e. 9% of D68); the full counterpart is T310(24)."
+69,"310(25),327",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+70,310(26),approved,other,mitra alignment + BDRC list
+71,"310(27),328,329",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+72,"310(28),330,331",approved,other,BDRC list + Dharmamitra; mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+73,"310(29),332,333",approved,other,BDRC list + Dharmamitra; mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+74,"310(30),334,335,336",approved,other,BDRC list + Dharmamitra; mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+75,310(31),approved,other,mitra alignment + BDRC list
+76,"310(32),337",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+77,"310(33),338,339",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+78,310(34),approved,other,mitra alignment + Dharmamitra + BDRC list
+79,"310(35),340",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+80,"310(36),341,342",approved,other,"BDRC list + Dharmamitra; mitra alignment + BDRC list; reviewed: T341 is Vimokṣaprajña's separate translation of the Susthitamati-devaputra-paripṛcchā, the same work as D80 (Ratnakūṭa 36): 79%/77% aligned, 1077 beads."
+81,"310(37),343,344",approved,other,BDRC list + Dharmamitra
+82,"310(38),345,346",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+83,"310(39),347",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+84,310(40),approved,other,mitra alignment + BDRC list
+85,"310(42),349",approved,dharmamitra_new,"mitra alignment + Dharmamitra; reviewed: D85 aligns only with assembly 42 of T310 (175 lines, juan 111); the BDRC list had D85/D86 swapped"
+85,"310(41),348",rejected,other,"Dharmamitra rejected the pair, no alignment support; reviewed: D85 (Tibetan Ratnakūṭa 41) is the Maitreyaparipṛcchā and aligns 60% with Chinese assembly 42 (彌勒菩薩所問會, juan 111) and T349; T310(41) 問八法會 corresponds to D86."
+86,"310(41),348",approved,dharmamitra_new,"reviewed: D86 aligns only with assembly 41 of T310 (73 lines, juan 111); the BDRC list had D85/D86 swapped; reviewed: T348 lists the eight dharmas of the Maitreya eight-dharma text = D86 (Dharmamitra note); the BDRC list had D85/D86 swapped"
+86,"310(42),349",rejected,other,"reviewed: D86 aligns with assembly 41, not 42 (73 vs 1 lines); assembly 42 is D85; the Taisho text aligns with another Derge text, Dharmamitra rejected the pair"
+87,"310(43),350,351,352",approved,other,BDRC list + Dharmamitra; mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+88,310(44),approved,other,mitra alignment + BDRC list
+89,310(45),approved,other,mitra alignment + BDRC list
+90,"220(7),232,233,310(46)",approved,other,"mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list; reviewed: D90 is the Saptaśatikā Prajñāpāramitā (Ratnakūṭa 46, Mañjuśrī), and T233 (Saṅghabhara) is a translation of the same sūtra; low coverage reflects a doubled Tibetan file and mining gaps.; reviewed: D90's colophon calls it Ratnakūṭa assembly 46 (Saptaśatikā), the exact counterpart of T310(46) 文殊說般若會; 46% of the Tibetan is aligned."
+91,310(47),approved,other,mitra alignment + BDRC list
+92,"310(48),353",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+93,"310(49),354",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+94,425,approved,other,BDRC list + Dharmamitra
+95,"186,187",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+95,190,rejected,dharmamitra_new,"reviewed: T190 佛本行集經 is the Abhiniṣkramaṇasūtra (a Dharmaguptaka-related biography in 60 juans), a different work from the Lalitavistara (only 3%/1% aligned); D95's parallels are T186/T187."
+96,"817,818",approved,other,mitra alignment + Dharmamitra + BDRC list
+97,589,approved,other,mitra alignment + Dharmamitra + BDRC list
+98,1375,approved,other,mitra alignment + Dharmamitra + BDRC list
+100,"357,358,359",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+101,657,approved,other,BDRC list + Dharmamitra
+102,"423,424",approved,other,mitra alignment + Dharmamitra + BDRC list
+103,484,approved,other,mitra alignment + Dharmamitra + BDRC list
+"104,268","289,290",approved,other,BDRC list + Dharmamitra
+105,486,approved,other,BDRC list + Dharmamitra
+106,"675,676,677,678,679",approved,other,mitra alignment + Dharmamitra + BDRC list
+"107,108","670,671,672",approved,other,mitra alignment + Dharmamitra + BDRC list
+108,1789,rejected,dharmamitra_new,"reviewed: T1789 is a Ming-dynasty commentary (楞伽阿跋多羅寶經註解, 1378) embedding Guṇabhadra's Laṅkāvatāra; the root of D108 (translated from Chinese) is T670, not this commentary."
+109,"464,465,466,467",approved,other,mitra alignment + Dharmamitra + BDRC list
+109,1531,rejected,dharmamitra_new,"reviewed: T1531 is Vasubandhu's commentary on the Gayāśīrṣa; D109 is the root sutra, and the 74% alignment comes from the sutra passages the commentary quotes."
+110,"681,682",approved,other,mitra alignment + Dharmamitra + BDRC list
+111,380,approved,other,mitra alignment + Dharmamitra + BDRC list
+112,"157,158",approved,other,mitra alignment + Dharmamitra + BDRC list
+113,"262,263,264",approved,other,mitra alignment + Dharmamitra + BDRC list
+"114,527",1374,approved,other,mitra alignment + Dharmamitra + BDRC list
+115,"366,367",approved,other,mitra alignment + Dharmamitra + BDRC list
+115,2827,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+116,1050,approved,other,mitra alignment + Dharmamitra + BDRC list
+117,"461,462",approved,other,mitra alignment + Dharmamitra + BDRC list
+118,"355,356",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+119,"374,375,376",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+"119,120",390,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+120,"374,375,376",approved,other,mitra alignment + Dharmamitra + BDRC list
+121,390,approved,other,BDRC list + Dharmamitra
+121,"374,375,376",rejected,other,"Dharmamitra rejected the pair, no alignment support"
+"123,220",653,approved,other,mitra alignment + Dharmamitra + BDRC list
+127,639,approved,other,mitra alignment + Dharmamitra + BDRC list
+127,"640,641",rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+129,648,approved,other,BDRC list + low-coverage mutual-best alignment
+130,"371,372",approved,other,mitra alignment + Dharmamitra + BDRC list
+131,"632,633,634",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+131,631,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+132,642,approved,other,mitra alignment + Dharmamitra + BDRC list
+133,"416,417,418,419",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+133,"414,415",rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+134,"381,382",approved,other,mitra alignment + Dharmamitra + BDRC list
+135,273,approved,other,mitra alignment + Dharmamitra + BDRC list
+136,"378,379",approved,other,mitra alignment + Dharmamitra + BDRC list
+138,"397(9),402",approved,other,mitra alignment + Dharmamitra + BDRC list
+139,"1344,1345",approved,other,mitra alignment + Dharmamitra + BDRC list
+140,"1009,1011,1012,1013,1014,1015,1016,1017,1018",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+141,1360,approved,other,BDRC list + Dharmamitra
+142,654,approved,other,mitra alignment + Dharmamitra + BDRC list
+"145,847",299,approved,other,mitra alignment + Dharmamitra + BDRC list
+146,"271,272",approved,other,mitra alignment + Dharmamitra + BDRC list
+146,270,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+147,"397(1),397(2),398",approved,other,"mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list; reviewed: The first section of T397 (瓔珞品 + 陀羅尼自在王品, juans 1-4) is the Tathāgatamahākaruṇānirdeśa: 71% of D147 aligned, all inside juans 1-4; Dharmamitra rejected it against the whole T397."
+148,"397(8),404",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+149,"310(42),349",rejected,other,"reviewed: According to 84000, D149 is a very brief sutra on the merit of teaching a single verse with no known Chinese translation; T310(42) is the counterpart of D85 (mitra 60% of D85).; reviewed: D149 is a very brief sutra on the merit of teaching a verse (84000: no Chinese translation); T349 is Dharmarakṣa's version of the Maitreya vow sutra and aligns with D85 (188 beads)."
+151,544,approved,other,mitra alignment + Dharmamitra + BDRC list
+152,"397(5),400",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+153,598,approved,other,mitra alignment + Dharmamitra + BDRC list
+154,600,approved,dharmamitra_new,mitra alignment + Dharmamitra
+154,601,approved,other,mitra alignment + Dharmamitra + BDRC list
+155,599,approved,other,BDRC list + Dharmamitra
+156,635,approved,other,mitra alignment + Dharmamitra + BDRC list
+157,"624,625",approved,other,BDRC list + Dharmamitra
+160,"585,586,587",approved,other,mitra alignment + Dharmamitra + BDRC list
+161,588,approved,other,mitra alignment + Dharmamitra + BDRC list
+163,433,approved,other,mitra alignment + Dharmamitra + BDRC list
+164,437,approved,other,BDRC list + Dharmamitra
+165,533,approved,other,BDRC list + Dharmamitra
+167,"420,421",approved,other,mitra alignment + Dharmamitra + BDRC list
+169,"397(3),399",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D169 Mahāyānopadeśa is the Ratnadārikā sūtra; 60% of it aligns with the 寶女品 (chapter 3, juans 5-6) of T397 with a mean score of 0.94."
+170,"567,568",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+171,"559,560,561",approved,other,BDRC list + Dharmamitra
+172,"473,661,662",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+173,1643,approved,dharmamitra_new,mitra alignment
+173,846,approved,other,mitra alignment + Dharmamitra + BDRC list
+174,"481,482",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+175,"397(12),403",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+176,"474,475,476",approved,other,mitra alignment + Dharmamitra + BDRC list
+177,774,rejected,other,"reviewed: D177 is the short Mañjuśrīnirdeśa (568 syllables), while T774 大乘四法經 aligns only with D252 (253 beads); this is a wrong catalog link."
+178,472,approved,other,BDRC list + Dharmamitra
+179,"460,1489,1490",approved,other,mitra alignment + Dharmamitra + BDRC list
+180,"650,651,652",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+181,"220(11),220(12),220(13),220(14),220(15)",approved,other,"reviewed: D181 Pañcapāramitānirdeśa has five sections (dāna, śīla, kṣānti, vīrya, dhyāna) matching assemblies 11-15 in order; the dāna section aligns with assembly 11 (205 beads, score 0.94), so each assembly is one part of this single Tibetan work.; reviewed: Not mined, but D181 has a separate vīrya-pāramitā section (ending at 103a) between the kṣānti and dhyāna sections, which correspond to assemblies 13 and 15, so assembly 14 (vīrya) is that section.; reviewed: The dhyāna section of D181 (65a-76b) aligns with assembly 15, the dhyāna-pāramitā part (158 beads, score 0.95), including the sun/firefly simile and the Pūrṇa dialogue.; reviewed: The kṣānti section of D181 (54a-56b, ending 94a in the file) aligns with assembly 13, the kṣānti-pāramitā part; the opening and the Pūrṇa/Śāriputra dialogue match.; reviewed: The śīla section of D181 (33b-52b) aligns with assembly 12, the śīla-pāramitā part (260 beads, score 0.91)."
+183,705,approved,other,mitra alignment + Dharmamitra + BDRC list
+184,488,approved,other,mitra alignment + Dharmamitra + BDRC list
+185,"302,303,304",approved,other,BDRC list + Dharmamitra
+190,"565,566",approved,other,mitra alignment + Dharmamitra + BDRC list
+191,480,approved,other,mitra alignment + Dharmamitra + BDRC list
+192,573,approved,other,mitra alignment + Dharmamitra + BDRC list
+193,1253,approved,dharmamitra_new,mitra alignment + Dharmamitra
+195,190,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+196,"470,471",approved,other,mitra alignment + Dharmamitra + BDRC list
+199,452,approved,other,mitra alignment + Dharmamitra + BDRC list
+200,807,approved,other,mitra alignment + Dharmamitra + BDRC list
+201,305,approved,other,BDRC list + Dharmamitra
+202,"645,646",approved,other,mitra alignment + Dharmamitra + BDRC list
+204,702,approved,other,mitra alignment + Dharmamitra + BDRC list
+207,"813,814",approved,other,mitra alignment + Dharmamitra + BDRC list
+209,"835,836",approved,other,mitra alignment + Dharmamitra + BDRC list
+210,"708,709,710,711,712",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+211,124,approved,other,mitra alignment + Dharmamitra + BDRC list
+211,718,rejected,dharmamitra_new,"reviewed: D211 is set in Śrāvastī and addressed to the monks, giving the ādi and vibhaṅga of the 12 links; T718 is set at the bodhi tree with Brahmā and shares only the stock link definitions (counterpart of D211 is T124)."
+211,123,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+213,120,approved,other,mitra alignment + Dharmamitra + BDRC list
+213,"118,119",rejected,other,"reviewed: T118 (Dharmarakṣa, 2.4k chars) is the Āgama-type Aṅgulimāla conversion story; D213 is the 61k-syllable Mahāyāna Aṅgulimālīya, whose counterpart is T120 (2065 beads).; reviewed: T119 (Faju) is the short Āgama-type Aṅgulimāla story; D213 Mahāyāna Aṅgulimālīya corresponds to T120."
+216,"626,627,628,629",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+217,545,approved,other,BDRC list + Dharmamitra
+218,1494,approved,other,mitra alignment + Dharmamitra + BDRC list
+219,"1491,1493",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+221,"514,515,516",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T514 諫王經 (Prasenajit admonished on impermanence, five precepts) is the earliest version of the Rājāvavādaka D221, the same sūtra as T515/T516 that align with D221.; reviewed: T516 (Shihu 勝軍王所問經) is the Rājāvavādaka addressed to Prasenajit of Kośala, 46%/43% aligned with D221 (Indic title rājāvavādaka)."
+222,270,approved,other,mitra alignment + Dharmamitra + BDRC list
+223,"815,816",approved,dharmamitra_new,mitra alignment + Dharmamitra
+226,"575,576,577",approved,other,mitra alignment + Dharmamitra + BDRC list
+227,"274,275",approved,other,mitra alignment + Dharmamitra + BDRC list
+228,810,approved,other,mitra alignment + Dharmamitra + BDRC list
+230,397(16),approved,other,mitra alignment + BDRC list
+231,660,approved,dharmamitra_new,"reviewed: 寶雨經 is the Ratnamegha (Gayāśīrṣa, 止一切蓋 = Sarvanīvaraṇaviṣkambhin), 93%/92% aligned."
+231,"489,658,659",approved,other,"BDRC list + Dharmamitra; reviewed: Dharmarakṣa's 除蓋障菩薩所問經 is the Ratnamegha (colophon: 亦名寶雲), 90%/88% aligned; Dharmamitra's ""related version"" is too cautious.; reviewed: 大乘寶雲經 is the Ratnamegha (Gayāśīrṣa, Sarvanīvaraṇaviṣkambhin), 73%/71% aligned throughout."
+232,387,approved,other,BDRC list + Dharmamitra
+232,"989,991,992,993",rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+235,"989,991,992,993",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+236,945,approved,other,part-of relation: mitra containment + Dharmamitra shared passages + BDRC list
+237,945,approved,other,BDRC list only (not testable with mitra)
+238,761,approved,other,mitra alignment + Dharmamitra + BDRC list
+239,"410,411",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+240,"266,267,268",approved,other,mitra alignment + Dharmamitra + BDRC list
+241,356,approved,other,BDRC list + Dharmamitra
+241,355,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+"242,809",998,approved,other,mitra alignment + Dharmamitra + BDRC list
+243,2883,approved,other,BDRC list + Dharmamitra
+245,1537,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+246,"833,834",approved,other,mitra alignment + Dharmamitra + BDRC list
+251,"772,773",approved,other,"reviewed: 大乘四法經 is the Caturdharmaka: Śrāvastī, four things never to be given up even at the cost of life (bodhicitta, kalyāṇamitra, kṣānti-sauratya, araṇya), closing lion verse, identical to D251.; reviewed: 菩薩修行四法經 (also Divākara) has the same four dharmas in the same order with the closing lion verse, so it is a second rendering of the same Caturdharmaka (T771 is the unrelated 四品學法經)."
+252,774,approved,other,mitra alignment + Dharmamitra + BDRC list
+256,1484,approved,other,mitra alignment + Dharmamitra + BDRC list
+257,397(14),approved,other,mitra alignment + BDRC list
+258,"666,667",approved,other,mitra alignment + Dharmamitra + BDRC list
+259,"828,829,830",approved,other,mitra alignment + Dharmamitra + BDRC list
+260,"405,406,407,408",approved,other,mitra alignment + Dharmamitra + BDRC list
+261,"310(38),345,346",approved,other,mitra alignment + Dharmamitra + BDRC list
+262,443,approved,other,BDRC list + Dharmamitra
+264,2871,approved,other,BDRC list only (not testable with mitra)
+266,434,approved,other,mitra alignment + Dharmamitra + BDRC list
+269,435,approved,other,mitra alignment + Dharmamitra + BDRC list
+270,"1147,1333,1334",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+271,"427,428,430,431",approved,other,"BDRC list + Dharmamitra; reviewed: Dharmarakṣa's 八陽神呪經 is the Aṣṭabuddhaka: addressed to Śāriputra, 8 eastern buddhas at 1-8 Ganges distances, first land 不可勝 = gzhan gyis mi thub pa, second buddha 月英幢王 ≈ dbang po'i tog gi rgyal mtshan gyi rgyal po (Rājagṛha setting differs).; reviewed: Jñānagupta's 八佛名號經 is the Aṣṭabuddhaka (Śrāvastī, Śāriputra, 1-8 Ganges distances), 36%/54% aligned including the verses."
+271,429,rejected,other,"reviewed: 八部佛名經 is a different eight-buddha text: Vaiśālī, householder's son 善作 and Śakra as interlocutors, buddhas without Ganges distances and with different names; only the theme is shared."
+272,310(34),approved,other,mitra alignment + BDRC list
+273,"1348,1349",approved,other,BDRC list + Dharmamitra
+274,438,approved,other,mitra alignment + Dharmamitra + BDRC list
+275,680,approved,other,mitra alignment + Dharmamitra + BDRC list
+276,"811,831",approved,other,mitra alignment + Dharmamitra
+277,"427,428",approved,dharmamitra_new,"mitra alignment + Dharmamitra; reviewed: T427 (Zhi Qian, 八吉祥神呪經) is the eight Buddhas of the east, taught to Śāriputra, which is the content of D277; D277 also aligns with the parallel versions T428/T430/T431."
+277,"430,431",approved,other,mitra alignment + Dharmamitra + BDRC list
+277,429,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+278,429,approved,other,Dharmamitra (checked) + BDRC notes
+287,721(1-18),approved,other,Dharmamitra (checked)
+287,728,rejected,other,Dharmamitra keeps them as separate related versions
+289,"26(62),41",approved,other,mitra alignment; mitra alignment + Dharmamitra + BDRC list
+290,26(190),approved,other,mitra alignment
+291,26(191),approved,other,mitra alignment
+292,99(980),approved,other,mitra alignment
+296,99(1226),approved,other,mitra alignment
+297,776,approved,other,"reviewed: T776 ends naming the text 四品法門 / 法鏡 / 甘露鼓 / 多界, exactly D297's chos kyi me long / bdud rtsi'i rnga bo che / khams mang po; this is the same Bahudhātuka sutra."
+301,99,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+303,1497,approved,dharmamitra_new,mitra alignment + Dharmamitra
+307,759,approved,other,mitra alignment + Dharmamitra + BDRC list
+309,801,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+310,758,approved,other,mitra alignment + Dharmamitra + BDRC list
+310,801,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+312,1048,approved,dharmamitra_new,"reviewed: Fatian's 大護明大陀羅尼經 is the Vaiśālīpraveśa: Buddha goes with Ānanda to Vaiśālī's Āmrapālī grove, Ānanda recites ""visarata"" ×4 at the threshold, same dhāraṇī."
+"313,617,974",1362,approved,other,mitra alignment + Dharmamitra + BDRC list
+313,77,rejected,dharmamitra_new,"reviewed: T77 is the Lomasakaṅgiya Bhadrakarātrī discourse (MA166 type, Sakka cave, with a full exposition); D313 is a different Mahāyāna rakṣā version (an anonymous bhikṣu at Tapoda, Rājagṛha, a short teaching plus long dhāraṇīs); they share only the verses and formulas."
+316,"762,763",rejected,other,"reviewed: D316 is the very short Catuḥsatya-sūtra (556 syllables), while T762 決定義經 is the Arthaviniścaya, which mitra aligns with D317 (106 beads); the BDRC note itself points to SA/EA four-truth sūtras.; reviewed: T763 法乘義決定經 is another Arthaviniścaya translation (it aligns with D317, 93 beads); it is unrelated to the short four-truths sūtra D316."
+317,"762,763",approved,other,BDRC list + Dharmamitra
+318,"97,98",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+319,"688,689",approved,other,BDRC list + Dharmamitra
+319,704,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+321,700,approved,other,mitra alignment + Dharmamitra + BDRC list
+326,"210,211,212,213",approved,other,BDRC list only (not testable with mitra); mitra alignment + Dharmamitra + BDRC list
+329,592,approved,other,mitra alignment + Dharmamitra + BDRC list
+330,99(1299),approved,other,mitra alignment
+331,100,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+332,704,approved,other,mitra alignment + Dharmamitra + BDRC list
+334,791,approved,dharmamitra_new,"reviewed: T791 (Nandi the upāsaka, ten evils of killing, etc.) is the Nandika-sūtra D334, 68%/58% aligned."
+335,785,approved,other,reviewed: 得道梯橙錫杖經 is the Khakkhara sūtra (98% of D335 aligned); the lower Chinese coverage is due to the appended 持錫杖法 rules.
+337,"99(379),109,110",approved,other,"mitra alignment; mitra alignment + Dharmamitra + BDRC list; reviewed: T109 (An Shigao, 轉法輪經) is an early version of the Dharmacakrapravartana sūtra (Vārāṇasī, three turnings), the same discourse as D337; mitra misses An Shigao's style, but D337 aligns with SA379 and T110."
+338,"80,81",approved,other,"reviewed: T80 (Gautama Dharmaprajña) is a Chinese version of the Mahākarmavibhaṅga addressed to Śuka Taudeyaputra, same work as D338 Karmavibhaṅga (Jinamitra et al.); T80 also aligns with sister version D339 (246 beads).; reviewed: T81 Fenbie shan'e baoying jing (Tianxizai) is a Karmavibhaṅga version to Śuka Taudeyaputra; 132 beads (36%/38%) on the numbered deed-result lists, recensional differences only."
+338,"78,79,755",rejected,other,"reviewed: T755 (Shihu, 2k chars) is a short Cūḷakammavibhaṅga-type Śuka sutra (MN135 parallel), not the expanded Mahākarmavibhaṅga of D338; no alignment.; reviewed: T78 Doudiao jing is the short Śuka/dog-father story (MN135/MA170 type, 1.5k chars), a distinct text from the expanded Mahākarmavibhaṅga D338.; reviewed: T79 Yingwu jing (Guṇabhadra) is the short Śuka sutra (MN135/MA170 parallel), mined but not aligned with D338; the Mahākarmavibhaṅga is a distinct expanded text."
+339,81,approved,other,"reviewed: D339 Karmavibhaṅga dharmagrantha and T81 are the same text: 67%/55% aligned, with matching lists of ten deeds and their results; Dharmamitra's 'shares passages' undersells it."
+339,"26(170),78,79",rejected,other,"reviewed: MA170 (Yingwu jing in the Madhyamāgama) is the short Śuka sutra (MN135 parallel); D339 aligns instead with the Mahākarmavibhaṅga versions T80/T81, and nothing aligns with T26.; reviewed: T78 Doudiao jing is the short Śuka/dog-father story, not the Karmavibhaṅga dharmagrantha D339, which aligns with T80 (246 beads) and T81 (185 beads).; reviewed: T79 is the short Śuka sutra (MN135/MA170 type), mined with no alignment to D339; D339's counterparts are T80/T81."
+341,202,approved,other,BDRC list + Dharmamitra
+342,584,approved,other,mitra alignment + Dharmamitra + BDRC list
+343,200,approved,other,"reviewed: T200 Zhuanji baiyuan jing is the Chinese Avadānaśataka: 10 vargas of 10, beginning with the brahmin Pūrṇa inviting the Buddha (滿賢 = gang po); differences are recensional."
+343,1448,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+345,595,approved,other,BDRC list + Dharmamitra
+346,"128,129,130",approved,dharmamitra_new,"reviewed: T128 須摩提女經 (Zhi Qian) is the Sumāgadhā story, the same avadāna as D346 Sumāgadhāvadāna (the Chinese text is not in the corpus; the identification rests on the title).; reviewed: T129 三摩竭經 (三摩竭 = Sumāgadhā) narrates the same story as D346: Anāthapiṇḍada's daughter married into a heretic household converts it by inviting the Buddha.; reviewed: T130 (Dānapāla) is a longer version of the same Sumāgadhā story (Anāthapiṇḍada's daughter, the disciple mistaken for the teacher, conversion of her in-laws), and partly aligns with D346."
+347,173,approved,other,mitra alignment + Dharmamitra + BDRC list
+348,166,approved,other,mitra alignment + Dharmamitra + BDRC list
+350,162,approved,other,mitra alignment + Dharmamitra + BDRC list
+351,171,approved,other,mitra alignment + Dharmamitra + BDRC list
+352,21,approved,other,"reviewed: Zhi Qian's 梵網六十二見經 is the Brahmajāla sūtra (62 views, named 梵網 at the end), a different recension of the same Āgama sūtra as D352 (Mūlasarvāstivāda); T1(21) is a further parallel."
+353,156,approved,other,mitra alignment + Dharmamitra + BDRC list
+354,2881,approved,other,BDRC list + Dharmamitra
+358,"1300,1301",approved,other,BDRC list + Dharmamitra
+358,"551,552",rejected,other,"reviewed: T551 (An Shigao, 1.1k chars) tells only the Ānanda/Mātaṅga-girl episode; D358 Śārdūlakarṇāvadāna (35k syllables, with astrology) corresponds to T1300/T1301 (540 beads each).; reviewed: T552 is a short Ānanda/Mātaṅga-girl sutra (1k chars), not the Śārdūlakarṇāvadāna D358, whose counterparts are T1300/T1301."
+359a,784,approved,other,mitra alignment + Dharmamitra + BDRC list
+359a,1794,rejected,dharmamitra_new,"reviewed: T1794 is the Song commentary on the Sūtra in Forty-two Sections (註四十二章經); D359a translates the root sūtra, T784. The 76% Chinese coverage includes aligned glosses."
+360,"1187,1188,1189,1190",approved,other,mitra alignment + Dharmamitra + BDRC list
+417,892,approved,other,BDRC list + Dharmamitra
+418,892,approved,dharmamitra_new,Dharmamitra (checked)
+438,"1108a,1108b",approved,other,"reviewed: T1108A 聖救度佛母二十一種禮讚經 (Anzang) is the 21 Tārā praise, 91%/83% aligned verse by verse with D438 (Indic title namastāre ekaviṃśati stotra).; reviewed: T1108B is a second Yuan translation of the same 21 Tārā praise, 94% of D438 aligned."
+442,885,approved,other,mitra alignment + Dharmamitra + BDRC list
+452,887,approved,other,mitra alignment + Dharmamitra + BDRC list
+466,890,approved,other,mitra alignment + Dharmamitra + BDRC list
+479,"865,882",approved,other,mitra alignment + Dharmamitra + BDRC list; part-of relation: mitra containment + Dharmamitra shared passages + BDRC list
+479,866,rejected,other,reviewed: T866 (Vajrabodhi) is an abridged ritual manual drawn from the Sarvatathāgatatattvasaṃgraha (14%/32%); the full counterpart of D479 is T882.
+481,888,approved,other,mitra alignment + Dharmamitra + BDRC list
+482,"1171,1172",rejected,other,"reviewed: D482 is the full Trailokyavijaya-mahākalparāja (37k syllables); T1171 is a short Mañjuśrī five-syllable ritual sharing one passage (2%/17%).; reviewed: T1172 is a one-page Mañjuśrī five-syllable mantra text, not a translation of the Trailokyavijaya-kalparāja D482."
+486,1418,approved,dharmamitra_new,mitra alignment + Dharmamitra
+487,244,approved,other,mitra alignment + Dharmamitra
+488,244(14-25),approved,other,Dharmamitra (checked)
+489,"220(10),240,241,242,243,244",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T220(10) (般若理趣分) is the Adhyardhaśatikā Prajñāpāramitānaya: Vajrapāṇi, the series of 般若理趣 sections, and the ""kill beings of the three realms yet not fall"" passage, all as in D489 (=D17).; reviewed: T244 juan 1 opens with the Adhyardhaśatikā (D17=D489), the rest is the Paramādya: part of"
+490,886,approved,other,part-of relation: mitra containment + Dharmamitra shared passages + BDRC list
+494,848,approved,other,mitra alignment + Dharmamitra + BDRC list
+503,451,approved,other,mitra alignment + Dharmamitra + BDRC list
+503,"449,450",rejected,other,"reviewed: D503 is the Saptatathāgata (seven buddhas') sūtra while T449 is the single-buddha Bhaiṣajyaguru sūtra; T449 = D504, and D503's Chinese counterpart is T451 (D503 has only 31% coverage, the Bhaiṣajyaguru section).; reviewed: Xuanzang's T450 is the single-buddha Bhaiṣajyaguru sūtra (= D504); it covers only the Bhaiṣajyaguru section of the seven-buddha D503 (30% coverage)."
+504,"449,450",approved,other,mitra alignment + Dharmamitra
+505,"1022a,1023",rejected,other,"Dharmamitra rejected the pair, no alignment support"
+506,"1005a,1006",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1005A (Amoghavajra) is the Mahāmaṇivipulavimāna-kalparāja, 91% of D506 aligned with a mean score of 0.95; this is the same work, not a 'related version'."
+506,1005b,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+"506,885",1007,unclear,other,"reviewed: D506=D885: Dharmamitra says same work, but T1007 is a frameless ritual manual with the same dhāraṇīs and no sentence alignment"
+507,1022b,approved,dharmamitra_new,"reviewed: T1022b is the other edition of Amoghavajra's same translation (寶篋印陀羅尼經), 80% of the Tibetan aligned; the lower Chinese coverage is due to editorial notes."
+507,"1022a,1023",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: Same Karaṇḍamudrā dhāraṇī sūtra: title line aligns to the Indic title, 86%/79% aligned; Dharmamitra's ""related version"" is too cautious."
+508,1008,approved,other,mitra alignment + Dharmamitra + BDRC list
+"510,982",1024,approved,other,mitra alignment + Dharmamitra + BDRC list
+"511,853","1348,1349",approved,other,Dharmamitra (checked) + BDRC notes
+512,"1147,1333,1334",approved,other,"Dharmamitra (checked) + BDRC notes; mitra alignment + Dharmamitra + BDRC list; reviewed: T1334 (Jñānagupta) is the Saptabuddhaka: Ākāśagarbha, the possessed naked bhikṣu on the mountain, the seven Buddhas' spells; the same work as D512 = D270."
+513,"1346,1347",approved,dharmamitra_new,"reviewed: D513=D856 (rKTs K512), approved for D856"
+514,"918,919",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+516,"1356,1357,1358,1359",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1356 (Zhi Qian) is the Puṣpakūṭa dhāraṇī: the Anavatapta nāga palace, 500 bhikṣus, the same title and opening as D516 (55% of the Tibetan aligned).; reviewed: T1358 has the same setting as D516 (the Anavatapta palace, 500 bhikṣus, a thousand bodhisattvas, Siṃha... bodhisattva) and is another translation of the Puṣpakūṭa dhāraṇī.; reviewed: T1359 (Dānapāla, 花積樓閣陀羅尼經) is the Puṣpakūṭa dhāraṇī in the Anavatapta palace setting, the late Chinese version of D516."
+518,1387,approved,other,BDRC list + Dharmamitra
+522,"1397,1398",approved,other,BDRC list + Dharmamitra
+525,"1009,1011,1012,1013,1014,1015,1016,1017,1018",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D525 is the Anantamukhanirhāra-dhāraṇī (Indic title in text) and T1011 (Zhi Qian, Vaiśālī, Maudgalyāyana) is the earliest Chinese translation of the same sūtra; D525 aligns with the sibling versions T1012/T1014/T1016/T1017/T1018.; reviewed: T1013 (Guṇabhadra, 阿難陀目佉尼呵離陀 = Anantamukhanirhāra transliterated, Vaiśālī) is a translation of the same Anantamukhanirhāra-dhāraṇī as D525.; reviewed: T1015 (阿難陀目佉尼呵離陀隣尼 = Anantamukhanirhāra-dhāraṇī transliterated) is another Chinese version of D525, 20%/22% aligned despite uneven mining.; reviewed: T1017 (Jñānagupta, Vaiśālī) aligns 50%/38% with D525 with in-order parallels (mount Sumeru miracle, Amitābha past-life verses): same Anantamukhanirhāra-dhāraṇī.; reviewed: T1018 出生無邊門陀羅尼經 = Anantamukhanirhāra-dhāraṇī, 55%/34% aligned with D525."
+526,1360,approved,other,"reviewed: Both are the Ṣaṇmukhī dhāraṇī taught to bodhisattvas in the Śuddhāvāsa heaven (Tib gnas gtsang ma'i ris; T1360 淨居天), the same short text (D526=D141)."
+528,"1029,1351,1352,1353,1354,1355",approved,other,"mitra alignment + Dharmamitra; reviewed: T1029 (Manirādan sūtra) tells the same Agrapradīpa story in abridged form: a Buddha of the Kusuma world sends two bodhisattvas, Mahāprabha and Amitaprabha, to Śākyamuni with a dhāraṇī, exactly as in D528 (me tog mtha' yas, 'od chen po / 'od dpag med).; reviewed: T1351 (Zhi Qian) has the same frame as D528: the world Anantapuṣpa (無量華 = me tog mtha' yas) whose Buddha sends two bodhisattvas with the dhāraṇī; it is an early translation of the Agrapradīpa.; reviewed: T1352 has the same Agrapradīpa narrative (the 華積 world, two bodhisattvas Amitaprabha/Mahāprabha, then Maitreya's dhāraṇī), i.e. another version of D528.; reviewed: T1353 (Jñānagupta) is the Agrapradīpa: the 眾華 world, Buddha 最勝燈王, two bodhisattvas, then dhāraṇīs by Maitreya and Mañjuśrī; its own note counts it among the four Chinese translations.; reviewed: T1354 (Jñānagupta et al., 東方最勝燈王如來經) is the longer version of the same Agrapradīpa sūtra; mitra aligns it with D858, the duplicate of D528 (43 beads)."
+529,1371,approved,other,BDRC list + Dharmamitra
+531,"250,251,252,253,254,255,256,257",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D531 (=D21) is the Heart Sutra; T250 (Kumārajīva) is the short recension of the same sutra (same mantra gate gate...), recensional difference only.; reviewed: T251 is Xuanzang's Heart Sutra (short recension), same work as D531=D21.; reviewed: T252 (Dharmacandra) is the long recension of the Heart Sutra with Rājagṛha frame, same as D531=D21 (Vimalamitra/Rin chen sde).; reviewed: T253 (Prajña and Liyan) is the long-recension Heart Sutra with the same frame (Buddha in samādhi, Śāriputra asks Avalokiteśvara) as D531=D21.; reviewed: T256 is a Chinese transliteration of the Sanskrit Heart Sutra, same work as D531=D21."
+539,1411,unclear,other,reviewed: D539 (A-G) is a set of short offering mantras and its duplicate D774=D1074 is rejected by Dharmamitra; T1411 is the Padmanetra dhāraṇī
+540,1386,approved,other,BDRC list + Dharmamitra
+542,"1408,1409",approved,other,BDRC list + Dharmamitra
+543,"1191,1215",approved,other,"part-of relation: mitra containment + Dharmamitra shared passages + BDRC list; reviewed: T1191 (Tianxizai, 20 juan) is a translation of the Mañjuśrīmūlakalpa: 3887 beads, 45%/68%, score 0.93, spanning 19 juans; the differences are recensional."
+543,1216,rejected,other,reviewed: T1216 is a single Yamāntaka abhicāra ritual chapter (cf. MMK ch. on Yamāntaka) covering only 1% of D543; not the whole work and not in chapter notation.
+550,"1181,1182",approved,dharmamitra_new,Dharmamitra (checked)
+552,1190,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+553,230,approved,other,Dharmamitra (checked) + BDRC notes
+554,249,approved,other,Dharmamitra (checked) + BDRC notes
+555,"663,664,665",approved,other,mitra alignment + Dharmamitra + BDRC list
+556,"663,664,665",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+557,"663,664,665",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D557 is the 21-chapter Suvarṇaprabhāsottama (aligning best with T663/T664), and T665 is Yijing's expanded 31-chapter recension of the same sūtra, 584 beads aligned."
+557,999,rejected,other,"reviewed: T999 守護大千國土經 is the Mahāsahasrapramardanī, matching D558 (702 beads), not the Suvarṇaprabhāsa D557."
+558,999,approved,other,mitra alignment + Dharmamitra + BDRC list
+559,"982,984,985",approved,other,BDRC list + Dharmamitra
+559,983,rejected,dharmamitra_new,"reviewed: T983A is Amoghavajra's painting and maṇḍala ritual for the peacock queen, and T983B is a list of Sanskrit mantras; D559 Mahāmāyūrī corresponds to T982/T984/T985."
+559,983a,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+561,"1153,1154",approved,other,BDRC list + Dharmamitra
+562,1392,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+564,1256,approved,other,"reviewed: 摩利支天陀羅尼呪經 is the Mārīcī dhāraṇī: Śrāvastī, Mārīcī goes before sun and moon, cannot be seen or seized, ""knowing her name I too…"" formula and protective dhāraṇī, same as D564."
+564,1257,rejected,other,Dharmamitra keeps them as separate related versions
+565,1257,rejected,other,"reviewed: T1257 is a 7-juan Mārīcī compendium; only one maṇḍala/ritual passage of juan 2 parallels D565 (23% of the Tibetan, 4% of the Chinese), so it is not the Māyāmārīcījāta kalparāja."
+566,1257,rejected,other,"reviewed: T1257 is a 7-juan Mārīcī-kalpa compilation; only its juans 2-4 (26% of the Chinese) parallel D566, which is itself a distinct 700-verse extract. These are different redactions sharing ritual material."
+"570,991",1404,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"571,572,990",1264,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+575,1047,approved,other,BDRC list + Dharmamitra
+585,1021,approved,other,BDRC list + Dharmamitra
+590,"976,977",approved,other,"reviewed: Both are the Sitātapatrā aparājitā dhāraṇī-sūtra (Trāyastriṃśa Sudharmā hall, same homage lists and dhāraṇī); about 50% aligned, the rest being transliterated dhāraṇī; recensional differences only.; reviewed: 真智's 大白傘蓋總持陀羅尼經 is the same Sitātapatrā dhāraṇī-sūtra (Sudharmā setting, same epithets and benefits), 53%/52% aligned."
+591,"976,977",approved,dharmamitra_new,"mitra alignment + Dharmamitra; reviewed: T977 (Yuan, translated from Tibetan) is the Sitātapatrā aparājitā dhāraṇī with the same mantra and text as D591 (66%/58%), plus a ritual preface and praise."
+"592,985","976,977",approved,other,mitra alignment + Dharmamitra + BDRC list
+593,"976,977",approved,other,"mitra alignment + BDRC list; reviewed: D593 (Sitātapatrā aparājitā dhāraṇī) and T976 are the same Sitātapatrā dhāraṇī-sūtra; the title line, homage list and epithets are aligned (48%/38%); recensional differences only."
+594,978,approved,other,"reviewed: T978 (Fatian) has the same setting as D594: Amitāyus in Sukhāvatī in the 大善法堂 (= chos yang dag par sdud pa'i khang bzang); 42%/59% aligned, including the kalpa section."
+594,971,rejected,other,"reviewed: T971 (Yijing) is the Śrāvastī version with Supratiṣṭhita devaputra, which corresponds to D597 (Sarvadurgatipariśodhanī-uṣṇīṣavijayā); D594 is the Sukhāvatī/Amitāyus-to-Avalokiteśvara kalpa version, and the overlap is the dhāraṇī."
+595,978,approved,other,mitra alignment + Dharmamitra + BDRC list
+595,979,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+596,"978,979",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"597,984",971,approved,dharmamitra_new,mitra alignment + Dharmamitra
+597,967,approved,other,"reviewed: T967 (Buddhapāli) is the Sarvadurgatipariśodhanī Uṣṇīṣavijayā: Supratiṣṭhita devaputra hears a voice foretelling his death, goes to Śakra and then to the Buddha; this is the same narrative, aligned with a score of 0.985."
+597,974,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+598,978,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"599,983",1025,approved,other,mitra alignment + Dharmamitra + BDRC list
+604,1217,approved,other,mitra alignment + Dharmamitra + BDRC list
+606,1392,approved,other,BDRC list + Dharmamitra
+609,1373,approved,other,BDRC list + Dharmamitra
+"610,927",1402,approved,dharmamitra_new,mitra alignment + Dharmamitra
+612,943,approved,other,BDRC list + Dharmamitra
+"613,989","1075,1076,1077",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+614,"1137,1138,1139,1140",approved,other,"reviewed: Bodhiruci's 護命法門神呪經 is the Sumukhadhāraṇī; 48%/49% aligned with matching dhāraṇī strings and the ""recite at dawn"" formula.; reviewed: Faxian's 延壽妙門陀羅尼經 is the Sumukhadhāraṇī (bodhimaṇḍa, Vajraketu/Vajragarbha/Vajrapāṇi, Vajrapāṇi's request for protection); unmined by mitra.; reviewed: T1138 (a/b, 金剛祕密善門陀羅尼(呪)經; 善門 = Sumukha) has the same bodhi-tree frame, Vajrapāṇi's request and dhāraṇī sequence as D614.; reviewed: 善法方便陀羅尼經 is the Sumukhadhāraṇī: bodhi-tree setting, Vajraketu/Vajragarbha/Maitreya, Vajrapāṇi requests a protective dhāraṇī, matching D614's opening."
+617,77,rejected,dharmamitra_new,"reviewed: D617 is set in Rājagṛha with a deva visiting a monk on the Tapodā bank (the MA 165 / MN 133 sūtra), whereas T77 is the Lomasakaṅgiya sūtra (MN 134); they share only the bhadrakarātra verses."
+"617,974",26(165),rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"619,1008",1324,approved,other,mitra alignment + Dharmamitra + BDRC list
+621,1325,approved,other,BDRC list + Dharmamitra
+622,1323,approved,other,BDRC list + Dharmamitra
+"628,1093",1048,approved,dharmamitra_new,mitra alignment + Dharmamitra
+637,1127,approved,other,BDRC list + Dharmamitra
+642,1190,approved,other,part-of relation: mitra containment + Dharmamitra shared passages + BDRC list
+642,1197,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+643,1143,approved,other,BDRC list + Dharmamitra
+644,"1167,1168a",approved,other,"reviewed: Faxian's T1168A and D644 are the same Aṣṭamaṇḍalaka: 71%/67% aligned, with the same Potalaka setting, the bodhisattva Ratnagarbha-candraprabha, and the same bodhisattva heart mantras.; reviewed: T1167 (Amoghavajra), set in Avalokiteśvara's Potalaka palace with eight bodhisattva maṇḍalas, is a translation of the Aṣṭamaṇḍalaka sūtra D644."
+"644,882",1168b,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"646,647,1080","1313,1314",approved,other,mitra alignment + BDRC list
+653,19,approved,dharmamitra_new,Dharmamitra (checked)
+656,1245,approved,other,BDRC list + low-coverage mutual-best alignment
+657,"989,991,992,993",approved,other,"Dharmamitra (checked) + BDRC notes; mitra alignment + Dharmamitra + BDRC list; reviewed: 大雲輪請雨經 is the rain-making chapter of the Mahāmegha (nāga palace, cloud-buddha names, cloud dhāraṇīs) that D657 contains (colophon: chapter 64 ""char dbab pa rlung gi dkyil 'khor gyi le'u""), aligned 24%/43% in sequence."
+660,"1302,1303",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1303 (Fatian) is the Grahamātṛkā dhāraṇī with the same opening and closing (the planets praise and vanish), and it aligns with D997/D998 (=D660)."
+"661,997,998","1302,1303",approved,other,mitra alignment + Dharmamitra + BDRC list
+662,"1162,1163,1164",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D662 Vasudhārā-dhāraṇī for the householder Sucandra matches T1162 (Xuanzang, Kauśāmbī, 持世 = Vasudhārā); D662 aligns with sibling versions T1163/T1164."
+662,1165,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+663,1165,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+664,1165,approved,other,"reviewed: 施護's 聖持世陀羅尼經 is the Vasudhārā kalpa: same mudrās (flower, incense, lamp, bali), the painting with Avalokiteśvara and Vajrapāṇi, field-sowing, harvest, and granary rites with two potbellied figures, in the same order as D664."
+674,"936,937",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T937 (Fatian, 大乘聖無量壽決定光明王如來陀羅尼經) is the Aparimitāyurjñāna sūtra, the same work as D674, which aligns with the other version T936."
+675,"936,937",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T937 (Fatian) is a translation of the Aparimitāyurjñāna sutra (Śrāvastī, the Aparimitāyurjñāna-viniścaya-rāja tathāgata), the same work as D675, which also aligns with T936."
+"676,850",370,approved,other,mitra alignment + Dharmamitra + BDRC list
+"679,851","369,934,1316,1317",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+682,1098,approved,dharmamitra_new,"reviewed: short Amoghapasahrdaya ritual, counterpart of D682 rather than D686 (review)"
+682,"1092(1),1093,1094,1095,1099",approved,other,"reviewed: D682=D901 (rKTs K676), approved for D901; reviewed: T1093 (Jñānagupta) is the Amoghapāśahṛdaya: Avalokiteśvara's palace on Potalaka with the same tree list and the same benefits; the low coverage comes from the dhāraṇī portions.; reviewed: T1094 (Xuanzang) is a translation of the Amoghapāśahṛdaya, with the same Potalaka setting, the same samādhi of 'ten hundred thousand' and the same list of illnesses (34%/31% aligned).; reviewed: T1095 (Bodhiruci) is the Amoghapāśahṛdaya, aligned 45%/46% with D682 throughout.; reviewed: T1099 (Dānapāla) is the Amoghapāśahṛdaya, with the same opening (Potalaka, the śāla/tamāla/campaka/aśoka/atimuktaka trees, Avalokiteśvara rising), 39%/36% aligned."
+682,1092,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+683,"1092,1092(1),1093,1094,1095,1099",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+684,1099,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+686,1092,approved,other,Dharmamitra (checked) + BDRC notes
+686,"901(828),1093,1094,1095,1096,1097,1098,1099",rejected,other,"excluded in the BDRC notes, nothing confirms it; reviewed: D686 is the huge Amoghapāśakalparāja (290k syllables, 0.5% aligned); T1093 is only the Amoghapāśahṛdaya, which corresponds to D682 (or to the first chapter of D686, but the pair is not written with chapter notation).; reviewed: T1094 (Xuanzang) is the short Amoghapāśahṛdaya matching only folios 3a-6a of the 290k-syllable Kalparāja D686 (0%/22%); its counterpart is D682.; reviewed: T1095 (Bodhiruci 不空羂索呪心經) is the Amoghapāśahṛdaya, matching only the opening of D686 (1%/46%); it belongs with D682, not the Kalparāja.; reviewed: T1098 is a short Amoghapāśa ritual manual (Amoghavajra) sharing only a few passages with the Kalparāja D686 (0.4%/9%).; reviewed: T1099 (Shihu) is the Amoghapāśa(parama)hṛdaya, which corresponds only to D686's opening folios (1%/35%); its counterpart is D682."
+"687,688,902,903",1092,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+690,"1057,1058,1060",approved,other,"reviewed: D690 (Chos grub, translated from Chinese) is a composite: its second part (82b-94a) is a translation of Zhitong's T1057, and 84% of T1057a is aligned.; reviewed: T1058 (Bodhiruci) is a parallel translation of the same Sahasrabhuja dhāraṇī sutra as T1057, and it aligns (52% zh) with the same T1057-derived section of D690.; reviewed: The first part of D690 (66a-82b) is Chos grub's translation of Bhagavaddharma's T1060 Nīlakaṇṭha sutra, with 80% of T1060 aligned at score 0.95."
+690,"1056,1061,1062a,1062b,1063,1064",rejected,other,"excluded in the BDRC notes, nothing confirms it; reviewed: T1064 (Amoghavajra) is a separate liturgical extract of the Great Compassion dhāraṇī with invocation verses; only 9% of D690 matches it."
+691,"1057,1058,1060",approved,other,"mitra alignment + BDRC list; reviewed: 95% of T1058 is contained in D691=D897 (same file), which also translates T1060: part of"
+692,"1080,1081,1082,1083",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D692 (translated from Chinese by Chos grub) is the Padmacintāmaṇi/如意輪 dhāraṇī-sūtra, and T1080 (Bodhiruci 如意輪陀羅尼經) is a translation of the same sūtra, 58%/31% aligned.; reviewed: T1081 (Yijing 如意心陀羅尼呪經) is an abridged translation of the same Cintāmaṇicakra dhāraṇī-sūtra as D692, in the T1080-T1083 group (D692 aligns with T1080/T1082).; reviewed: T1083 (Ratnacinta) names the 秘密無礙…如意摩尼轉輪心陀羅尼, matching D692's title gsang ba'i mdzod thogs pa med pa'i yid bzhin 'khor lo, and the duplicate D898 aligns with it (102 beads)."
+"693,899",1069,approved,dharmamitra_new,Dharmamitra (checked)
+"693,899","901(812),1070,1071",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+694,1069,approved,dharmamitra_new,"reviewed: Amoghavajra's 十一面觀自在菩薩心密言念誦儀軌經 juan 1 is the Ekādaśamukha sūtra (百蓮花眼 buddha, 10 benefits + 4 merits, offering mantras, 11-faced image ritual); juans 2-3 add ritual material."
+694,"901(812),1070,1071",approved,other,"BDRC list + Dharmamitra; reviewed: The part of T901 juan 4 starting at p. 812 is its 十一面觀世音神呪經 section; all 30 alignments fall there, so the chapter-notation pair matches.; reviewed: Yaśogupta's 十一面觀世音神呪經 is the Ekādaśamukha; 106 beads cover the whole Tibetan text up to the image/stūpa ritual, 55% of the Chinese."
+"697,905","1061,1111,1112,1113a,1113b",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+699,"1037,1038",approved,other,"reviewed: D699=D904, reviewed under D904 (same Samantabhadra dhāraṇī); reviewed: T1037 (Amoghavajra) is the Samantabhadra dhāraṇī taught by Avalokiteśvara at Gṛdhrakūṭa with 99 koṭis of bodhisattvas, matching D699's opening; 49%/48% aligned."
+"705,900",1054,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"710,930","901(5),1034,1035,1036",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+711,1036,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+712,901(5),rejected,other,"excluded in the BDRC notes, nothing confirms it"
+721,1375,approved,other,Dharmamitra (checked) + BDRC notes
+"725,909",1117,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"727,745,1000",1106,approved,other,mitra alignment + Dharmamitra + BDRC list
+"727,745,1000","1105,1107",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+728,"1105,1106,1107",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+733,901(14),rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"735,994",1100,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"736,995",1384,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+739,1253,approved,other,mitra alignment + Dharmamitra + BDRC list
+"740,741,1005,1006",1252,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+747,1129,approved,other,mitra alignment + Dharmamitra + BDRC list
+748,"1416,1417",rejected,other,"reviewed: D748 is the Nīlāmbaradhara-Vajrapāṇi-kalpa dhāraṇī (bho bho panaga...), whereas T1416 is the Vajravidāraṇa dhāraṇī (namaś caṇḍavajrapāṇaye...), a different text.; reviewed: T1417 is the Vajravidāraṇa sutra, which aligns with D750/D949 (rdo rje rnam par 'joms pa); D748 is the different Nīlāmbaradhara-vajrapāṇi kalpa."
+750,"1416,1417",approved,other,"reviewed: T1416 (Cixian 金剛摧碎陀羅尼) gives the Vajravidāraṇā dhāraṇī (namaś caṇḍavajrapāṇaye… hulu hulu tiṣṭha… amṛte hūṃ phaṭ), the same as D750.; reviewed: T1417 (Shaluoba, 壞相金剛陀羅尼經) is the Vajravidāraṇā-dhāraṇī with matching mantra and closing verses (bathing the king 108 times), 27%/49% aligned."
+"751,946",1415,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+"753,955",1416,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+757,1243,approved,other,"reviewed: T1243 (Fahu 大力明王經) is the Mahābala-sūtra D757 (Vajrapāṇi, Subhūti dialogue), 59%/45% aligned."
+"764,769,970,971",1285,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+770,1283,approved,other,"reviewed: 寶藏神大明曼拏羅儀軌經 is the Jambhalajalendrayathālabdhakalpa: Laṅkā, the Buddha descends from the sky to a tree, an assembly of yakṣa/asura/nāga/rākṣasa (Kilikila) kings, Jambhala's mantras and mudrās; the Chinese is abridged."
+772,1377,approved,other,"reviewed: T1377 寶帶陀羅尼經 ('belt' = mekhalā) has the same story as D772 Mekhalā-dhāraṇī (Rāhula frightened, Ānanda receives the Mekhalā spell); 43%/64% aligned."
+"774,1074",1411,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+805,"895,896",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: Taisho 895 (CBETA 895a/895b) is the Subāhuparipṛcchā, aligned with D805 (389 and 182 beads; also T896 with 422)."
+806,897,approved,other,mitra alignment + Dharmamitra + BDRC list
+807,893,approved,other,"reviewed: 蘇悉地羯囉經 (T893a/b/c) is the Susiddhikara (Kuṇḍalī asks Vajrapāṇi), 89%/82% aligned."
+848,"1397,1398",approved,other,Dharmamitra (checked) + BDRC notes
+849,"936,937",approved,other,"Dharmamitra (checked) + BDRC notes; reviewed: D849 is the same text as D674 (Aparimitāyurjñāna), so it matches T937 for the same reasons."
+852,"1147,1333,1334",approved,other,Dharmamitra (checked) + BDRC notes
+854,"918,919",approved,other,Dharmamitra (checked) + BDRC notes
+856,"1346,1347",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1347 (Shihu, Ganges bank, four guardian kings, averting untimely death) is a late translation of the Sarvabuddhāṅgavatī D856, whose earlier version T1346 aligns 80%/54%."
+857,1387,approved,other,Dharmamitra (checked) + BDRC notes
+858,"1029,1351,1352,1353,1354,1355",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: Jñānagupta's 東方最勝燈王陀羅尼經 is the Agrapradīpadhāraṇī (最勝燈 = sgron ma mchog), same frame as D858 (unmined by mitra; colophon note lists it with the other translations).; reviewed: T1029 (colophon title 摩尼羅亶經) is an abridged Agrapradīpa: Buddha 最勝燈王 of the 眾花 world sends two bodhisattvas with a dhāraṇī to Śākyamuni, exactly D858's frame (me tog mtha' yas, sgron ma mchog).; reviewed: Zhi Qian's 持句神呪經 is the Agrapradīpa: world 無量華 (me tog mtha' yas), buddha 鄧尊王, two bodhisattvas bring the dhāraṇī, 77-koṭi-buddha formula, Maitreya's dhāraṇī.; reviewed: 東方最勝燈王如來經 is the Agrapradīpa; aligned passages include the world me tog mtha' yas, the envoy bodhisattvas and the 77-koṭi-buddhas dhāraṇī formula.; reviewed: 陀隣尼鉢經 is the Agrapradīpa: world 華積, buddha 最上天王, two envoy bodhisattvas, dhāraṇī taught by 77 koṭis of buddhas, Maitreya adds one."
+866,1411,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+872,"1408,1409",approved,other,Dharmamitra (checked) + BDRC notes
+877,1127,approved,other,"reviewed: Fatian's 普賢菩薩陀羅尼經 is the same text up to the end of the dhāraṇī and its merits (samādhi, buddhas stroking his head, same dhāraṇī, same benefits, ending ""soon enter Samantabhadra's ground""), but it lacks D877's 108-name hymn."
+882,"1167,1168a",approved,other,"reviewed: T1167 (Amoghavajra) is the Aṣṭamaṇḍalaka: eight great bodhisattvas, set on Potalaka, as is T1168A, which aligns with D882 (75%).; reviewed: T1168A 大乘八大曼拏羅經 has the same title as D882, starts at the same point, and is aligned 75%/62%; it is the same short tantra."
+883,1022b,approved,dharmamitra_new,"reviewed: T1022B is the other edition of Amoghavajra's same translation; 82%/52% aligned to D883, with the same narrative."
+883,"1022a,1023",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: Same Karaṇḍamudrā dhāraṇī sutra: 86%/73% aligned (score 0.97), with the same story of the brahmin Vimala-prabhāsa and the old stūpa."
+885,"1005a,1006",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1005A is a translation of the Mahāmaṇivipulavimāna… kalparāja D885 (90%/65%, 725 beads); a different translator is not a reason to keep them separate."
+886,"1356,1357,1358,1359",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: Dānapāla's 花積樓閣陀羅尼經 (Puṣpakūṭa) has the same Anavatapta setting and Siṃhavikrīḍita interlocutor as D886.; reviewed: 師子奮迅菩薩所問經 is the Puṣpakūṭa: Anavatapta nāga palace, 500 monks + 1000 bodhisattvas, Siṃhavikrīḍita as interlocutor (seng ge rnam par rtse ba), same as D886.; reviewed: 花聚陀羅尼呪經 (花聚 = Puṣpakūṭa) has the same Anavatapta setting and Siṃhavikrīḍita interlocutor as D886."
+886,1007,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+887,"1358,1359",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+888,1371,approved,other,Dharmamitra (checked) + BDRC notes
+890,1143,approved,other,Dharmamitra (checked) + BDRC notes
+896,"1181,1182",approved,dharmamitra_new,"reviewed: D896=D550 (rKTs K548), approved for D550"
+897,"1057,1058,1060",approved,other,"mitra alignment + BDRC list; reviewed: 95% of T1058 is contained in D691=D897 (same file), which also translates T1060: part of; reviewed: The first section of D897 (167a-184a, starting with the same title) translates T1060 (Bhagavaddharma); 73% of the Chinese is aligned (score 0.95). D897 combines T1060 and T1058."
+898,"1080,1081,1082,1083",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: Same Cintāmaṇicakra dhāraṇī sutra in an expanded 10-chapter recension: the setting (Kailāsa), the dhāraṇī, the medicine/homa chapters and the closing words parallel T1082, which D898 translates (96%/93%).; reviewed: T1081 (Yijing) is a short translation of the same Cintāmaṇicakra dhāraṇī sutra (Kailāsa setting, same closing) that Chos grub rendered from Chinese T1082 as D898."
+901,1098,approved,dharmamitra_new,"reviewed: D901=D682 (rKTs K676), approved for D682"
+901,"1092(1),1093,1094,1095,1099",approved,other,"reviewed: Bodhiruci's 不空羂索呪心經 is the same Amoghapāśahṛdaya, aligned 30%/24% in order including the homage/dhāraṇī section.; reviewed: Both are the Amoghapāśahṛdaya (Potalaka, Avalokiteśvara's hṛdaya, 20 benefits + 8 dharmas); similar size (5057 syll / 5028 chars), 34%/33% aligned in order.; reviewed: Chapter 1 of T1092 (母陀羅尼真言序品, Potalaka setting, 20 benefits list) is the Amoghapāśahṛdaya; all alignments fall in juan 1.; reviewed: Dānapāla's 聖觀自在菩薩不空王祕密心陀羅尼經 is the same Amoghapāśahṛdaya (title line aligns to the Indic title, 91 kalpas, benefit lists), 35%/28% aligned.; reviewed: Xuanzang's 不空羂索神呪心經 is the same Amoghapāśahṛdaya (same Potalaka frame and benefit lists), similar size, 34%/34% aligned."
+901,1092,rejected,other,"reviewed: T1092 is the 30-juan Amoghapāśakalparāja; D901 (Amoghapāśahṛdaya) only corresponds to its first chapter (all 56 aligned beads are in juan 1, Chinese coverage 1%), so the whole-text pair is wrong (keep 1092(1))."
+904,"1037,1038",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D904 = D699 (Samantabhadra dhāraṇī). T1038 (Zhitong, 清淨觀世音普賢陀羅尼經) has the same Gṛdhrakūṭa setting and Avalokiteśvara's Samantabhadra dhāraṇī, with added ritual instructions; D904 aligns with T1037."
+906,"901,901(14)",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+907,1377,approved,other,"reviewed: T1377 寶帶陀羅尼 is the Mekhalā dhāraṇī (寶帶 = mekhalā): Rāhula is freed from fear, and the four great rākṣasīs and others add their vidyās, as in D907; 25%/25% aligned, mostly in the dhāraṇī sections."
+914,"1009,1011,1012,1013,1014,1015,1016,1017,1018",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: D914 is the same Anantamukhanirhāra-dhāraṇī as D525 (same text file, Indic title anantamukha...), and T1011 is a Chinese translation of it.; reviewed: T1013 (Guṇabhadra, transliterated title Anantamukhanirhāra) translates the same dhāraṇī-sūtra as D914 (= D525).; reviewed: T1015 (transliterated title Anantamukhanirhāra-dhāraṇī) is a Chinese version of D914 (= D525; 20%/22% aligned for D525).; reviewed: T1018 出生無邊門陀羅尼經 aligns 53%/34% with D914 (= D525): same Anantamukhanirhāra-dhāraṇī."
+915,"1137,1138,1139,1140",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1137 is a version of the Sumukha (善門) dhāraṇī: it opens under the bodhi tree with Śāriputra, like T1138, and belongs to the T1137-1140 group whose T1139 aligns with D915 (108 beads).; reviewed: T1138 (CBETA 1138a/b, 金剛祕密善門陀羅尼經) has 善門 = Sumukha in the title, with Vajrapāṇi requesting the dhāraṇī, which matches D915 'phags pa sgo bzang po'i gzungs.; reviewed: T1140 (Faxian, 延壽妙門陀羅尼經) is the late Chinese version of the Sumukha dhāraṇī: the bodhimaṇḍa setting, Vajrapāṇi, the same group as T1139, which aligns with D915."
+916,1360,approved,other,"reviewed: T1360 (Xuanzang 六門陀羅尼經, Śuddhāvāsa heaven) is the Ṣaṇmukhī-dhāraṇī = D916 (same text as D141/D526)."
+917,1047,approved,other,Dharmamitra (checked) + BDRC notes
+923,943,approved,other,Dharmamitra (checked) + BDRC notes
+925,1373,approved,other,Dharmamitra (checked) + BDRC notes
+941,1021,approved,other,Dharmamitra (checked) + BDRC notes
+947,1243,approved,other,mitra alignment + Dharmamitra + BDRC list
+948,"1416,1417",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+949,"1416,1417",approved,other,"reviewed: Shaluoba's 壞相金剛陀羅尼經 is the Vajravidāraṇā (Vajrapāṇi's mantra + bathing verses for the king), aligned with score 1.0 on the verses.; reviewed: T1416 (金剛摧碎陀羅尼 = Vajravidāraṇā) gives D949's dhāraṇī alone (namaś caṇḍavajrapāṇaye mahāyakṣasenāpataye ... oṃ truṭa); it is a dhāraṇī-only rendering of the same text."
+958,1392,approved,other,Dharmamitra (checked) + BDRC notes
+974,77,rejected,dharmamitra_new,reviewed: D974 is the same text as D313 (the Mahāyāna rakṣā Bhadrakarātrī with the Tapoda setting and dhāraṇīs); T77 is the distinct Lomasakaṅgiya discourse.
+984,967,approved,other,"reviewed: T967 (Buddhapāli) is the Uṣṇīṣavijayā dhāraṇī: Indra, the devaputra Supratiṣṭhita, the bones-and-sand rite and Yama all appear as in D984 (=D597), 44%/28% aligned."
+984,"974,974a",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+986,"976,977",approved,other,Dharmamitra (checked) + BDRC notes
+988,1256,approved,other,"reviewed: Both texts are the Mārīcī-dhāraṇī spoken to the monks at Jetavana, Śrāvastī (the goddess who goes before sun and moon and is unseen and ungraspable), so they are the same sūtra."
+988,"1254,1255,1257",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+1007,"1162,1163,1164",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1162 (Xuanzang, 持世陀羅尼經) is the Vasudhārā sūtra with the householder Sucandra (妙月 = zla ba bzang po) at Kauśāmbī, the same work as D1007, which aligns with T1163/T1164."
+1014,1323,approved,other,Dharmamitra (checked) + BDRC notes
+1020,1325,approved,other,Dharmamitra (checked) + BDRC notes
+1042,1036,rejected,other,"reviewed: D1042 is a tiny Avalokiteśvara dhāraṇī for memorizing 100 ślokas a day (tooth-stick rite); T1036 is Indra's Sahasrāvarta protective dhāraṇī in the Trāyastriṃśa heaven, with different content."
+1043,901,rejected,other,reviewed: D1043 is an 83-syllable spell for memorizing 100 ślokas; T901 is the 12-juan 陀羅尼集經 anthology.
+"1059,4407,4408",999,rejected,other,"excluded in the BDRC notes, nothing confirms it"
+1059a,999,approved,other,"reviewed: D1059a=D558 (rKTs K553), approved for D558"
+1061,1245,approved,other,"reviewed: Fatian's 毘沙門天王經 calls itself the 阿吒曩胝經 and follows D1061's Āṭānāṭīya structure (Vaiśravaṇa at night, praise verses, four kings, yakṣas' mounts, mantra series); it is an abridged translation."
+1063,"989,991,992,993",approved,other,Dharmamitra (checked) + BDRC notes; mitra alignment + Dharmamitra + BDRC list
+1067,2897,approved,other,BDRC list + Dharmamitra
+1078,1386,approved,other,Dharmamitra (checked) + BDRC notes
+1079,"1313,1314",approved,other,mitra alignment + BDRC list; mitra alignment + Dharmamitra + BDRC list
+1095,"296,297",approved,other,Dharmamitra (checked) + BDRC notes
+1095,"278(31),279(36)",rejected,other,"excluded in the BDRC notes, nothing confirms it"
+1096,1144,approved,other,Dharmamitra (checked) + BDRC notes
+1118,413,approved,dharmamitra_new,"reviewed: T413 法身讚 is Nāgārjuna's Dharmadhātustava D1118 verse by verse (87%/69% aligned) despite its sūtra-style title, so it is the same work."
+1118,1675,approved,other,BDRC list + Dharmamitra
+1123,1678,approved,other,BDRC list + Dharmamitra
+1133,1685,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+1147,1680,approved,other,mitra alignment + Dharmamitra + BDRC list
+1149,1683,approved,other,BDRC list + Dharmamitra
+1150,1680,approved,dharmamitra_new,mitra alignment
+1165,1682,approved,dharmamitra_new,Dharmamitra (checked)
+1168,1684,approved,other,BDRC list + Dharmamitra
+1800,1661,approved,dharmamitra_new,mitra alignment + Dharmamitra
+1801,1663,approved,dharmamitra_new,"reviewed: 菩提心觀釋 is Nāgārjuna's prose Bodhicittavivaraṇa, 83%/76% aligned in sequence; Dharmamitra's rejection is wrong."
+2093,1190,rejected,dharmamitra_new,"reviewed: D2093 is a commentary (Mañjuśrīnāmasaṃgīty-arthālokakara) that quotes the verses; T1190 is the root Nāmasaṃgīti itself, whose Tibetan is D360."
+2277,1574,approved,dharmamitra_new,mitra alignment + Dharmamitra
+2532,1190,rejected,dharmamitra_new,"reviewed: D2532 is Mañjuśrīmitra's Nāmasaṃgītivṛtti (commentary), while T1190 is the root Nāmasaṃgīti (= D360); the alignments are the commentary's lemmas."
+2635,939,approved,dharmamitra_new,mitra alignment + Dharmamitra
+2690,999,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+3133,925,approved,dharmamitra_new,mitra alignment + Dharmamitra
+3133,927,rejected,dharmamitra_new,"reviewed: T927 is a Qing Medicine-Buddha ritual explicitly composed by the Dalai Lama (達賴喇嘛造), a Tibetan work drawing on D3133, not a translation of the Indic text; Dharmamitra's rejection stands."
+3477,1182,approved,dharmamitra_new,"reviewed: D3477 Ekākṣarakatipayaprayoga gives the same one-syllable vidyārāja praise and remedies in the same order as T1182 (toothstick, ear, arrow, barren woman; 80% of the Tibetan aligned), and T1182 adds a sūtra frame."
+3477,1181,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+3721,1687,approved,other,mitra alignment + Dharmamitra + BDRC list
+3792,229,rejected,dharmamitra_new,"reviewed: D3792 is Haribhadra's pañjikā on the Ratnaguṇasaṃcayagāthā, while T229 is the root verse text (counterpart D13); the alignment comes from quoted verses."
+3809,1518,approved,other,mitra alignment + Dharmamitra + BDRC list
+3810,1517,approved,other,mitra alignment + Dharmamitra + BDRC list
+3812,1516,rejected,other,"reviewed: D3812 is Kambala's nine root verses only; T1516 (by 勝德赤衣 = Kambala) is the verses plus commentary, aligning with Kambala's ṭīkā D3813 (75%/63%)."
+"3813,4462",1516,approved,other,mitra alignment + Dharmamitra + BDRC list
+3816,1510,approved,other,"reviewed: 金剛般若論 (Asaṅga, Dharmagupta's translation; T1510a/b) is the Vajracchedikā saptārthaṭīkā, 94%/96% aligned."
+3824,1564,approved,other,Dharmamitra (checked) + BDRC notes
+3825,1575,approved,other,mitra alignment + Dharmamitra + BDRC list
+"3828,3832",1631,approved,other,mitra alignment + Dharmamitra + BDRC list
+"3829,3842",1564,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+3833,1576,approved,other,mitra alignment + Dharmamitra + BDRC list
+3834,1572,approved,other,BDRC list + Dharmamitra
+3835,1572,approved,other,mitra alignment + Dharmamitra + BDRC list
+3836,"1651,1652,1653,1654",rejected,other,"Dharmamitra keeps them as separate related versions; reviewed: D3836 is Nāgārjuna's 7-verse Pratītyasamutpādahṛdayakārikā (counterpart T1654); T1652 is Ullaṅgha's different treatise 緣生論 (從一生於三…).; reviewed: T1653 is Amoghavajra's version of Ullaṅgha's 緣生論, a different work from Nāgārjuna's Pratītyasamutpādahṛdayakārikā D3836."
+3837,1651,approved,dharmamitra_new,mitra alignment + Dharmamitra
+3837,1654,approved,other,BDRC list + Dharmamitra
+3840,1574,approved,other,BDRC list + Dharmamitra
+3844,"1620,1621",rejected,other,"reviewed: T1620 (Dignāga's 解捲論) is verses + autocommentary (論曰), i.e. the Hastavāla(prakaraṇa)vṛtti that mitra aligns with D3845/D3849; D3844 is only the 6 kārikās.; reviewed: T1621 (掌中論, 頌曰 + 論曰) is verses + autocommentary, matching D3845/D3849 (vṛtti) not D3844, which is the kārikās alone."
+"3845,3849","1620,1621",approved,other,mitra alignment + Dharmamitra + BDRC list
+3846,1570,approved,other,mitra alignment + Dharmamitra + BDRC list
+3848,"1620,1621",rejected,other,"reviewed: D3848 contains only the Hastavāla kārikās; T1620 is Dignāga's verses plus his prose explanation, which mitra aligns with the vṛttis D3849 (and D3845); the Chinese corresponds to the vṛtti, not to the bare kārikā.; reviewed: T1621 (Yijing) likewise contains the verses with the autocommentary, matching D3849 (and D3845), not the verse-only D3848."
+3853,1566,approved,other,mitra alignment + Dharmamitra + BDRC list
+3865,1570,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+3871,1662,approved,other,mitra alignment + Dharmamitra + BDRC list
+3880,1662,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+3905,1637,approved,other,mitra alignment + Dharmamitra + BDRC list
+3913,1663,approved,other,mitra alignment + Dharmamitra + BDRC list
+3915,1664,approved,other,mitra alignment + Dharmamitra + BDRC list
+"3916,3917",1664,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+3932,411,approved,other,part-of relation: mitra containment + Dharmamitra shared passages + BDRC list
+3932,410,rejected,other,"reviewed: D3932 is a short extract (Samādhipratipakṣavyavasthāna) from the Daśacakra-Kṣitigarbha, translated from Chinese, not the whole sūtra; it actually aligns with T411, and the full Tibetan sūtra is D239."
+3934,1635,approved,other,mitra alignment + Dharmamitra + BDRC list
+3939,1636,rejected,other,Dharmamitra keeps them as separate related versions
+3940,1636,approved,other,mitra alignment + Dharmamitra + BDRC list
+3941,1636,approved,other,part-of relation: mitra containment + Dharmamitra shared passages + BDRC list
+"3958,4178",727,approved,other,"two Tibetan translations (D3958, D4178) of the text of T727, both ~90% aligned"
+3966,727,rejected,other,"D3966 is the Bodhicittotpadavidhi, no alignment with T727"
+3991,1531,approved,other,BDRC list + Dharmamitra
+3993,1522,approved,other,mitra alignment + Dharmamitra + BDRC list
+4009,1523,approved,other,mitra alignment + Dharmamitra + BDRC list
+4011,297,rejected,dharmamitra_new,reviewed: D4011 is Nāgārjuna's nibandhana commentary on the Bhadracaryāpraṇidhāna; T297 is the root verses only.
+4017,1723,approved,other,"reviewed: D4017 says it is ""translated from Chinese"" (rgya las bsgyur ba) and is an abridged translation of Kuiji's 法華玄贊 (55% of the Tibetan aligned over juans 1-8, incl. the three-gotra and 經「…至…」 lemma style), so the Indic attribution to Sa'i rtsa lag is spurious."
+4020,1604,rejected,other,"reviewed: T1604 is the Mahāyānasūtrālaṃkāra with Vasubandhu's bhāṣya, corresponding to D4026, while D4020 contains only the kārikās (13%/6% aligned, score 0.54); this is a root vs commentary mismatch."
+4021,1601,approved,other,mitra alignment + Dharmamitra + BDRC list
+4021,1599,rejected,other,"reviewed: D4021 is the Madhyāntavibhāga verses only, while T1599 is Vasubandhu's bhāṣya (counterpart D4027); the verses-only Chinese is T1601."
+4024,1611,approved,other,BDRC list + Dharmamitra
+4025,1611,approved,other,mitra alignment + Dharmamitra + BDRC list
+4026,1604,approved,other,mitra alignment + Dharmamitra
+4027,"1599,1600",approved,other,mitra alignment + Dharmamitra + BDRC list
+4035,1579(1-20),approved,other,mitra alignment
+4036,1579(21-34),approved,other,mitra alignment
+4037,"1500,1501",approved,dharmamitra_new,Dharmamitra (checked)
+4037,"1579(35-50),1581,1582",approved,other,Dharmamitra (checked) + BDRC notes; mitra alignment
+4037,1583,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+4038,1579(51-80),approved,other,mitra alignment
+4038,"1584,1615",rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+4039,1579(85-98),approved,other,mitra alignment
+4040,1579(99-100),approved,other,mitra alignment
+4041,1579(83-84),approved,other,mitra alignment
+4042,1579(81-82),approved,other,mitra alignment
+4048,"1592,1593,1594",approved,other,mitra alignment + Dharmamitra + BDRC list
+4049,1605,approved,other,mitra alignment + Dharmamitra + BDRC list
+4049,1606,rejected,dharmamitra_new,"reviewed: T1606 is Sthiramati's Abhidharmasamuccayavyākhyā 雜集論 (root plus bhāṣya blended), a commentary embedding D4049's root text; the root text's counterpart is T1605."
+4050,"1595,1596,1597",approved,other,BDRC list + Dharmamitra; mitra alignment + Dharmamitra + BDRC list
+4051,1598,approved,other,mitra alignment + Dharmamitra + BDRC list
+"4053,4054",1606,approved,other,mitra alignment + Dharmamitra + BDRC list
+4055,1586,approved,other,mitra alignment + Dharmamitra + BDRC list
+4055,1587,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+4056,"1588,1589,1590,1591",rejected,other,"Dharmamitra keeps them as separate related versions; reviewed: D4056 is the verses alone (Viṃśatikā-kārikā, 681 syllables); T1588 (Prajñāruci) is the verses plus Vasubandhu's autocommentary, which corresponds to D4057 (134 beads).; reviewed: T1590 (Xuanzang) is the Viṃśatikā with autocommentary, which aligns with D4057 (154 beads); D4056 is the bare kārikā."
+4057,"1588,1589,1590",approved,other,mitra alignment + Dharmamitra + BDRC list
+4059,1613,approved,dharmamitra_new,mitra alignment
+4059,1612,approved,other,mitra alignment + Dharmamitra + BDRC list
+4062,"1608,1609",approved,other,mitra alignment + Dharmamitra + BDRC list
+4063,1614,approved,other,mitra alignment + Dharmamitra + BDRC list
+4064,1585,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+4065,1589,approved,dharmamitra_new,mitra alignment
+4065,1590,rejected,dharmamitra_new,reviewed: D4065 is Vinītadeva's Viṃśatikāṭīkā (a subcommentary); T1590 is Vasubandhu's Viṃśatikā itself (= D4056/4057).
+4066,1613,unclear,other,reviewed: T1613 is usually identified as Sthiramati's Pancaskandhaka commentary (= D4066) but only 21%/52% aligned and Dharmamitra rejected it
+4067,1613,rejected,dharmamitra_new,"reviewed: The D4067 colophon names Guṇaprabha (yon tan 'od) as the author of a Pañcaskandha-vivaraṇa, while T1613 is Sthiramati's (安慧) Pañcaskandhaka-vaibhāṣya, whose Tibetan is D4066; the overlap comes from both commenting on the same root text."
+4082,"1500,1501",rejected,dharmamitra_new,"reviewed: D4082 is Śāntarakṣita's Saṃvaraviṃśakavṛtti (colophon), a commentary that quotes the Bodhisattvabhūmi śīla rules; T1500 is the extract of the Bodhisattvabhūmi itself.; reviewed: T1501 is Xuanzang's extract of the Bodhisattvabhūmi śīlapaṭala, quoted in Śāntarakṣita's commentary D4082 (69%/94%), not a translation of that commentary."
+4087,1538,approved,other,reviewed: T1538 Shishe lun is a partial translation of the Prajñaptiśāstra containing the Kāraṇaprajñapti (因施設門): 97% of the Chinese is aligned to D4087 at score 0.94.
+4089,1560,approved,other,mitra alignment + Dharmamitra + BDRC list
+4090,"1558,1559",approved,other,mitra alignment + Dharmamitra + BDRC list
+4091,1563,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+4095,1559,rejected,dharmamitra_new,"reviewed: D4095 is Dignāga's Abhidharmakośa-Marmapradīpa (colophon phyogs kyi glang po), a digest of the Kośa; T1559 is Paramārtha's Kośabhāṣya (counterpart D4090)."
+4098,1554,approved,other,mitra alignment + Dharmamitra + BDRC list
+4099,213,approved,other,mitra alignment + Dharmamitra + BDRC list
+4099,"210,211,212,326",rejected,other,"reviewed: D4099 is Dharmatrāta's Udānavarga (colophon chos skyob, aligns 1301 beads only with T213 法集要頌經); T210 法句經 is a different Dharmapada recension.; reviewed: T211 法句譬喻經 is a story-commentary on a Dharmapada, not the Udānavarga D4099 (whose Chinese counterpart is T213).; reviewed: T212 出曜經 is a commentary embedding Udānavarga verses, not a translation of the Udānavarga D4099 (counterpart T213).; reviewed: T326 is the 35-Buddha confession (extract of the Upāliparipṛcchā); the curator note 'same as 326' refers to Derge D326 (Udānavarga), not Taisho 326."
+4105,1458,approved,other,mitra alignment + Dharmamitra + BDRC list
+4123,1459,approved,other,mitra alignment + Dharmamitra + BDRC list
+4124,1473,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+4127,1473,approved,dharmamitra_new,mitra alignment + Dharmamitra
+4138,"2031,2032,2033",approved,other,"reviewed: T2031 (Xuanzang, by 世友 Vasumitra) is a translation of the Samayabhedoparacanacakra by Vasumitra (D4138 colophon dbyig gi bshes gnyen); same treatise on the schisms.; reviewed: T2032 Shiba bu lun is an early Chinese translation of Vasumitra's Samayabhedoparacanacakra (prefixed with a Mañjuśrīparipṛcchā chapter), same work as D4138.; reviewed: T2033 Buzhiyi lun (Paramārtha, by 天友 = Vasumitra) is a translation of the same Samayabhedoparacanacakra as D4138; it is not a Chinese commentary."
+4144,550,approved,other,mitra alignment + Dharmamitra + BDRC list
+4145,2042,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+4145,2043,rejected,other,"Dharmamitra rejected the pair, no alignment support"
+4146,2030,approved,other,BDRC list + Dharmamitra
+4150,160,approved,other,BDRC list + Dharmamitra
+4150,3,rejected,dharmamitra_new,Dharmamitra keeps them as separate related versions
+4152,160,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+4156,192,approved,other,"reviewed: Both are Aśvaghoṣa's Buddhacarita (colophon: rta dbyangs), 90%/93% aligned; Dharmamitra's ""related version"" is too cautious."
+4158,1656,approved,other,mitra alignment + Dharmamitra + BDRC list
+4162,1574,approved,other,mitra alignment + Dharmamitra + BDRC list
+4179,"725,726",approved,other,mitra alignment + Dharmamitra + BDRC list
+4179,723,rejected,other,"reviewed: D4179 is the Ṣaḍgatikārikā (it matches T726/T725); T723 分別業報略經 by 大勇 is a distinct, twice-as-long verse treatise on karma, with a Vārāṇasī/four-truths frame, Yama's messengers and rūpa/ārūpya heavens absent from D4179."
+4182,"1672,1673,1674",approved,other,mitra alignment + Dharmamitra + BDRC list
+4205,"1619,1624",rejected,other,reviewed: T1619 (無相思塵論) contains Dignāga's autocommentary and aligns with D4206 (Ālambanaparīkṣāvṛtti); D4205 is only the verses.; reviewed: T1624 (觀所緣緣論) is the verses + vṛtti and aligns with D4206; D4205 is the bare kārikās.
+4206,"1619,1624",approved,other,"mitra alignment + Dharmamitra + BDRC list; reviewed: T1619 (Paramārtha) is Dignāga's Ālambanaparīkṣā with its vṛtti, the same work as D4206 vṛtti: similar size, 50%/51% aligned at score 0.95."
+4208,1630,approved,other,mitra alignment + Dharmamitra + BDRC list
+4316,1419,rejected,other,reviewed: D4316 is Ātreya's verse treatise Pratimāmānalakṣaṇa; T1419 is the Saṃbuddhabhāṣita iconometry with Gönpo Kyab's Qing commentary.
+4346,2131,rejected,dharmamitra_new,"Dharmamitra rejected the pair, no alignment support"
+4377,"296,297",approved,other,mitra alignment + Dharmamitra + BDRC list
+4378,1144,approved,other,BDRC list + Dharmamitra
+4379,"663,664,665",approved,other,part-of relation: mitra containment + Dharmamitra shared passages + BDRC list
+4383,1662,rejected,other,"reviewed: D4383 is only the praṇidhāna of the Bodhicaryāvatāra (ch. 10), which occurs in juan 4 of T1662; the whole T1662 corresponds to D3871, as the curator note suspected."
+4388,1656,rejected,other,"reviewed: D4388 is only the 20 praṇidhāna verses taken from the Ratnāvalī (92% of it aligned, but only 4% of T1656); it is an extract, not the Ratnāvalī."
+4394,893,approved,other,part-of relation: mitra containment + Dharmamitra shared passages + BDRC list
+4395,1676,approved,dharmamitra_new,mitra alignment + Dharmamitra
+4405,"186,187",rejected,other,"reviewed: D4405 is a short excerpt from the Lalitavistara (its colophon names the Trapuṣa-Bhallika chapter), not the whole work; T187's counterpart is D95 (2811 beads).; reviewed: D4405 Āśīrvādagāthā is a short set of auspicious verses extracted from the Trapuṣa-Bhallika chapter of the Lalitavistara; the whole sutra is D95 (D95-T186 1796 beads)."
+4409,985,rejected,other,"excluded in the BDRC notes, nothing confirms it"

@@ -1,0 +1,154 @@
+{
+ "records": 709769,
+ "skipped_non_derge_or_non_taisho": {
+  "BO_T17_MW1PD95844_2595": 20,
+  "BO_T17_MW1PD95844_3440": 96,
+  "BO_T17_O2MS163914CZ190847": 20
+ },
+ "pairs": 2137,
+ "pair_class": {
+  "weak": 1116,
+  "partial": 282,
+  "zh_in_bo": 148,
+  "same": 376,
+  "bo_in_zh": 193,
+  "no_denominator": 22
+ },
+ "pair_class_by_coll": {
+  "K": {
+   "weak": 455,
+   "partial": 185,
+   "zh_in_bo": 121,
+   "same": 301,
+   "bo_in_zh": 140,
+   "no_denominator": 21
+  },
+  "T": {
+   "bo_in_zh": 53,
+   "same": 75,
+   "partial": 97,
+   "weak": 661,
+   "zh_in_bo": 27,
+   "no_denominator": 1
+  }
+ },
+ "claims_by_source_status": {
+  "csv_imported": {
+   "partial": 34,
+   "confirmed": 58,
+   "weak": 21,
+   "confirmed_same": 243,
+   "weak_mutual_best": 5,
+   "absent_unmined": 120,
+   "absent": 18,
+   "partial_mutual_best": 17,
+   "confirmed_contained": 43,
+   "absent_T_matched_elsewhere": 3,
+   "absent_not_in_corpus": 2
+  },
+  "csv_note_candidate": {
+   "absent_unmined": 37,
+   "weak": 3,
+   "absent": 6,
+   "partial": 2,
+   "confirmed_same": 5,
+   "weak_mutual_best": 1,
+   "confirmed": 15,
+   "confirmed_contained": 3,
+   "partial_mutual_best": 1,
+   "absent_T_matched_elsewhere": 1
+  },
+  "csv_noted": {
+   "confirmed": 5,
+   "confirmed_contained": 70,
+   "weak": 22,
+   "partial": 59,
+   "confirmed_same": 101,
+   "absent_unmined": 247,
+   "partial_mutual_best": 9,
+   "absent": 17,
+   "absent_not_in_corpus": 12,
+   "weak_mutual_best": 1,
+   "no_denominator": 7
+  },
+  "taisho_k_translations": {
+   "confirmed": 5,
+   "confirmed_same": 13,
+   "absent_unmined": 4,
+   "confirmed_contained": 5,
+   "partial_mutual_best": 1,
+   "no_denominator": 1,
+   "absent_not_in_corpus": 1
+  }
+ },
+ "missing_by_kind": {
+  "D_in_csv_new_T": 91,
+  "duplicate_D_claimed": 1,
+  "new_D": 35,
+  "other_translation_of_claimed_group": 4,
+  "T_claimed_for_other_D": 48
+ },
+ "missing_by_kind_coll": {
+  "D_in_csv_new_T/K": 75,
+  "duplicate_D_claimed/K": 1,
+  "new_D/K": 15,
+  "other_translation_of_claimed_group/K": 3,
+  "T_claimed_for_other_D/K": 16,
+  "T_claimed_for_other_D/T": 32,
+  "D_in_csv_new_T/T": 16,
+  "new_D/T": 20,
+  "other_translation_of_claimed_group/T": 1
+ },
+ "missing_by_class": {
+  "zh_in_bo": 67,
+  "same": 29,
+  "bo_in_zh": 83
+ },
+ "bo_ratio_gt1": 13,
+ "D_with_mitra_no_denominator": [
+  "D1095",
+  "D1096",
+  "D3824",
+  "D405",
+  "D418",
+  "D443",
+  "D478",
+  "D694",
+  "D723",
+  "D845",
+  "D986"
+ ],
+ "T_with_mitra_no_denominator": [],
+ "sensitivity": {
+  "0.4": {
+   "imported_claims_maxcov_ge": 378,
+   "imported_claims_mincov_ge": 284,
+   "mitra_pairs_maxcov_ge": 889,
+   "mitra_pairs_mincov_ge": 504
+  },
+  "0.5": {
+   "imported_claims_maxcov_ge": 362,
+   "imported_claims_mincov_ge": 262,
+   "mitra_pairs_maxcov_ge": 809,
+   "mitra_pairs_mincov_ge": 430
+  },
+  "0.6": {
+   "imported_claims_maxcov_ge": 344,
+   "imported_claims_mincov_ge": 243,
+   "mitra_pairs_maxcov_ge": 722,
+   "mitra_pairs_mincov_ge": 376
+  },
+  "0.7": {
+   "imported_claims_maxcov_ge": 325,
+   "imported_claims_mincov_ge": 221,
+   "mitra_pairs_maxcov_ge": 652,
+   "mitra_pairs_mincov_ge": 321
+  },
+  "0.8": {
+   "imported_claims_maxcov_ge": 280,
+   "imported_claims_mincov_ge": 182,
+   "mitra_pairs_maxcov_ge": 531,
+   "mitra_pairs_mincov_ge": 254
+  }
+ }
+}

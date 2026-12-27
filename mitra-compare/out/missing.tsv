@@ -1,0 +1,180 @@
+kind	D	T	coll	relation	class	cov_bo	cov_zh	beads	mean_score	juans	csv_T_for_D	csv_D_for_T	group_sibling_in_csv	commentary_of	bo_title	zh_title
+D_in_csv_new_T	D1	T1048	K	containment	zh_in_bo	0.002	0.686	92	0.832	001	T1444,T1445,T1446,T1447,T1448,T1450		False		'dul ba gzhi (vinayavastu)	佛說大護明大陀羅尼經
+D_in_csv_new_T	D1	T1449	K	containment	zh_in_bo	0.003	0.725	96	0.83	001	T1444,T1445,T1446,T1447,T1448,T1450		False		'dul ba gzhi (vinayavastu)	根本說一切有部毘奈耶羯恥那衣事
+D_in_csv_new_T	D1	T191	K	containment	zh_in_bo	0.082	0.706	1940	0.855	001,002,003,004,005,006,007,008,009,010,011,012,013	T1444,T1445,T1446,T1447,T1448,T1450		False		'dul ba gzhi (vinayavastu)	眾許摩訶帝經
+D_in_csv_new_T	D1	T41	K	containment	zh_in_bo	0.003	0.675	64	0.975	001	T1444,T1445,T1446,T1447,T1448,T1450	D289	False		'dul ba gzhi (vinayavastu)	頻婆娑羅王經
+D_in_csv_new_T	D1	T714	K	containment	zh_in_bo	0.002	0.791	92	0.937	001	T1444,T1445,T1446,T1447,T1448,T1450		False		'dul ba gzhi (vinayavastu)	緣起聖道經
+D_in_csv_new_T	D1	T715	K	containment	zh_in_bo	0.002	0.901	104	0.943	001	T1444,T1445,T1446,T1447,T1448,T1450		False		'dul ba gzhi (vinayavastu)	佛說舊城喻經
+D_in_csv_new_T	D10	T229	K	containment	zh_in_bo	0.021	0.97	555	0.975	001,002,003	T220c	D13	False		'phags pa shes rab kyi pha rol tu phyin pa khri brgyad stong pa zhes bya ba theg pa chen po'i mdo (ārya-aṣṭādaśasāhasrikā-prajñāpāramitā-nāma-mahāyāna-sūtra) 	佛說佛母寶德藏般若波羅蜜經
+D_in_csv_new_T	D100	T1195	K	containment	zh_in_bo	0.05	0.727	66	0.763	001	T357,T358,T359		False		'phags pa sangs rgyas thams cad kyi yul la 'jug pa'i ye shes snang ba'i rgyan ces bya ba theg pa chen po'i mdo (ārya-sarvabuddhaviṣayāvatārajñānālokālaṃkāra-nāma-mahāyāna-sūtra)	大聖文殊師利菩薩讚佛法身禮
+D_in_csv_new_T	D106	T1579	K	containment	bo_in_zh	0.965	0.037	1633	0.979	075,076,077,078	T675,T676,T677,T678,T679	D4035,D4036,D4037,D4038,D4039,D4040,D4041,D4042,D4085	False	1499,1500	'phags pa dgongs pa nges par 'grol pa zhes bya ba theg pa chen po'i mdo (ārya-sandhinirmocana-nāma-mahāyāna-sūtra)	瑜伽師地論
+D_in_csv_new_T	D108	T1789	K	near_equivalent	bo_in_zh	0.929	0.515	2405	0.626	01a,01b,02a,02b,03a,03b,04a,04b	T670,T671,T672		False	670	'phags pa lang kar gshegs pa rin po che'i mdo las sangs rgyas thams cad kyi gsung gi snying po zhes bya ba'i le'u 	楞伽阿跋多羅寶經註解
+D_in_csv_new_T	D109	T1531	K	near_equivalent	bo_in_zh	0.736	0.4	234	0.537	001,002	T464,T465,T466,T467	D3991	False	464	'phags pa ga ya mgo'i ri zhes bya ba theg pa chen po'i mdo (ārya-gayāśīrṣa-nāma-mahāyāna-sūtra)	文殊師利菩薩問菩提經論
+D_in_csv_new_T	D1118	T413	T	equivalent	same	0.868	0.693	172	0.887	001	T1675		False		chos kyi dbyings su bstod pa (dharmadhātustotra)	百千頌大集經地藏菩薩請問法身讚
+D_in_csv_new_T	D119	T377	K	containment	zh_in_bo	0.045	0.931	711	0.989	001,002	T374,T375,T376,T390		False		'phags pa yongs su mya ngan las 'das pa chen po'i mdo 	大般涅槃經後分
+D_in_csv_new_T	D127	T640	K	containment	zh_in_bo	0.034	0.88	239	0.929	001	T639		False		'phags pa chos thams cad kyi rang bzhin mnyam pa nyid rnam par spros pa ting nge 'dzin gyi rgyal po zhes bya ba theg pa chen po'i mdo (ārya-sarvadharmasvabhāvasamatāvipañcita-samādhirāja-nāma-mahāyāna-sūtra)	佛說月燈三昧經
+D_in_csv_new_T	D153	T600	K	containment	zh_in_bo	0.062	0.958	121	0.979	001	T598		False		'phags pa klu'i rgyal po rgya mtshos zhus pa zhes bya ba theg pa chen po'i mdo (ārya-sāgaranāgarājaparipṛcchā-nāma-mahāyāna-sūtra)	十善業道經
+D_in_csv_new_T	D154	T598	K	containment	bo_in_zh	0.719	0.057	92	0.928	003	T601	D153	False		'phags pa klu'i rgyal po rgya mtshos zhus pa zhes bya ba theg pa chen po'i mdo (ārya-sāgaranāgarājaparipṛcchā-nāma-mahāyāna-sūtra)	佛說海龍王經
+D_in_csv_new_T	D154	T600	K	equivalent	same	0.637	0.694	101	0.989	001	T601		False		'phags pa klu'i rgyal po rgya mtshos zhus pa zhes bya ba theg pa chen po'i mdo (ārya-sāgaranāgarājaparipṛcchā-nāma-mahāyāna-sūtra)	十善業道經
+D_in_csv_new_T	D16	T1510b	K	containment	bo_in_zh	0.658	0.298	330	0.627	001,002,003	T220h,T235,T236a,T236b,T237,T238,T239	D3816	False		'phags pa shes rab kyi pha rol tu phyin pa rdo rje gcod pa zhes bya ba theg pa chen po'i mdo (ārya-vajracchedikā-nāma-prajñāpāramitā-mahāyāna-sūtra)	
+D_in_csv_new_T	D16	T1703	K	near_equivalent	bo_in_zh	0.812	0.422	308	0.595	001	T220h,T235,T236a,T236b,T237,T238,T239		False	251	'phags pa shes rab kyi pha rol tu phyin pa rdo rje gcod pa zhes bya ba theg pa chen po'i mdo (ārya-vajracchedikā-nāma-prajñāpāramitā-mahāyāna-sūtra)	金剛般若波羅蜜經註解
+D_in_csv_new_T	D16	T1704	K	containment	bo_in_zh	0.617	0.252	284	0.573	001,002	T220h,T235,T236a,T236b,T237,T238,T239		False	236	'phags pa shes rab kyi pha rol tu phyin pa rdo rje gcod pa zhes bya ba theg pa chen po'i mdo (ārya-vajracchedikā-nāma-prajñāpāramitā-mahāyāna-sūtra)	金剛般若波羅蜜經略疏
+D_in_csv_new_T	D173	T1643	K	equivalent	same	0.852	0.893	74	0.874	001	T846		False	846	'phags pa bdag med pa dris pa zhes bya ba theg pa chen po'i mdo (ārya-nairātmaparipṛcchā-nāma-mahāyāna-sūtra)	尼乾子問無我義經
+D_in_csv_new_T	D178	T650	K	containment	bo_in_zh	0.88	0.128	96	0.979	001	T472	D180	False		'phags pa byang chub kyi phyogs bstan pa zhes bya ba theg pa chen po'i mdo (ārya-bodhipakṣanirdeśa-nāma-mahāyāna-sūtra)	諸法無行經
+D_in_csv_new_T	D178	T651	K	containment	bo_in_zh	0.671	0.081	68	0.813	002	T472	D180	False		'phags pa byang chub kyi phyogs bstan pa zhes bya ba theg pa chen po'i mdo (ārya-bodhipakṣanirdeśa-nāma-mahāyāna-sūtra)	佛說諸法本無經
+D_in_csv_new_T	D2	T1422b	K	equivalent	same	0.614	0.712	251	0.791	001	T1454		False		so sor thar pa'i mdo (prātimokṣasūtra)	五分戒本
+D_in_csv_new_T	D2	T1436	K	equivalent	same	0.776	0.787	392	0.849	001	T1454		False		so sor thar pa'i mdo (prātimokṣasūtra)	十誦比丘波羅提木叉戒本
+D_in_csv_new_T	D2	T1460	K	equivalent	same	0.709	0.763	358	0.832	001	T1454		False		so sor thar pa'i mdo (prātimokṣasūtra)	解脫戒經
+D_in_csv_new_T	D211	T614	K	containment	bo_in_zh	0.742	0.021	35	0.592	002	T123,T124		False		rten cing 'brel bar 'byung ba dang po dang rnam par dbye ba bstan pa zhes bya ba'i mdo (pratītyasamutpādādināvibhaṅga-nirdeśa-nāma-sutra)	坐禪三昧經
+D_in_csv_new_T	D211	T718	K	near_equivalent	bo_in_zh	0.746	0.578	20	0.939	001	T123,T124		False		rten cing 'brel bar 'byung ba dang po dang rnam par dbye ba bstan pa zhes bya ba'i mdo (pratītyasamutpādādināvibhaṅga-nirdeśa-nāma-sutra)	佛說分別緣生經
+D_in_csv_new_T	D211	T762	K	containment	bo_in_zh	0.731	0.165	39	0.616	001	T123,T124	D316,D317	False		rten cing 'brel bar 'byung ba dang po dang rnam par dbye ba bstan pa zhes bya ba'i mdo (pratītyasamutpādādināvibhaṅga-nirdeśa-nāma-sutra)	佛說決定義經
+D_in_csv_new_T	D211	T99	K	containment	bo_in_zh	0.882	0.001	35	1.0	012	T123,T124	D292,D293,D296,D300,D316,D330,D331,D337,D41,D42	False		rten cing 'brel bar 'byung ba dang po dang rnam par dbye ba bstan pa zhes bya ba'i mdo (pratītyasamutpādādināvibhaṅga-nirdeśa-nāma-sutra)	雜阿含經
+D_in_csv_new_T	D231	T660	K	equivalent	same	0.933	0.923	3235	0.958	001,002,003,004,005,006,007,008,009,010	T489,T658,T659		False		'phags pa dkon mchog sprin ces bya ba theg pa chen po'i mdo (ārya-ratnamegha-nāma-mahāyāna-sūtra)	佛說寶雨經
+D_in_csv_new_T	D236	T1799	K	containment	bo_in_zh	0.726	0.073	363	0.582	09a,09b,10a,10b	T945		False	945	bcom ldan 'das kyi gtsug tor chen po de bzhin gshegs pa'i gsang ba sgrub pa'i don mngon par thobs pa'i rgyu byang chub sems dpa' thams cad kyi spyod pa dpa' bar 'gro ba'i mdo le'u stong phrag bcu pa las le'u bcu pa 	首楞嚴義疏注經
+D_in_csv_new_T	D289	T1482	K	containment	bo_in_zh	0.919	0.103	99	0.954	001	T26,T41		False		mdo chen po gzugs can snying pos bsu ba zhes bya ba (bimbisārapratyudgamana-nāma-mahāsūtra)	佛阿毘曇經出家相品
+D_in_csv_new_T	D296	T100	K	containment	bo_in_zh	0.872	0.004	31	0.89	003	T99		False		gzhon nu dpe'i mdo (kumāradṛṣṭānta-sūtra)	別譯雜阿含經
+D_in_csv_new_T	D296	T1450	K	containment	bo_in_zh	0.851	0.005	44	0.952	009	T99	D1	False		gzhon nu dpe'i mdo (kumāradṛṣṭānta-sūtra)	根本說一切有部毘奈耶破僧事
+D_in_csv_new_T	D296	T191	K	containment	bo_in_zh	0.764	0.009	20	0.768	012	T99		False		gzhon nu dpe'i mdo (kumāradṛṣṭānta-sūtra)	眾許摩訶帝經
+D_in_csv_new_T	D297	T1537	K	containment	bo_in_zh	0.873	0.02	63	0.84	010	T26,T776		False		khams mang po pa'i mdo (dhātubahutaka(!)-sūtra)	阿毘達磨法蘊足論
+D_in_csv_new_T	D3	T505	K	containment	zh_in_bo	0.002	0.94	57	0.882	001	T1442		False		'dul ba rnam par 'byed pa (vinayavibhaṅga)	佛說隨勇尊者經
+D_in_csv_new_T	D313	T77	K	near_equivalent	zh_in_bo	0.366	0.651	38	0.885	001	T1362,T26		False		'phags pa mtshan mo bzang po zhes bya ba'i mdo (ārya-bhadrakarātrī-nāma-sūtra)	尊上經
+D_in_csv_new_T	D330	T100	K	containment	bo_in_zh	0.904	0.003	33	0.969	014	T99		False		lha'i mdo nyung ngu (svalpadevatā-sūtra)	別譯雜阿含經
+D_in_csv_new_T	D337	T1435	K	containment	bo_in_zh	0.936	0.001	21	0.878	060	T109,T110,T99	D7,D7A	False		chos kyi 'khor lo'i mdo (dharmacakra-sūtra)	十誦律
+D_in_csv_new_T	D337	T1450	K	containment	bo_in_zh	0.931	0.006	27	0.93	006	T109,T110,T99	D1	False		chos kyi 'khor lo'i mdo (dharmacakra-sūtra)	根本說一切有部毘奈耶破僧事
+D_in_csv_new_T	D337	T1451	K	containment	bo_in_zh	0.901	0.002	23	0.868	019	T109,T110,T99	D6	False		chos kyi 'khor lo'i mdo (dharmacakra-sūtra)	根本說一切有部毘奈耶雜事
+D_in_csv_new_T	D337	T1537	K	containment	bo_in_zh	0.967	0.009	23	1.0	006	T109,T110,T99		False		chos kyi 'khor lo'i mdo (dharmacakra-sūtra)	阿毘達磨法蘊足論
+D_in_csv_new_T	D337	T1547	K	containment	bo_in_zh	0.845	0.003	21	0.877	009	T109,T110,T99		False		chos kyi 'khor lo'i mdo (dharmacakra-sūtra)	鞞婆沙論
+D_in_csv_new_T	D339	T791	K	containment	zh_in_bo	0.068	0.686	57	0.886	001	T26,T78,T79,T81		False		las kyi rnam par 'gyur ba zhes bya ba'i chos kyi gzhung (karmavibhaṅga-nāma-dharmagrantha)	佛說出家緣經
+D_in_csv_new_T	D343	T163	K	containment	zh_in_bo	0.007	0.877	64	0.895	001	T200		False		gang po la sogs pa'i rtogs pa brjod pa brgya pa (pūrṇapramukha-avadānaśataka)	妙色王因緣經
+D_in_csv_new_T	D359A	T1794	K	equivalent	same	1.0	0.759	250	0.885	001	T784		False	784		註四十二章經
+D_in_csv_new_T	D3837	T1651	T	equivalent	same	0.743	0.704	50	0.991	001	T1654b	D3836	False		rten cing 'grel par 'byung ba'i snying po'i rnam par bshad pa (pratītyasamutpādahṛdayavyākhyā)	十二因緣論
+D_in_csv_new_T	D3837	T1654	T	equivalent	same	0.987	0.878	79	1.0	001	T1654b		False		rten cing 'grel par 'byung ba'i snying po'i rnam par bshad pa (pratītyasamutpādahṛdayavyākhyā)	因緣心論頌因緣心論釋
+D_in_csv_new_T	D3940	T326	T	containment	zh_in_bo	0.006	0.831	41	0.968	001	T1636	D4099,D68	False		bslab pa kun las btus pa (śikṣāsamuccaya)	佛說三十五佛名禮懺文
+D_in_csv_new_T	D4	T1454	K	near_equivalent	zh_in_bo	0.533	0.667	352	0.773	001	T1455	D2	False		dge slong ma'i so sor thar pa'i mdo (bhikṣuṇīprātimokṣasūtra)	根本說一切有部戒經
+D_in_csv_new_T	D4037	T1500	T	containment	zh_in_bo	0.042	0.864	221	0.956	001	T1579,T1581,T1582		False		rnal 'byor spyod pa'i sa las byang chub sems dpa'i sa ([yogācārabhūmau-bodhisattvabhūmiḥ])	菩薩戒本
+D_in_csv_new_T	D4037	T1501	T	containment	zh_in_bo	0.056	0.985	316	0.946	001	T1579,T1581,T1582		False		rnal 'byor spyod pa'i sa las byang chub sems dpa'i sa ([yogācārabhūmau-bodhisattvabhūmiḥ])	菩薩戒本
+D_in_csv_new_T	D4038	T1584	T	containment	zh_in_bo	0.111	0.828	1048	0.932	001,002,003	T1579		False		rnal 'byor spyod pa'i sa rnam par gtan la dbab pa bsdu ba ([yogācārabhūmi viniścayasaṃgrahanī])	決定藏論
+D_in_csv_new_T	D4038	T1615	T	containment	zh_in_bo	0.033	0.995	296	0.928	001	T1579		False		rnal 'byor spyod pa'i sa rnam par gtan la dbab pa bsdu ba ([yogācārabhūmi viniścayasaṃgrahanī])	王法正理論
+D_in_csv_new_T	D4038	T524	T	containment	zh_in_bo	0.019	0.894	133	0.861	001	T1579		False		rnal 'byor spyod pa'i sa rnam par gtan la dbab pa bsdu ba ([yogācārabhūmi viniścayasaṃgrahanī])	佛為優填王說王法政論經
+D_in_csv_new_T	D4038	T675	T	containment	zh_in_bo	0.112	0.888	1020	0.923	001,002,003,004,005	T1579	D106	False		rnal 'byor spyod pa'i sa rnam par gtan la dbab pa bsdu ba ([yogācārabhūmi viniścayasaṃgrahanī])	深密解脫經
+D_in_csv_new_T	D4038	T676	T	containment	zh_in_bo	0.121	0.945	1285	0.977	001,002,003,004,005	T1579	D106	False		rnal 'byor spyod pa'i sa rnam par gtan la dbab pa bsdu ba ([yogācārabhūmi viniścayasaṃgrahanī])	解深密經
+D_in_csv_new_T	D4038	T678	T	containment	zh_in_bo	0.024	0.995	203	1.0	001	T1579	D106	False		rnal 'byor spyod pa'i sa rnam par gtan la dbab pa bsdu ba ([yogācārabhūmi viniścayasaṃgrahanī])	相續解脫地波羅蜜了義經
+D_in_csv_new_T	D4042	T1602	T	containment	bo_in_zh	0.954	0.085	558	0.98	012,013	T1579		False		rnal 'byor spyod pa'i sa las rnam par bshad pa bsdu ba ([yogācārabhūmau vivaraṇasaṃgrahaṇī])	顯揚聖教論
+D_in_csv_new_T	D4049	T1606	T	near_equivalent	bo_in_zh	0.771	0.426	1896	0.699	001,002,003,004,005,006,007,008,009,010,011,013,014	T1605	D4053,D4054	False	1605	chos mngon pa kun las btus pa (abhidharmasamuccaya)	大乘阿毘達磨雜集論
+D_in_csv_new_T	D4377	T293	T	containment	bo_in_zh	0.918	0.006	88	0.895	040	T296,T297,T44	D44	False		'phags pa bzang po spyod pa'i smon lam gyi rgyal po (āryabhadracaryāpraṇidhānarāja)	大方廣佛華嚴經
+D_in_csv_new_T	D4378	T310	T	containment	bo_in_zh	0.915	0.001	37	0.99	111	T1144	D149,D24,D261,D272,D45,D46,D47,D48,D49,D50,D51,D52,D53,D54,D55,D56,D57,D58,D59,D60,D61,D62,D63,D64,D65,D66,D67,D68,D69,D70,D71,D72,D73,D74,D75,D76,D77,D78,D79,D80,D81,D82,D83,D84,D85,D86,D87,D88,D89,D90,D91,D92,D93	False		'phags pa byams pa'i smon lam ([āryamaitreyapraṇidhāna])	大乘十法會
+D_in_csv_new_T	D44	T298	K	containment	zh_in_bo	0.004	1.0	45	0.897	001	T278,T279,T285,T286,T287,T289,T290,T293,T294,T295,T296,T297		False		sangs rgyas phal po che zhes bya ba shin tu rgyas pa chen po'i mdo (buddha-avataṃsaka-nāma-mahāvaipulya-sūtra)	大方廣普賢所說經
+D_in_csv_new_T	D482	T1040	K	containment	zh_in_bo	0.036	0.694	67	0.901	001	T1171,T1172		False		'jig rten gsum las rnam par rgyal ba rtog pa'i rgyal po chen po (trailokyavijaya-mahākalparājā)	金剛頂降三世大儀軌法王教中觀自在菩薩心真言一切如來蓮華大曼荼羅品
+D_in_csv_new_T	D490	T240	K	containment	zh_in_bo	0.043	0.65	69	0.87	001	T886	D17,D489	False		dpal rdo rje snying po rgyan ces bya ba'i rgyud kyi rgyal po chen po (śrī-vajramaṇḍālaṃkāra-nāma-mahātantrarājā)	實相般若波羅蜜經
+D_in_csv_new_T	D507	T1022b	K	near_equivalent	bo_in_zh	0.804	0.467	108	0.961	001	T1022a,T1023		False		'phags pa de bzhin gshegs pa thams cad kyi byin gyis rlabs kyi snying po gsang ba ring bsrel gyi śa ma tog ces bya ba'i gzungs theg pa chen po'i mdo (ārya-sarvatathāgatādhiṣṭhānahṛdayaguhyadhātukaraṇḍa-nāma-dhāraṇī-mahāyāna-sūtra)	一切如來心祕密全身舍利寶篋印陀羅尼經
+D_in_csv_new_T	D522	T443	K	containment	bo_in_zh	0.768	0.022	73	1.0	003	T1397,T1398	D262	False		'phags pa ye shes ta la la zhes bya ba'i gzungs 'gro ba thams cad yongs su sbyong ba (ārya-jñānolkā-nāma-dhāraṇī-sarvagatipariśodhanī)	五千五百佛名神呪除障滅罪經
+D_in_csv_new_T	D543	T1182	K	containment	zh_in_bo	0.007	0.829	59	0.908	001	T1191,T1215,T1216		False		'phags pa 'jam dpal gyi rtsa ba'i rgyud (ārya-mañjuśrīmūlatantra)	曼殊室利菩薩呪藏中一字呪王經
+D_in_csv_new_T	D556	T1402	K	containment	zh_in_bo	0.013	0.783	46	0.942	001	T663,T664,T665		False		'phags pa gser 'od dam pa mdo sde'i dbang po'i rgyal po zhes bya ba theg pa chen po'i mdo (ārya-suvarṇaprabhāsottama-sūtrendrarāja-nāma-mahāyāna-sūtra)	消除一切閃電障難隨求如意陀羅尼經
+D_in_csv_new_T	D556	T1491	K	containment	zh_in_bo	0.079	0.834	107	0.963	001	T663,T664,T665	D219	False		'phags pa gser 'od dam pa mdo sde'i dbang po'i rgyal po zhes bya ba theg pa chen po'i mdo (ārya-suvarṇaprabhāsottama-sūtrendrarāja-nāma-mahāyāna-sūtra)	菩薩藏經
+D_in_csv_new_T	D57	T1451	K	containment	bo_in_zh	0.846	0.044	487	0.962	011,012	T310	D6	False		D0057 H0058	根本說一切有部毘奈耶雜事
+D_in_csv_new_T	D6	T110	K	containment	zh_in_bo	0.002	0.908	23	0.927	001	T1451	D31,D337	False		'dul ba phran tshegs kyi gzhi (vinaya-kṣudraka-vastu)	佛說三轉法輪經
+D_in_csv_new_T	D6	T549	K	containment	zh_in_bo	0.028	0.928	541	0.946	001,002,003,004	T1451		False		'dul ba phran tshegs kyi gzhi (vinaya-kṣudraka-vastu)	佛說光明童子因緣經
+D_in_csv_new_T	D6	T780	K	containment	zh_in_bo	0.003	0.808	27	0.903	001	T1451		False		'dul ba phran tshegs kyi gzhi (vinaya-kṣudraka-vastu)	佛說十力經
+D_in_csv_new_T	D6	T781	K	containment	zh_in_bo	0.003	0.768	27	0.903	001	T1451		False		'dul ba phran tshegs kyi gzhi (vinaya-kṣudraka-vastu)	佛說佛十力經
+D_in_csv_new_T	D617	T77	K	near_equivalent	zh_in_bo	0.364	0.634	33	0.873	001	T1362,T26		False			尊上經
+D_in_csv_new_T	D62	T170	K	near_equivalent	zh_in_bo	0.454	0.859	382	0.862	001	T310,T321		False		D0062 H0062	德光太子經
+D_in_csv_new_T	D66	T591	K	near_equivalent	zh_in_bo	0.396	0.934	533	0.988	001	T310		False		D0066 H0066	商主天子所問經
+D_in_csv_new_T	D693	T1069	K	containment	bo_in_zh	0.826	0.103	49	0.952	001	T1070,T1071,T901		False		'phags pa spyan ras gzigs dbang phyug zhal bcu gcig pa zhes ba'i gzungs (ārya-avalokiteśvara-ekadaśamukha-nāma-dhāraṇī)	十一面觀自在菩薩心密言念誦儀軌經
+D_in_csv_new_T	D7A	T1452	K	near_equivalent	bo_in_zh	0.78	0.594	1894	0.853	001,002,003,004,005,006,007,008,009,010	T1435		False		'dul ba gzhung dam pa (vinaya-uttaragrantha)	根本說一切有部尼陀那目得迦
+D_in_csv_new_T	D848	T443	K	containment	bo_in_zh	0.777	0.022	74	0.989	003	T1397,T1398	D262	False			五千五百佛名神呪除障滅罪經
+D_in_csv_new_T	D85	T349	K	equivalent	same	0.759	0.879	188	0.865	001	T310,T348	D149,D86	False		D0085 H0085	彌勒菩薩所問本願經
+D_in_csv_new_T	D87	T659	K	containment	bo_in_zh	0.73	0.151	507	0.758	007	T310,T350,T351,T352	D231	False		D0087 H0087	大乘寶雲經
+D_in_csv_new_T	D883	T1022b	K	near_equivalent	bo_in_zh	0.819	0.517	125	0.906	001	T1022a,T1023		False			一切如來心祕密全身舍利寶篋印陀羅尼經
+D_in_csv_new_T	D899	T1069	K	containment	bo_in_zh	0.976	0.161	52	0.539	001	T1070,T1071,T901		False			十一面觀自在菩薩心密言念誦儀軌經
+D_in_csv_new_T	D899	T1110	K	containment	bo_in_zh	0.616	0.139	31	0.909	001	T1070,T1071,T901		False			佛說一髻尊陀羅尼經
+D_in_csv_new_T	D91	T397	K	containment	bo_in_zh	0.82	0.024	609	0.897	025,026,027	T310	D138,D147,D148,D152,D169,D175,D230,D257	False		D0091 H0091	十方菩薩品
+D_in_csv_new_T	D95	T469	K	containment	zh_in_bo	0.004	0.775	46	0.96	001	T186,T187		False		'phags pa rgya cher rol pa zhes bya ba theg pa chen po'i mdo (ārya-lalitavistara-nāma-mahāyāna-sūtra)	文殊問經字母品第十四
+D_in_csv_new_T	D974	T77	K	near_equivalent	zh_in_bo	0.372	0.659	35	0.875	001	T1362,T26		False			尊上經
+T_claimed_for_other_D	D1098	T999	K	containment	bo_in_zh	0.821	0.034	40	0.964	002		D1059,D4407,D4408,D557,D558	False			佛說守護大千國土經
+T_claimed_for_other_D	D1115	T1593	T	containment	bo_in_zh	0.868	0.016	33	1.0	003		D4048	False		chos kyi sku la gnas pa'i yon tan thun mong ma yin pa la bstod pa ([dharmakāyāśrayāsāmānyaguṇastotra])	攝大乘論
+T_claimed_for_other_D	D1115	T1594	T	containment	bo_in_zh	0.822	0.016	36	1.0	003		D4048	False		chos kyi sku la gnas pa'i yon tan thun mong ma yin pa la bstod pa ([dharmakāyāśrayāsāmānyaguṇastotra])	攝大乘論本
+T_claimed_for_other_D	D1115	T1596	T	containment	bo_in_zh	0.888	0.005	32	0.974	010		D4050	False		chos kyi sku la gnas pa'i yon tan thun mong ma yin pa la bstod pa ([dharmakāyāśrayāsāmānyaguṇastotra])	攝大乘論釋論
+T_claimed_for_other_D	D1115	T1597	T	containment	bo_in_zh	0.841	0.006	35	0.921	009		D4050	False		chos kyi sku la gnas pa'i yon tan thun mong ma yin pa la bstod pa ([dharmakāyāśrayāsāmānyaguṇastotra])	攝大乘論釋
+T_claimed_for_other_D	D1150	T1680	T	equivalent	same	0.713	0.91	221	0.772	001		D1147	False		spel mar bstod pa zhes bya ba (miśrakastotra-nāma)	一百五十讚佛頌
+T_claimed_for_other_D	D1152	T625	T	containment	bo_in_zh	0.917	0.013	23	0.933	001		D157	False		bcom ldan 'das sh'a kya thub pa'i bstod pa (bhagavacchākyamunistotra)	大樹緊那羅王所問經
+T_claimed_for_other_D	D1169	T425	T	containment	bo_in_zh	0.843	0.036	248	0.922	006		D94	False		de bzhin gshegs pa'i mtshan brjod bskal bzang rgyan gyi phreng ba zhes bya ba (tathāgatanāmasaṃgītikalpikabhadrālaṃkāramālā-nāma)	賢劫經
+T_claimed_for_other_D	D1801	T1663	T	equivalent	same	0.828	0.759	44	0.909	001		D3913	False		byang chub sems kyi 'grel pa (bodhicittavivaraṇa)	菩提心觀釋
+T_claimed_for_other_D	D2093	T1190	T	near_equivalent	bo_in_zh	0.728	0.482	300	0.821	001		D360,D552,D642	False		'phags pa 'jam dpal gyi mtshan yang dag par brjod pa'i don gsal bar byed pa zhes bya ba (āryamañjuśrīnāmasaṃgītyarthālokakara-nāma)	聖妙吉祥真實名經
+T_claimed_for_other_D	D2277	T1574	T	equivalent	same	1.0	0.977	23	0.931	001		D3840,D4162	False		dngos po spyod zhes bya ba (bhāvasañcara-nāma)	大乘破有論
+T_claimed_for_other_D	D2532	T1190	T	near_equivalent	bo_in_zh	0.852	0.479	308	0.887	001		D360,D552,D642	False		mtshan yang dag par brjod pa'i 'grel pa (nāmasaṃgītivṛtti)	聖妙吉祥真實名經
+T_claimed_for_other_D	D2664	T848	T	containment	bo_in_zh	0.937	0.16	555	0.954	007		D494	False		rnam par snang mdzad chen po mngon par byang chub par gtogs pa'i rgyud kyi mchod pa'i cho ga (mahāvairocanābhisambodhisambaddhatantrapūjāvidhi)	大毘盧遮那成佛神變加持經
+T_claimed_for_other_D	D301	T1450	K	containment	bo_in_zh	0.6	0.251	1833	0.892	001,002,003,004,005,006,007,008,009		D1	False		mngon par 'byung ba'i mdo (abhiniṣkramaṇa-sūtra)	根本說一切有部毘奈耶破僧事
+T_claimed_for_other_D	D340	T110	K	containment	zh_in_bo	0.004	0.857	20	0.846	001		D31,D337	False		D0340 H0346	佛說三轉法輪經
+T_claimed_for_other_D	D340	T41	K	containment	zh_in_bo	0.011	0.921	96	0.905	001		D289	False		D0340 H0346	頻婆娑羅王經
+T_claimed_for_other_D	D3477	T1191	T	containment	bo_in_zh	0.801	0.007	25	0.735	008		D543	False		yi ge gcig pa'i rab tu sbyor ba cung śad pa (ekākṣarakatipayaprayoga)	大方廣菩薩藏文殊師利根本儀軌經
+T_claimed_for_other_D	D3661A	T1257	T	containment	bo_in_zh	1.0	0.019	30	0.901	007		D564,D565,D566,D988	False		lha mo 'od zer can gyi sgrub thabs ([mārīcīdevīsādhana])	佛說大摩里支菩薩經
+T_claimed_for_other_D	D3792	T229	T	near_equivalent	zh_in_bo	0.447	0.801	426	0.644	001,002,003		D13	False		bcom ldan 'das yon tan rin po che sdud pa'i tshigs su bcad pa'i dka' 'grel zhes bya ba (bhagavadratnaguṇasaṃcayagāthāpañjikā-nāma)	佛說佛母寶德藏般若波羅蜜經
+T_claimed_for_other_D	D3875A	T1662	T	containment	bo_in_zh	0.754	0.061	72	0.746	003,004		D3871,D4383	False		D3875a	菩提行經
+T_claimed_for_other_D	D3996	T124	T	containment	zh_in_bo	0.006	0.685	33	0.981	001		D211	False		rten cing 'brel par 'byung ba dang po dang rnam par 'byed pa bstan pa'i rgya cher bshad pa (pratītyasamutpādādivibhaṅganirdeśaṭīkā)	緣起經
+T_claimed_for_other_D	D4011	T297	T	near_equivalent	zh_in_bo	0.569	0.809	91	0.574	001		D1095,D4377,D44	False		'phags pa bzang po spyod pa'i smon lam gyi rgyal po chen po'i bshad sbyar (āryabhadracaryamahāpraṇidhānarājanibandhana)	普賢菩薩行願讚
+T_claimed_for_other_D	D4065	T1589	T	equivalent	same	0.621	0.737	201	0.712	001		D4056,D4057	False		rab tu byed pa nyi shu pa'i 'grel bshad (prakaraṇa viṃśatikāṭīkā)	大乘唯識論
+T_claimed_for_other_D	D4065	T1590	T	near_equivalent	zh_in_bo	0.512	0.868	151	0.593	001		D4056,D4057	False		rab tu byed pa nyi shu pa'i 'grel bshad (prakaraṇa viṃśatikāṭīkā)	唯識二十論
+T_claimed_for_other_D	D4067	T1613	T	near_equivalent	zh_in_bo	0.463	0.889	415	0.549	001		D4066	False		phung po lnga'i rnam par 'grel pa (pañcaskandhavivaraṇa)	大乘廣五蘊論
+T_claimed_for_other_D	D4082	T1579	T	containment	bo_in_zh	0.687	0.009	398	0.924	040,041		D4035,D4036,D4037,D4038,D4039,D4040,D4041,D4042,D4085	False	1499,1500	sdom pa nyi shu pa'i 'grel pa (saṃvaraviṃśakavṛtti)	瑜伽師地論
+T_claimed_for_other_D	D4094	T110	T	containment	zh_in_bo	0.003	0.894	21	0.878	001		D31,D337	False		chos mngon pa'i mdzod kyi 'grel bshad nye bar mkho ba zhes bya ba (abhidharmakośaṭīkopayikā-nāma)	佛說三轉法輪經
+T_claimed_for_other_D	D4094	T124	T	containment	zh_in_bo	0.003	0.854	37	1.0	001		D211	False		chos mngon pa'i mdzod kyi 'grel bshad nye bar mkho ba zhes bya ba (abhidharmakośaṭīkopayikā-nāma)	緣起經
+T_claimed_for_other_D	D4094	T759	T	containment	zh_in_bo	0.015	0.948	160	0.946	001		D307	False		chos mngon pa'i mdzod kyi 'grel bshad nye bar mkho ba zhes bya ba (abhidharmakośaṭīkopayikā-nāma)	佛說較量壽命經
+T_claimed_for_other_D	D4095	T1559	T	near_equivalent	bo_in_zh	0.791	0.423	4381	0.658	001,002,003,006,007,008,009,010,011,012,013,014,015,016,017,018,019,020,021,022		D4090	False	1560	chos mngon pa'i mdzod kyi 'grel pa gnad kyi sgron ma zhes bya ba (abhidharmakośavṛttimarmapradīpa-nāma)	阿毘達磨俱舍釋論
+T_claimed_for_other_D	D4357	T576	T	containment	zh_in_bo	0.007	0.625	29	1.0	001		D226	False		gsung rab rin po che'i gtam rgyud sh'akya'i rabs rgyud ([pravacanaratnākhyānaśākyavaṃśāvalī])	佛說轉有經
+T_claimed_for_other_D	D4367	T1579	T	containment	bo_in_zh	0.654	0.003	106	0.95	029,030		D4035,D4036,D4037,D4038,D4039,D4040,D4041,D4042,D4085	False	1499,1500	sems gnas spyi mdor bsdus pa ([cittasthāpanasāmānyasūtrasaṃgraha])	瑜伽師地論
+T_claimed_for_other_D	D4380	T663	T	containment	bo_in_zh	0.996	0.014	31	0.967	001		D4379,D555,D556,D557	False		D4380	金光明經
+T_claimed_for_other_D	D4380	T664	T	containment	bo_in_zh	0.967	0.007	29	0.966	004		D4379,D555,D556,D557	False		D4380	合部金光明經
+T_claimed_for_other_D	D4380	T665	T	containment	bo_in_zh	0.983	0.006	23	0.967	005		D4379,D555,D556,D557	False		D4380	金光明最勝王經
+T_claimed_for_other_D	D4406	T1448	T	containment	bo_in_zh	0.716	0.002	24	0.857	006		D1	False		yangs pa'i grong khyer du 'jug pa'i bde legs kyi tshigs su bcad pa ([vaiśālīpraveśasvastigāthā])	根本說一切有部毘奈耶藥事
+T_claimed_for_other_D	D475	T1651	K	containment	zh_in_bo	0.064	0.801	56	0.928	001		D3836	False		D0475 H0441	十二因緣論
+T_claimed_for_other_D	D569	T665	K	containment	bo_in_zh	0.827	0.011	22	0.974	007		D4379,D555,D556,D557	False		'phags pa dbang bskur ba zhes bya ba'i gzungs (ārya-abhiṣiñcanī-nāma-dhāraṇī)	金光明最勝王經
+T_claimed_for_other_D	D591	T976	K	near_equivalent	zh_in_bo	0.57	0.609	109	0.91	001		D590,D592,D593,D985,D986	False		'phags pa de bzhin gshegs pa'i gtsug tor nas byung ba'i gdugs dkar mo can gzhan gyis mi thub ma phyir zlog pa chen mo mchog tu grub pa zhes bya ba'i gzungs (ārya-tathāgatoṣṇīṣasitātapatre-aparājitāmahāpratyaṃgiraparamasiddhi-nāma-dhāraṇī)	佛頂大白傘蓋陀羅尼經
+T_claimed_for_other_D	D591	T977	K	near_equivalent	bo_in_zh	0.659	0.583	117	0.793	001		D590,D592,D593,D985,D986	False		'phags pa de bzhin gshegs pa'i gtsug tor nas byung ba'i gdugs dkar mo can gzhan gyis mi thub ma phyir zlog pa chen mo mchog tu grub pa zhes bya ba'i gzungs (ārya-tathāgatoṣṇīṣasitātapatre-aparājitāmahāpratyaṃgiraparamasiddhi-nāma-dhāraṇī)	佛說大白傘蓋總持陀羅尼經
+T_claimed_for_other_D	D610	T665	K	containment	bo_in_zh	0.825	0.02	47	0.947	007		D4379,D555,D556,D557	False		'phags pa 'gro lding ba'i rig sngags kyi rgyal po (ārya-dramiḍa-vidyārāja)	金光明最勝王經
+T_claimed_for_other_D	D707	T1057b	K	containment	bo_in_zh	0.831	0.161	86	0.932	001		D690,D691,D897	False		'phags pa lus kyi dbyibs mdzes zhes bya ba'i gzungs (ārya-rucira-aṅgayaṣṭhi-nāma-dhāraṇī)	
+T_claimed_for_other_D	D726	T1108a	K	containment	zh_in_bo	0.057	0.773	47	0.924	001		D438	False		de bzhin gshegs pa thams cad kyi yum sgrol ma las sna tshogs 'byung ba zhes bya ba'i rgyud (sarvatathāgatamātanitāre viśvakarmabhava-tantra-nāma)	聖救度佛母二十一種禮讚經
+T_claimed_for_other_D	D813	T999	K	containment	bo_in_zh	0.842	0.034	39	1.0	002		D1059,D4407,D4408,D557,D558	False		stong chen mo rab tu 'joms pa las gsungs pa'i smon lam 	佛說守護大千國土經
+T_claimed_for_other_D	D816	T1448	K	containment	bo_in_zh	0.968	0.003	27	0.951	006		D1	False		'phags pa yangs pa'i grong khyer du 'jug pa'i mdo las 'byung ba'i bde legs kyi tshigs su bcad pa 	根本說一切有部毘奈耶藥事
+T_claimed_for_other_D	D859	T665	K	containment	bo_in_zh	0.688	0.011	21	0.789	007		D4379,D555,D556,D557	False			金光明最勝王經
+T_claimed_for_other_D	D919	T1057b	K	containment	bo_in_zh	0.755	0.138	70	0.774	001		D690,D691,D897	False			
+T_claimed_for_other_D	D927	T665	K	containment	bo_in_zh	0.871	0.02	48	0.978	007		D4379,D555,D556,D557	False			金光明最勝王經
+duplicate_D_claimed	D193	T1253	K	near_equivalent	bo_in_zh	0.712	0.564	143	0.97	001		D739	False		'phags pa lha mo chen mo dpal lung bstan pa (ārya-śrīmahādevī-vyākaraṇa)	大吉祥天女十二契一百八名無垢大乘經
+new_D	D1093	T1048	K	near_equivalent	zh_in_bo	0.404	0.762	128	0.798	001			False			佛說大護明大陀羅尼經
+new_D	D1169	T440	T	containment	bo_in_zh	0.915	0.058	400	0.732	003,004			False		de bzhin gshegs pa'i mtshan brjod bskal bzang rgyan gyi phreng ba zhes bya ba (tathāgatanāmasaṃgītikalpikabhadrālaṃkāramālā-nāma)	佛說佛名經
+new_D	D1169	T441	T	containment	bo_in_zh	0.802	0.028	350	0.737	006,007,008			False		de bzhin gshegs pa'i mtshan brjod bskal bzang rgyan gyi phreng ba zhes bya ba (tathāgatanāmasaṃgītikalpikabhadrālaṃkāramālā-nāma)	佛說佛名經
+new_D	D1800	T1661	T	equivalent	same	0.921	0.908	113	0.929	001			False		byang chub sems kyi 'agrela pa zhes bya ba (bodhicittavivaraṇa-nāma)	菩提心離相論
+new_D	D223	T815	K	equivalent	same	0.878	0.984	921	0.852	001,002,003			False		'phags pa sum bcu rtsa gsum pa'i le'u zhes bya ba theg pa chen po'i mdo (ārya-trayastriṃśatparivarta-nāma-mahāyāna-sūtra)	佛昇忉利天為母說法經
+new_D	D223	T816	K	equivalent	same	0.928	0.897	1014	0.951	001,002,003,004			False		'phags pa sum bcu rtsa gsum pa'i le'u zhes bya ba theg pa chen po'i mdo (ārya-trayastriṃśatparivarta-nāma-mahāyāna-sūtra)	佛說道神足無極變化經
+new_D	D2635	T939	T	equivalent	same	0.683	0.726	453	0.864	001,002			False		ngan song thams cad yongs su sbyong ba'i dkyil 'khor gyi cho ga zhes bya ba (sarvadurgatipariśodhanamaṇḍalavidhi-nāma)	佛說大乘觀想曼拏羅淨諸惡趣經
+new_D	D2694	T1361	T	containment	bo_in_zh	0.684	0.113	25	0.964	001			False		'phags pa sgo drug pa'i gzungs kyi rnam par bshad pa ([āryaṣaṇmukhīdhāraṇīvyākhyāna])	六門陀羅尼經論
+new_D	D295	T780	K	containment	zh_in_bo	0.173	0.962	32	0.95	001			False		'phags pa rdo 'phangs pa'i mdo (ārya-śilākṣipta-sūtra)	佛說十力經
+new_D	D295	T781	K	containment	zh_in_bo	0.175	0.913	29	0.964	001			False		'phags pa rdo 'phangs pa'i mdo (ārya-śilākṣipta-sūtra)	佛說佛十力經
+new_D	D303	T1497	K	equivalent	same	0.923	0.904	23	0.879	001			False		tshul khrims yang dag par ldan pa'i mdo (śīlasaṃyukta-sūtra)	佛說大乘戒經
+new_D	D306	T1648	K	containment	bo_in_zh	0.919	0.037	200	0.962	002			False		rnam par grol ba'i lam las sbyangs pa'i yon tan bstan pa zhes bya ba (vimuktimārgadhautaguṇanirdeśa-nāma)	解脫道論
+new_D	D3133	T925	T	equivalent	same	0.861	0.913	485	0.973	001,002			False		de bzhin gshegs pa bdun gyi sngon gyi smon lam gyi khyad par rgyas pa'i gzungs bklag pa'i cho ga mdo sde las bsdus pa ([saptatathāgatapūrvapraṇidhānaviśeṣavistārakalpavacanavidhisūtrāntasaṃkṣepa])	藥師琉璃光王七佛本願功德經念誦儀軌
+new_D	D3133	T927	T	near_equivalent	bo_in_zh	0.786	0.546	546	0.823	001			False		de bzhin gshegs pa bdun gyi sngon gyi smon lam gyi khyad par rgyas pa'i gzungs bklag pa'i cho ga mdo sde las bsdus pa ([saptatathāgatapūrvapraṇidhānaviśeṣavistārakalpavacanavidhisūtrāntasaṃkṣepa])	藥師七佛供養儀軌如意王經
+new_D	D325	T203	K	containment	bo_in_zh	0.925	0.031	121	0.946	003			False		klu'i rgyal po rnga sgra'i tshigs su bcad pa (nāgarājābherīgāthā)	雜寶藏經
+new_D	D334	T791	K	near_equivalent	bo_in_zh	0.678	0.579	29	0.968	001			False		'phags pa dga' ba can gyi mdo (ārya-nandika-sūtra)	佛說出家緣經
+new_D	D3477	T1182	T	near_equivalent	bo_in_zh	0.796	0.492	33	0.656	001			False		yi ge gcig pa'i rab tu sbyor ba cung śad pa (ekākṣarakatipayaprayoga)	曼殊室利菩薩呪藏中一字呪王經
+new_D	D3989	T1361	T	containment	bo_in_zh	0.98	0.152	30	0.927	001			False		'phags pa sgo drug pa'i gzungs kyi rnam par bshad pa ([āryaṣaṇmukhīdhāraṇīvyākhyāna])	六門陀羅尼經論
+new_D	D4082	T1500	T	near_equivalent	zh_in_bo	0.516	0.832	215	0.948	001			False		sdom pa nyi shu pa'i 'grel pa (saṃvaraviṃśakavṛtti)	菩薩戒本
+new_D	D4082	T1501	T	equivalent	same	0.692	0.936	290	0.834	001			False		sdom pa nyi shu pa'i 'grel pa (saṃvaraviṃśakavṛtti)	菩薩戒本
+new_D	D4088	T499	T	containment	zh_in_bo	0.038	0.799	39	0.904	001			False		las gdags pa (karmaprajñapti)	佛為阿支羅迦葉自化作苦經
+new_D	D4092	T780	T	containment	zh_in_bo	0.002	0.815	26	0.936	001			False		chos mngon pa'i mdzod kyi 'grel bshad (abhidharmakośaṭīkā)	佛說十力經
+new_D	D4092	T781	T	containment	zh_in_bo	0.002	0.871	30	0.972	001			False		chos mngon pa'i mdzod kyi 'grel bshad (abhidharmakośaṭīkā)	佛說佛十力經
+new_D	D4092	T845	T	containment	zh_in_bo	0.002	0.71	34	0.903	001			False		chos mngon pa'i mdzod kyi 'grel bshad (abhidharmakośaṭīkā)	佛說尊那經
+new_D	D4094	T105	T	containment	zh_in_bo	0.005	0.981	56	1.0	001			False		chos mngon pa'i mdzod kyi 'grel bshad nye bar mkho ba zhes bya ba (abhidharmakośaṭīkopayikā-nāma)	五陰譬喻經
+new_D	D4094	T845	T	containment	zh_in_bo	0.007	0.919	47	0.902	001			False		chos mngon pa'i mdzod kyi 'grel bshad nye bar mkho ba zhes bya ba (abhidharmakośaṭīkopayikā-nāma)	佛說尊那經
+new_D	D4127	T1473	T	equivalent	same	0.91	0.905	83	0.912	001			False		'phags pa gzhi thams cad yod par smra ba'i dge tshul gyi tshig le'ur byas pa (āryamūlasarvāstivādiśrāmaṇerakārikā)	佛說沙彌十戒儀則經
+new_D	D4196	T201	T	containment	bo_in_zh	0.812	0.017	88	0.913	001			False		dpe'i phreng ba (dṛṣṭāntamālya)	大莊嚴論經
+new_D	D4395	T1676	T	equivalent	same	0.844	0.991	37	0.908	001			False		smon lam rin po che'i rgyal po zhes bya ba (praṇidhānaratnarāja-nāma)	廣大發願頌
+new_D	D475	T1654	K	containment	zh_in_bo	0.065	0.848	67	0.926	001			False		D0475 H0441	因緣心論頌因緣心論釋
+new_D	D486	T1418	K	equivalent	same	0.708	0.676	118	0.906	001			False		rab tu gnas pa mdor bsdus pa'i rgyud (supratiṣṭha-tantra-saṅgraha)	佛說一切如來安像三昧儀軌經
+new_D	D610	T1402	K	equivalent	same	0.865	0.763	51	0.833	001			False		'phags pa 'gro lding ba'i rig sngags kyi rgyal po (ārya-dramiḍa-vidyārāja)	消除一切閃電障難隨求如意陀羅尼經
+new_D	D628	T1048	K	near_equivalent	zh_in_bo	0.424	0.844	132	0.838	001			False		'phags pa yangs pa'i grong khyer du 'jug pa'i mdo chen po (ārya-vaiśālīpraveśa-mahāyānasutra)	佛說大護明大陀羅尼經
+new_D	D724	T1182	K	containment	zh_in_bo	0.004	0.655	50	0.821	001			False		ral pa gyen brdzes kyi rtog pa chen po byang chub sems dpa' chen po'i rnam par 'phrul pa le'u rab 'byams las bcom ldan 'das ma 'phags ma sgrol ma'i rtsa ba'i rtog pa zhes bya ba (ūrdhvajaṭāmahākalpamahābodhisattvavikurvaṇapaṭalavisarā bhagavatī-āryatārāmūlakalpa-nāma)	曼殊室利菩薩呪藏中一字呪王經
+new_D	D927	T1402	K	equivalent	same	0.857	0.817	43	0.879	001			False			消除一切閃電障難隨求如意陀羅尼經
+other_translation_of_claimed_group	D277	T428	K	equivalent	same	0.626	0.61	24	0.759	001	T271,T430,T431	D271	True		'phags pa dkyil 'khor brgyad pa zhes bya ba theg pa chen po'i mdo (ārya-aṣṭamaṇḍalaka-nāma-mahāyāna-sūtra)	佛說八陽神呪經
+other_translation_of_claimed_group	D4059	T1613	T	equivalent	same	0.974	0.67	288	0.715	001	T1612	D4066	True		phung po lnga'i rab tu byed pa (pañcaskandhaprakaraṇa)	大乘廣五蘊論
+other_translation_of_claimed_group	D597	T971	K	near_equivalent	bo_in_zh	0.673	0.598	98	0.907	001	T967,T974a,T974b,T974c,T974d,T974e,T974f	D594	True		'phags pa ngan 'gro thams cad yongs su sbyong ba gtsug tor rnam par rgyal ba zhes bya ba'i gzungs (ārya-sarvadurgatipariśodhani-uṣṇiṣavijaya-nāma-dhāraṇī)	佛說佛頂尊勝陀羅尼經
+other_translation_of_claimed_group	D984	T971	K	near_equivalent	bo_in_zh	0.675	0.541	92	0.819	001	T967,T974a,T974b,T974c,T974d,T974e,T974f	D594	True			佛說佛頂尊勝陀羅尼經

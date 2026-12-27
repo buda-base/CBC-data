@@ -1,0 +1,200 @@
+source	csv_row	D	dpart	T	tpart	relation	cov_bo	cov_zh	beads	juans	note
+csv_noted	44-45e	D44	45E	T296		containment	0.001	0.97	70	001	in the Derge, this text is part of the 45th chapter, we split it here as it has some separate correspondences
+csv_noted	44-45e	D44	45E	T297		containment	0.002	0.829	110	001	in the Derge, this text is part of the 45th chapter, we split it here as it has some separate correspondences
+csv_noted	90	D90		T232		near_equivalent	0.471	0.947	574	001,002	different translation of D24, same parallels
+csv_noted	90	D90		T220f		near_equivalent	0.392	0.758	469	574	different translation of D24, same parallels
+csv_noted	106	D106		T675		equivalent	0.881	0.885	1035	001,002,003,004,005	? not sure these are all the same, it's not very clear in the Hobogirin... maybe replacing with 675,676 is safer
+csv_noted	106	D106		T676		equivalent	0.969	0.966	1254	001,002,003,004,005	? not sure these are all the same, it's not very clear in the Hobogirin... maybe replacing with 675,676 is safer
+csv_noted	106	D106		T677		containment	0.161	0.876	172	001	? not sure these are all the same, it's not very clear in the Hobogirin... maybe replacing with 675,676 is safer
+csv_noted	106	D106		T679		containment	0.12	0.986	131	001	? not sure these are all the same, it's not very clear in the Hobogirin... maybe replacing with 675,676 is safer
+csv_noted	106	D106		T678		containment	0.188	0.982	197	001	? not sure these are all the same, it's not very clear in the Hobogirin... maybe replacing with 675,676 is safer
+csv_noted	123	D123		T653		equivalent	0.962	0.961	1533	001,002,003	odd, is D220 another translation of D123?
+csv_noted	221	D221		T515		equivalent	0.662	0.89	59	001	add 593 ? see Taisho-groups
+csv_noted	272	D272		T310	34	containment	0.979	0.002	66	101	is it another translation of D78? TODO: ask JS
+csv_note_candidate	276	D276		T811		equivalent	0.61	0.65	87	001	TT has 811,831 but these two don't seem related... ?
+csv_note_candidate	276	D276		T831		equivalent	0.956	0.986	133	001	TT has 811,831 but these two don't seem related... ?
+csv_noted	277	D277		T430		equivalent	0.846	0.884	23	001	suspicous... same as 271 ?
+csv_noted	277	D277		T431		equivalent	0.666	0.66	29	001	suspicous... same as 271 ?
+csv_noted	289	D289		T41		equivalent	0.942	0.981	101	001	also 26(62)
+csv_note_candidate	289	D289		T26	62	containment	0.649	0.003	78	011	also 26(62)
+csv_note_candidate	290	D290		T26	190	containment	0.875	0.002	54	049	26(190) but we have no outline
+csv_note_candidate	291	D291		T26	191	containment	0.921	0.007	93	049	26(191)
+csv_note_candidate	292	D292		T99	980	containment	0.735	0.002	46	035	99(980)
+csv_note_candidate	296	D296		T99	1226	containment	0.731	0.001	25	046	99(1226)
+csv_noted	313	D313		T1362		equivalent	0.885	0.927	82	001	also 26(165)
+csv_note_candidate	330	D330		T99	1299	containment	0.931	0.001	31	049	99(1299)
+csv_noted	337	D337		T110		equivalent	0.875	0.865	25	001	99(379)
+csv_note_candidate	337	D337		T99	379	containment	0.988	0.001	28	015	99(379)
+csv_noted	339	D339		T81		near_equivalent	0.674	0.546	185	001,002	initially just 78,26(170),79,81, see Taisho-groups ?
+csv_noted	348	D348		T166		equivalent	0.711	0.936	99	001	also 153(5)
+csv_noted	351	D351		T171		equivalent	0.947	0.931	469	001	152(14),
+csv_noted	360	D360		T1189		equivalent	0.972	0.982	488	001	see Taisho-groups ?
+csv_noted	360	D360		T1190		equivalent	0.95	0.741	499	001	see Taisho-groups ?
+csv_noted	360	D360		T1188		equivalent	0.827	0.869	392	001,002	see Taisho-groups ?
+csv_noted	360	D360		T1187		equivalent	0.896	0.897	464	001,002	see Taisho-groups ?
+csv_noted	438	D438		T1108b		equivalent	0.936	0.601	55	001	Dharani / stotra, to remove?
+csv_noted	438	D438		T1108a		equivalent	0.914	0.834	53	001	Dharani / stotra, to remove?
+csv_note_candidate	487	D487		T244		near_equivalent	0.943	0.348	583	001	? originally same parallels as D17 but does't sound right... this is quite entangled, TT indicated only a parallel with 244
+csv_noted	489	D489		T240		near_equivalent	0.421	0.967	123	001	same as D17 so has the same parallels
+csv_noted	489	D489		T241		near_equivalent	0.384	0.735	127	001	same as D17 so has the same parallels
+csv_noted	489	D489		T242		near_equivalent	0.382	0.745	105	001	same as D17 so has the same parallels
+csv_noted	489	D489		T243		near_equivalent	0.415	0.947	126	001	same as D17 so has the same parallels
+csv_noted	503	D503		T449		near_equivalent	0.306	0.798	108	001	originally also contained 1331 which is in a different group in the Taisho...?
+csv_noted	503	D503		T450		containment	0.299	0.744	124	001	originally also contained 1331 which is in a different group in the Taisho...?
+csv_noted	503	D503		T451		equivalent	0.918	0.862	340	001,002	originally also contained 1331 which is in a different group in the Taisho...?
+csv_note_candidate	504	D504		T449		equivalent	0.979	0.983	131	001	originally 449,450,451,1331?? but can't really be the same as before?
+csv_note_candidate	504	D504		T450		equivalent	0.977	0.923	171	001	originally 449,450,451,1331?? but can't really be the same as before?
+csv_noted	507	D507		T1023		equivalent	0.73	0.618	112	001	Dharani
+csv_noted	507	D507		T1022a		equivalent	0.86	0.786	142	001	Dharani
+csv_noted	512	D512		T1333		near_equivalent	0.353	0.607	107	001	same as D270 so same parallels
+csv_noted	516	D516		T1357		equivalent	0.845	0.886	46	001	Dharani
+csv_noted	525	D525		T1016		equivalent	0.795	0.777	208	001	Dharani
+csv_noted	525	D525		T1014		equivalent	0.862	0.85	246	001	Dharani
+csv_noted	525	D525		T1009		equivalent	0.971	0.953	304	001	Dharani
+csv_noted	525	D525		T1012		equivalent	0.802	0.836	205	001	Dharani
+csv_noted	527	D527		T1374		equivalent	0.816	0.843	288	001	same as D114
+csv_note_candidate	528	D528		T1355		near_equivalent	0.338	0.663	95	001	originally 1353,1352,1355,1029,1354,1351 but ignoring
+csv_noted	530	D530		T258		near_equivalent	0.496	0.964	45	001	same as D22
+csv_noted	531	D531		T254		near_equivalent	0.455	0.972	31	001	same as D21
+csv_noted	531	D531		T255		near_equivalent	0.474	1.0	35	001	same as D21
+csv_noted	531	D531		T257		near_equivalent	0.465	0.989	31	001	same as D21
+csv_noted	543	D543		T1191		near_equivalent	0.454	0.685	3887	001,003,004,005,006,007,008,009,010,011,012,013,014,015,016,017,018,019,020	does not correspond to a group in the Taisho! remove?
+csv_noted	543	D543		T1215		containment	0.01	1.0	96	001	does not correspond to a group in the Taisho! remove?
+csv_noted	555	D555		T663		near_equivalent	0.363	0.799	1094	001,002,003,004	these 3 are entangled... not sure how to deal with that
+csv_noted	555	D555		T665		equivalent	0.832	0.833	2829	001,002,003,004,005,006,007,008,009,010	these 3 are entangled... not sure how to deal with that
+csv_noted	555	D555		T664		equivalent	0.682	0.841	1949	001,002,003,004,005,006,007,008	these 3 are entangled... not sure how to deal with that
+csv_noted	556	D556		T663		near_equivalent	0.403	0.797	1089	001,002,003,004	same
+csv_noted	556	D556		T665		equivalent	0.764	0.74	2296	001,002,003,004,005,006,007,008,009,010	same
+csv_noted	556	D556		T664		equivalent	0.702	0.791	1895	001,002,003,004,005,006,007,008	same
+csv_noted	557	D557		T663		equivalent	0.857	0.89	1219	001,002,003,004	same... is 557 similar to 556 ?
+csv_noted	557	D557		T664		near_equivalent	0.641	0.36	903	004,005,006,007,008	same... is 557 similar to 556 ?
+csv_noted	592	D592		T977		near_equivalent	0.713	0.522	122	001	removing (Dharani)
+csv_noted	592	D592		T976		near_equivalent	0.623	0.566	117	001	removing (Dharani)
+csv_noted	593	D593		T977		near_equivalent	0.63	0.507	125	001	removing (Dharani)
+csv_noted	595	D595		T978		equivalent	0.722	0.618	112	001	removing (Dharani)
+csv_noted	599	D599		T1025		equivalent	0.939	0.909	304	001,002	removing (Dharani)
+csv_noted	617	D617		T1362		equivalent	0.821	0.878	76	001	removing (Dharani)
+csv_noted	619	D619		T1324		equivalent	0.893	0.832	31	001	removing (Dharani)
+csv_noted	642	D642		T1190		containment	0.931	0.081	54	001	removing (Dharani)
+csv_noted	644	D644		T1168a		equivalent	0.707	0.665	20	001	removing (Dharani)
+csv_noted	644	D644		T1168a		equivalent	0.707	0.665	20	001	removing (Dharani)
+csv_noted	646	D646		T1313		equivalent	1.0	0.962	46	001	removing (Dharani)
+csv_noted	646	D646		T1314		equivalent	0.961	0.989	42	001	removing (Dharani)
+csv_noted	647	D647		T1313		equivalent	0.903	0.905	39	001	removing (Dharani)
+csv_noted	647	D647		T1314		equivalent	0.953	1.0	42	001	removing (Dharani)
+csv_noted	657	D657		T992		near_equivalent	0.377	0.634	222	001	removing (Dharani)
+csv_noted	660	D660		T1302		equivalent	0.603	0.948	115	001	removing (Dharani)
+csv_noted	661	D661		T1302		equivalent	0.639	0.964	118	001	removing (Dharani)
+csv_noted	661	D661		T1303		near_equivalent	0.534	0.752	60	001	removing (Dharani)
+csv_noted	662	D662		T1163		equivalent	1.0	0.643	57	001	removing (Dharani)
+csv_noted	662	D662		T1164		near_equivalent	1.0	0.491	91	001	removing (Dharani)
+csv_noted	674	D674		T936		near_equivalent	0.568	0.642	55	001	removing (Dharani)
+csv_noted	675	D675		T936		equivalent	0.642	0.73	69	001	removing (Dharani)
+csv_noted	690	D690		T1057a		near_equivalent	0.356	0.838	462	001,002	removing (Dharani) [CBETA variant of T1057]
+csv_noted	690	D690		T1057b		near_equivalent	0.353	0.832	472	001,002	removing (Dharani) [CBETA variant of T1057]
+csv_noted	690	D690		T1060		near_equivalent	0.474	0.796	351	001	removing (Dharani)
+csv_noted	690	D690		T1057a		near_equivalent	0.356	0.838	462	001,002	removing (Dharani) [CBETA variant of T1057]
+csv_noted	690	D690		T1057b		near_equivalent	0.353	0.832	472	001,002	removing (Dharani) [CBETA variant of T1057]
+csv_noted	691	D691		T1057a		near_equivalent	0.33	0.683	327	001,002	removing (Dharani) [CBETA variant of T1057]
+csv_noted	691	D691		T1057b		near_equivalent	0.358	0.771	377	001,002	removing (Dharani) [CBETA variant of T1057]
+csv_noted	691	D691		T1058		near_equivalent	0.482	0.949	503	001	removing (Dharani)
+csv_noted	691	D691		T1060		near_equivalent	0.389	0.796	332	001	removing (Dharani)
+csv_noted	692	D692		T1082		equivalent	0.968	0.988	211	001	removing (Dharani)
+csv_noted	693	D693		T1070		near_equivalent	0.808	0.301	54	001	removing (Dharani)
+csv_noted	693	D693		T901	812	containment	0.741	0.008	35	004	removing (Dharani)
+csv_noted	693	D693		T1071		near_equivalent	0.821	0.34	52	001	removing (Dharani)
+csv_noted	727	D727		T1106		equivalent	0.767	0.97	74	001	removing (Dharani)
+csv_noted	739	D739		T1253		near_equivalent	0.489	0.74	172	001	removing (Dharani)
+csv_noted	745	D745		T1106		equivalent	0.758	0.945	70	001	removing (Dharani)
+csv_noted	747	D747		T1129		equivalent	0.75	0.775	835	001,002,003	removing (Dharani)
+csv_noted	772	D772		T1377		near_equivalent	0.429	0.641	68	001	removing (Dharani)
+csv_noted	805	D805		T895a		near_equivalent	0.622	0.579	389	001,002,003	removing (Dharani) [CBETA variant of T895]
+csv_noted	805	D805		T896		equivalent	0.768	0.784	422	001,002,003,004	removing (Dharani)
+csv_noted	806	D806		T897		equivalent	0.893	0.897	541	001,002,003	removing (Dharani)
+csv_noted	807	D807		T893a		equivalent	0.886	0.823	1470	001,002,003	removing (Dharani) [CBETA variant of T893]
+csv_noted	807	D807		T893b		equivalent	0.816	0.806	1300	001,002,003	removing (Dharani) [CBETA variant of T893]
+csv_noted	847	D847		T299		equivalent	0.961	0.947	1465	001,002,003,004,005	removing (Dharani)
+csv_noted	850	D850		T370		equivalent	0.889	0.879	84	001	removing (Dharani)
+csv_noted	856	D856		T1346		near_equivalent	0.796	0.538	39	001	removing (Dharani)
+csv_noted	858	D858		T1355		near_equivalent	0.441	0.847	113	001	removing (Dharani)
+csv_noted	877	D877		T1127		near_equivalent	0.466	0.882	48	001	removing (Dharani)
+csv_noted	882	D882		T1168a		equivalent	0.754	0.622	21	001	removing (Dharani)
+csv_noted	882	D882		T1168a		equivalent	0.754	0.622	21	001	removing (Dharani)
+csv_noted	883	D883		T1023		equivalent	0.805	0.737	134	001	removing (Dharani)
+csv_noted	883	D883		T1022a		equivalent	0.862	0.733	137	001	removing (Dharani)
+csv_noted	885	D885		T1006		equivalent	0.916	0.65	721	001,002,003	removing (Dharani)
+csv_noted	885	D885		T1005a		equivalent	0.902	0.652	725	001,002,003	removing (Dharani)
+csv_noted	886	D886		T1356		equivalent	0.865	0.826	43	001	removing (Dharani)
+csv_noted	897	D897		T1057a		near_equivalent	0.324	0.665	333	001,002	removing (Dharani) [CBETA variant of T1057]
+csv_noted	897	D897		T1057b		near_equivalent	0.369	0.762	393	001,002	removing (Dharani) [CBETA variant of T1057]
+csv_noted	897	D897		T1058		near_equivalent	0.471	0.905	522	001	removing (Dharani)
+csv_noted	897	D897		T1060		near_equivalent	0.356	0.726	299	001	removing (Dharani)
+csv_noted	898	D898		T1082		equivalent	0.963	0.931	209	001	removing (Dharani)
+csv_noted	898	D898		T1083		near_equivalent	0.596	0.731	102	001	removing (Dharani)
+csv_noted	899	D899		T1070		containment	0.698	0.267	37	001	removing (Dharani)
+csv_noted	899	D899		T1071		containment	0.801	0.299	42	001	removing (Dharani)
+csv_noted	899	D899		T901	812	containment	0.802	0.01	36	004	removing (Dharani)
+csv_noted	904	D904		T1037		equivalent	0.715	0.661	46	001	removing (Dharani)
+csv_noted	914	D914		T1016		equivalent	0.803	0.797	210	001	removing (Dharani)
+csv_noted	914	D914		T1014		equivalent	0.65	0.65	191	001	removing (Dharani)
+csv_noted	914	D914		T1009		equivalent	0.834	0.783	261	001	removing (Dharani)
+csv_noted	914	D914		T1017		near_equivalent	0.67	0.516	162	001	removing (Dharani)
+csv_noted	914	D914		T1012		equivalent	0.708	0.686	169	001	removing (Dharani)
+csv_noted	915	D915		T1139		equivalent	0.684	0.766	108	001	removing (Dharani)
+csv_noted	947	D947		T1243		equivalent	0.7	0.604	290	001,002	removing (Dharani)
+csv_noted	974	D974		T1362		equivalent	0.863	0.902	70	001	removing (Dharani)
+csv_noted	982	D982		T1024		equivalent	0.982	0.977	291	001	removing (Dharani)
+csv_noted	983	D983		T1025		equivalent	0.968	0.959	324	001,002	removing (Dharani)
+csv_noted	985	D985		T977		near_equivalent	0.622	0.573	129	001	removing (Dharani)
+csv_noted	985	D985		T976		near_equivalent	0.516	0.634	110	001	removing (Dharani)
+csv_noted	997	D997		T1302		near_equivalent	0.484	0.877	108	001	removing (Dharani)
+csv_noted	997	D997		T1303		near_equivalent	0.391	0.645	49	001	removing (Dharani)
+csv_noted	998	D998		T1302		equivalent	0.622	0.969	106	001	removing (Dharani)
+csv_noted	998	D998		T1303		near_equivalent	0.581	0.891	72	001	removing (Dharani)
+csv_noted	1000	D1000		T1106		equivalent	0.734	0.901	71	001	removing (Dharani)
+csv_noted	1007	D1007		T1163		equivalent	1.0	0.913	90	001	removing (Dharani)
+csv_noted	1007	D1007		T1164		near_equivalent	1.0	0.492	95	001	removing (Dharani)
+csv_noted	1008	D1008		T1324		equivalent	0.907	0.841	30	001	removing (Dharani)
+csv_noted	1063	D1063		T992		near_equivalent	0.346	0.675	196	001	removing (Dharani)
+csv_noted	1079	D1079		T1313		equivalent	0.798	0.809	31	001	removing (Dharani)
+csv_noted	1079	D1079		T1314		equivalent	0.927	0.988	40	001	removing (Dharani)
+csv_noted	1080	D1080		T1313		equivalent	0.971	0.962	47	001	removing (Dharani)
+csv_noted	1080	D1080		T1314		equivalent	0.941	0.978	40	001	removing (Dharani)
+csv_noted	3813	D3813		T1516		equivalent	0.755	0.626	89	001,002	? what is 1516, it probably doesn't really correspond to the two texts... what is a commentary on what?
+csv_noted	3832	D3832		T1631		equivalent	0.866	0.715	460	001	? what is 1631, it probably doesn't really correspond to the two texts... what is a commentary on what?
+csv_noted	3835	D3835		T1572		equivalent	0.744	0.77	208	001	? what is 1572, it probably doesn't really correspond to the two texts... what is a commentary on what?
+csv_noted	3845	D3845		T1620		equivalent	0.913	0.963	41	001	odd, are 3844 and 3845 different translations of the same text?
+csv_noted	3845	D3845		T1621		equivalent	0.919	0.94	39	001	odd, are 3844 and 3845 different translations of the same text?
+csv_noted	3849	D3849		T1620		equivalent	0.978	1.0	39	001	same oddity?
+csv_noted	3849	D3849		T1621		equivalent	0.948	0.998	33	001	same oddity?
+csv_noted	3932	D3932		T411		containment	0.815	0.011	25	003	odd, same correspondence as D239...
+csv_noted	3940	D3940		T1636		equivalent	0.874	0.92	4026	001,002,003,004,005,006,007,008,009,010,011,012,013,014,015,016,017,018,019,020,021,022,023,024,025	odd, 1636 shouldn't appear multiple times
+csv_noted	3941	D3941		T1636		containment	0.925	0.007	21	009	odd, 1636 shouldn't appear multiple times
+csv_noted	3958	D3958		T727		equivalent	0.9	0.955	26	001	odd, 727 shouldn't appear multiple times
+csv_noted	4021	D4021		T1601		equivalent	0.894	0.972	194	001	group in the Hobogirin is 1599,1600,1601
+csv_noted	4025	D4025		T1611		equivalent	0.71	0.633	1167	001,002,003,004	odd, 1611 shouldn't appear multiple times
+csv_note_candidate	4026	D4026		T1604		equivalent	0.846	0.791	3469	001,002,003,004,005,006,007,008,009,010,011,012,013	indicated as 1604 but commentary on D4020
+csv_note_candidate	4035	D4035		T1579	1-20	containment	0.981	0.19	12037	001,002,003,004,005,006,007,008,009,010,011,012,013,014,015,016,017,018,019,020,034,035,050	originally 1579(1-20), no import because no outline
+csv_note_candidate	4036	D4036		T1579	21-34	containment	0.973	0.135	6565	021,022,023,024,025,026,027,028,029,030,031,032,033,034	originally 1579(21-34), no import because no outline
+csv_note_candidate	4037	D4037		T1579	35-50	containment	0.984	0.161	6676	035,036,037,038,039,040,041,042,043,044,045,046,047,048,049,050	1579(35-50)
+csv_note_candidate	4038	D4038		T1579	51-80	containment	0.975	0.275	14284	051,052,053,054,055,056,057,058,059,060,061,062,063,064,065,066,067,068,069,070,071,072,073,074,075,076,077,078,079,080	1579(51-80)
+csv_note_candidate	4039	D4039		T1579	85-98	containment	1.0	0.188	8540	083,084,085,086,087,088,089,090,091,092,093,094,095,096,097,098,099,100	1579(85-98)
+csv_note_candidate	4040	D4040		T1579	99-100	containment	0.85	0.014	579	099,100	1579(99-100)
+csv_note_candidate	4041	D4041		T1579	83-84	containment	0.988	0.02	1175	083,084	1579(83-84)
+csv_note_candidate	4042	D4042		T1579	81-82	containment	0.956	0.015	748	081,082	1579(81-82)
+csv_noted	4054	D4054		T1606		equivalent	0.971	0.945	5046	001,002,003,004,005,006,007,008,009,010,011,012,013,014,015,016	odd, 1606 shouldn't appear multiple times
+csv_noted	4055	D4055		T1586		near_equivalent	0.952	0.596	44	001	in Hobogirin, 1585 is also part of this group, quid ?
+csv_noted	4099	D4099		T213		equivalent	0.826	0.884	1301	001,002,003,004	same as 326 (it seems)
+csv_noted	4162	D4162		T1574		equivalent	0.893	0.958	21	001	same text, different translation as 3840
+csv_noted	4178	D4178		T727		equivalent	0.917	0.989	38	001	is this the same text as 3958 but in a different translation?
+csv_noted	4179	D4179		T726		equivalent	1.0	0.894	140	001	odd, these are not grouped in the HoboGirin...
+csv_noted	4179	D4179		T725		equivalent	1.0	0.912	142	001	odd, these are not grouped in the HoboGirin...
+csv_noted	4206	D4206		T1624		equivalent	0.805	0.88	31	001	odd
+csv_noted	4377	D4377		T296		equivalent	0.65	0.948	67	001	same as 44-45e so same parallels
+csv_noted	4377	D4377		T297		equivalent	0.885	0.775	104	001	same as 44-45e so same parallels
+csv_noted	4379	D4379		T663		containment	0.98	0.084	175	001	entangled... see 555
+csv_noted	4379	D4379		T665		containment	0.826	0.033	143	002	entangled... see 555
+csv_noted	4379	D4379		T664		containment	0.975	0.045	162	002	entangled... see 555
+csv_note_candidate	4383	D4383		T1662		containment	0.748	0.063	78	004	originally 1662, looks wrong
+csv_noted	4388	D4388		T1656		containment	0.92	0.045	43	001	same as D4158, same parallels
+csv_noted	4462	D4462		T1516		containment	0.923	0.126	28	001	same as D3812, same parallels

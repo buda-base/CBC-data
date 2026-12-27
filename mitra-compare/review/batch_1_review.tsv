@@ -1,0 +1,67 @@
+D_ref	T_ref	verdict	reason
+181	220(11)	approved	D181 Pañcapāramitānirdeśa has five sections (dāna, śīla, kṣānti, vīrya, dhyāna) matching assemblies 11-15 in order; the dāna section aligns with assembly 11 (205 beads, score 0.94), so each assembly is one part of this single Tibetan work.
+181	220(12)	approved	The śīla section of D181 (33b-52b) aligns with assembly 12, the śīla-pāramitā part (260 beads, score 0.91).
+181	220(13)	approved	The kṣānti section of D181 (54a-56b, ending 94a in the file) aligns with assembly 13, the kṣānti-pāramitā part; the opening and the Pūrṇa/Śāriputra dialogue match.
+181	220(14)	approved	Not mined, but D181 has a separate vīrya-pāramitā section (ending at 103a) between the kṣānti and dhyāna sections, which correspond to assemblies 13 and 15, so assembly 14 (vīrya) is that section.
+181	220(15)	approved	The dhyāna section of D181 (65a-76b) aligns with assembly 15, the dhyāna-pāramitā part (158 beads, score 0.95), including the sun/firefly simile and the Pūrṇa dialogue.
+528	1029	approved	T1029 (Manirādan sūtra) tells the same Agrapradīpa story in abridged form: a Buddha of the Kusuma world sends two bodhisattvas, Mahāprabha and Amitaprabha, to Śākyamuni with a dhāraṇī, exactly as in D528 (me tog mtha' yas, 'od chen po / 'od dpag med).
+528	1351	approved	T1351 (Zhi Qian) has the same frame as D528: the world Anantapuṣpa (無量華 = me tog mtha' yas) whose Buddha sends two bodhisattvas with the dhāraṇī; it is an early translation of the Agrapradīpa.
+528	1352	approved	T1352 has the same Agrapradīpa narrative (the 華積 world, two bodhisattvas Amitaprabha/Mahāprabha, then Maitreya's dhāraṇī), i.e. another version of D528.
+528	1353	approved	T1353 (Jñānagupta) is the Agrapradīpa: the 眾華 world, Buddha 最勝燈王, two bodhisattvas, then dhāraṇīs by Maitreya and Mañjuśrī; its own note counts it among the four Chinese translations.
+528	1354	approved	T1354 (Jñānagupta et al., 東方最勝燈王如來經) is the longer version of the same Agrapradīpa sūtra; mitra aligns it with D858, the duplicate of D528 (43 beads).
+2	1422b	rejected	T1422b is the Mahīśāsaka (五分/彌沙塞) prātimokṣa, while D2 is explicitly Mūlasarvāstivāda (colophon); they are different schools' prātimokṣas despite shared rule formulas.
+2	1436	rejected	T1436 is the Sarvāstivāda (十誦) bhikṣu-prātimokṣa, a distinct school version from D2's Mūlasarvāstivāda prātimokṣa; the 78% alignment reflects the shared rule wording.
+2	1454	approved	Both are the Mūlasarvāstivāda bhikṣu-prātimokṣa (D2 colophon; T1454 根本說一切有部戒經), 94%/98% aligned; Dharmamitra's 'related version' is wrong.
+2	1460	rejected	T1460 解脫戒經 is explicitly the Kāśyapīya (出迦葉毘部) prātimokṣa, a different school text from D2's Mūlasarvāstivāda one.
+682	1093	approved	T1093 (Jñānagupta) is the Amoghapāśahṛdaya: Avalokiteśvara's palace on Potalaka with the same tree list and the same benefits; the low coverage comes from the dhāraṇī portions.
+682	1094	approved	T1094 (Xuanzang) is a translation of the Amoghapāśahṛdaya, with the same Potalaka setting, the same samādhi of 'ten hundred thousand' and the same list of illnesses (34%/31% aligned).
+682	1095	approved	T1095 (Bodhiruci) is the Amoghapāśahṛdaya, aligned 45%/46% with D682 throughout.
+682	1099	approved	T1099 (Dānapāla) is the Amoghapāśahṛdaya, with the same opening (Potalaka, the śāla/tamāla/campaka/aśoka/atimuktaka trees, Avalokiteśvara rising), 39%/36% aligned.
+346	128	approved	T128 須摩提女經 (Zhi Qian) is the Sumāgadhā story, the same avadāna as D346 Sumāgadhāvadāna (the Chinese text is not in the corpus; the identification rests on the title).
+346	129	approved	T129 三摩竭經 (三摩竭 = Sumāgadhā) narrates the same story as D346: Anāthapiṇḍada's daughter married into a heretic household converts it by inviting the Buddha.
+346	130	approved	T130 (Dānapāla) is a longer version of the same Sumāgadhā story (Anāthapiṇḍada's daughter, the disciple mistaken for the teacher, conversion of her in-laws), and partly aligns with D346.
+516	1356	approved	T1356 (Zhi Qian) is the Puṣpakūṭa dhāraṇī: the Anavatapta nāga palace, 500 bhikṣus, the same title and opening as D516 (55% of the Tibetan aligned).
+516	1358	approved	T1358 has the same setting as D516 (the Anavatapta palace, 500 bhikṣus, a thousand bodhisattvas, Siṃha... bodhisattva) and is another translation of the Puṣpakūṭa dhāraṇī.
+516	1359	approved	T1359 (Dānapāla, 花積樓閣陀羅尼經) is the Puṣpakūṭa dhāraṇī in the Anavatapta palace setting, the late Chinese version of D516.
+882	1167	approved	T1167 (Amoghavajra) is the Aṣṭamaṇḍalaka: eight great bodhisattvas, set on Potalaka, as is T1168A, which aligns with D882 (75%).
+882	1168	approved	CBETA splits T1168 into 1168A (Faxian, aligned 75%/62% with D882) and 1168B (八曼荼羅經, same Potalaka setting with the bodhisattva 寶藏月光); both are the Aṣṭamaṇḍalaka.
+882	1168a	approved	T1168A 大乘八大曼拏羅經 has the same title as D882, starts at the same point, and is aligned 75%/62%; it is the same short tantra.
+915	1137	approved	T1137 is a version of the Sumukha (善門) dhāraṇī: it opens under the bodhi tree with Śāriputra, like T1138, and belongs to the T1137-1140 group whose T1139 aligns with D915 (108 beads).
+915	1138	approved	T1138 (CBETA 1138a/b, 金剛祕密善門陀羅尼經) has 善門 = Sumukha in the title, with Vajrapāṇi requesting the dhāraṇī, which matches D915 'phags pa sgo bzang po'i gzungs.
+915	1140	approved	T1140 (Faxian, 延壽妙門陀羅尼經) is the late Chinese version of the Sumukha dhāraṇī: the bodhimaṇḍa setting, Vajrapāṇi, the same group as T1139, which aligns with D915.
+316	762	rejected	D316 is the very short Catuḥsatya-sūtra (556 syllables), while T762 決定義經 is the Arthaviniścaya, which mitra aligns with D317 (106 beads); the BDRC note itself points to SA/EA four-truth sūtras.
+316	763	rejected	T763 法乘義決定經 is another Arthaviniścaya translation (it aligns with D317, 93 beads); it is unrelated to the short four-truths sūtra D316.
+3848	1620	rejected	D3848 contains only the Hastavāla kārikās; T1620 is Dignāga's verses plus his prose explanation, which mitra aligns with the vṛttis D3849 (and D3845); the Chinese corresponds to the vṛtti, not to the bare kārikā.
+3848	1621	rejected	T1621 (Yijing) likewise contains the verses with the autocommentary, matching D3849 (and D3845), not the verse-only D3848.
+44-31	285	approved	D44 chapter 31 is 'sa bcu'i le'u' (the Daśabhūmika; colophon 'sum cu rtsa gcig pa', 67a-234b in the third volume), and T285 aligns with that chapter (23% of the Chinese, score 0.94).
+44-31	286	approved	T286 十住經 (Kumārajīva) is the Daśabhūmika and aligns with D44 chapter 31, sa bcu'i le'u (559 beads, score 0.97).
+506	1005	approved	T1005 = CBETA 1005A (Amoghavajra, aligned 91% with D506) plus 1005B (a Sanskrit mantra list for the same sūtra); both are the Mahāmaṇivipulavimāna.
+506	1005a	approved	T1005A (Amoghavajra) is the Mahāmaṇivipulavimāna-kalparāja, 91% of D506 aligned with a mean score of 0.95; this is the same work, not a 'related version'.
+594	971	rejected	T971 (Yijing) is the Śrāvastī version with Supratiṣṭhita devaputra, which corresponds to D597 (Sarvadurgatipariśodhanī-uṣṇīṣavijayā); D594 is the Sukhāvatī/Amitāyus-to-Avalokiteśvara kalpa version, and the overlap is the dhāraṇī.
+594	978	approved	T978 (Fatian) has the same setting as D594: Amitāyus in Sukhāvatī in the 大善法堂 (= chos yang dag par sdud pa'i khang bzang); 42%/59% aligned, including the kalpa section.
+897	1058	approved	D897 is a translation from Chinese whose second section (from its own title at 184b to 204a) translates T1058; 91% of the Chinese is aligned (score 0.92), so the Chinese is a part of the Tibetan.
+897	1060	approved	The first section of D897 (167a-184a, starting with the same title) translates T1060 (Bhagavaddharma); 73% of the Chinese is aligned (score 0.95). D897 combines T1060 and T1058.
+1-6	1448	approved	Chapter 6 of the Mūlasarvāstivāda Vinayavastu is the bhaiṣajyavastu (sman gyi gzhi), the same text as T1448 根本說一切有部毘奈耶藥事; the low coverage is the usual mitra recall problem for vinaya.
+1007	1162	approved	T1162 (Xuanzang, 持世陀羅尼經) is the Vasudhārā sūtra with the householder Sucandra (妙月 = zla ba bzang po) at Kauśāmbī, the same work as D1007, which aligns with T1163/T1164.
+108	1789	rejected	T1789 is a Ming-dynasty commentary (楞伽阿跋多羅寶經註解, 1378) embedding Guṇabhadra's Laṅkāvatāra; the root of D108 (translated from Chinese) is T670, not this commentary.
+169	397(3)	approved	D169 Mahāyānopadeśa is the Ratnadārikā sūtra; 60% of it aligns with the 寶女品 (chapter 3, juans 5-6) of T397 with a mean score of 0.94.
+2093	1190	rejected	D2093 is a commentary (Mañjuśrīnāmasaṃgīty-arthālokakara) that quotes the verses; T1190 is the root Nāmasaṃgīti itself, whose Tibetan is D360.
+277	427	approved	T427 (Zhi Qian, 八吉祥神呪經) is the eight Buddhas of the east, taught to Śāriputra, which is the content of D277; D277 also aligns with the parallel versions T428/T430/T431.
+313	77	rejected	T77 is the Lomasakaṅgiya Bhadrakarātrī discourse (MA166 type, Sakka cave, with a full exposition); D313 is a different Mahāyāna rakṣā version (an anonymous bhikṣu at Tapoda, Rājagṛha, a short teaching plus long dhāraṇīs); they share only the verses and formulas.
+337	109	approved	T109 (An Shigao, 轉法輪經) is an early version of the Dharmacakrapravartana sūtra (Vārāṇasī, three turnings), the same discourse as D337; mitra misses An Shigao's style, but D337 aligns with SA379 and T110.
+359a	1794	rejected	T1794 is the Song commentary on the Sūtra in Forty-two Sections (註四十二章經); D359a translates the root sūtra, T784. The 76% Chinese coverage includes aligned glosses.
+3932	410	rejected	D3932 is a short extract (Samādhipratipakṣavyavasthāna) from the Daśacakra-Kṣitigarbha, translated from Chinese, not the whole sūtra; it actually aligns with T411, and the full Tibetan sūtra is D239.
+4020	1604	rejected	T1604 is the Mahāyānasūtrālaṃkāra with Vasubandhu's bhāṣya, corresponding to D4026, while D4020 contains only the kārikās (13%/6% aligned, score 0.54); this is a root vs commentary mismatch.
+4067	1613	rejected	The D4067 colophon names Guṇaprabha (yon tan 'od) as the author of a Pañcaskandha-vivaraṇa, while T1613 is Sthiramati's (安慧) Pañcaskandhaka-vaibhāṣya, whose Tibetan is D4066; the overlap comes from both commenting on the same root text.
+4179	723	rejected	D4179 is the Ṣaḍgatikārikā (it matches T726/T725); T723 分別業報略經 by 大勇 is a distinct, twice-as-long verse treatise on karma, with a Vārāṇasī/four-truths frame, Yama's messengers and rūpa/ārūpya heavens absent from D4179.
+4388	1656	rejected	D4388 is only the 20 praṇidhāna verses taken from the Ratnāvalī (92% of it aligned, but only 4% of T1656); it is an extract, not the Ratnāvalī.
+512	1334	approved	T1334 (Jñānagupta) is the Saptabuddhaka: Ākāśagarbha, the possessed naked bhikṣu on the mountain, the seven Buddhas' spells; the same work as D512 = D270.
+565	1257	rejected	T1257 is a 7-juan Mārīcī compendium; only one maṇḍala/ritual passage of juan 2 parallels D565 (23% of the Tibetan, 4% of the Chinese), so it is not the Māyāmārīcījāta kalparāja.
+597	967	approved	T967 (Buddhapāli) is the Sarvadurgatipariśodhanī Uṣṇīṣavijayā: Supratiṣṭhita devaputra hears a voice foretelling his death, goes to Śakra and then to the Buddha; this is the same narrative, aligned with a score of 0.985.
+66	591	rejected	T591 aligns (93%) only with the last ~40% of D66 (mitra folios 55a-67b out of 36a-67b, the part where Mañjuśrī teaches the merchant-devaputra); it is a partial text, and D66's full parallel is T310(22).
+674	937	approved	T937 (Fatian, 大乘聖無量壽決定光明王如來陀羅尼經) is the Aparimitāyurjñāna sūtra, the same work as D674, which aligns with the other version T936.
+699	1037	approved	T1037 (Amoghavajra) is the Samantabhadra dhāraṇī taught by Avalokiteśvara at Gṛdhrakūṭa with 99 koṭis of bodhisattvas, matching D699's opening; 49%/48% aligned.
+772	1377	approved	T1377 寶帶陀羅尼經 ('belt' = mekhalā) has the same story as D772 Mekhalā-dhāraṇī (Rāhula frightened, Ānanda receives the Mekhalā spell); 43%/64% aligned.
+849	937	approved	D849 is the same text as D674 (Aparimitāyurjñāna), so it matches T937 for the same reasons.
+904	1038	approved	D904 = D699 (Samantabhadra dhāraṇī). T1038 (Zhitong, 清淨觀世音普賢陀羅尼經) has the same Gṛdhrakūṭa setting and Avalokiteśvara's Samantabhadra dhāraṇī, with added ritual instructions; D904 aligns with T1037.
+974	77	rejected	D974 is the same text as D313 (the Mahāyāna rakṣā Bhadrakarātrī with the Tapoda setting and dhāraṇīs); T77 is the distinct Lomasakaṅgiya discourse.

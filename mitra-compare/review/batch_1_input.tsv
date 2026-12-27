@@ -1,0 +1,67 @@
+D_ref	T_ref	D	T	dpart	tpart	type	source	why	csv	csv_note	mitra_status	relation	cov_bo	cov_zh	beads	T_matched_elsewhere	dm_status	dm_sources	dm_note	zh_title
+181	220(11)	D181	T220j			unclear	other	only partial alignment	csv_noted	220(11-15) are 5 different chapters, they're not really one text	weak	shared_passages	0.135	0.196	205					大般若波羅蜜多經
+181	220(12)	D181	T220k			unclear	other	only partial alignment	csv_noted	220(11-15) are 5 different chapters, they're not really one text	partial_mutual_best	partial_overlap	0.147	0.259	260					大般若波羅蜜多經
+181	220(13)	D181	T220l			unclear	other	only partial alignment	csv_noted	220(11-15) are 5 different chapters, they're not really one text	weak	shared_passages	0.029	0.209	42					大般若波羅蜜多經
+181	220(14)	D181	T220m			unclear	other	noted in the BDRC list, nothing confirms it	csv_noted	220(11-15) are 5 different chapters, they're not really one text	absent_unmined	none	0.0	0.0	0					大般若波羅蜜多經
+181	220(15)	D181	T220n			unclear	other	only partial alignment	csv_noted	220(11-15) are 5 different chapters, they're not really one text	partial	partial_overlap	0.084	0.292	158					大般若波羅蜜多經
+528	1029	D528	T1029			unclear	other	Dharmamitra catalogue match only	csv_note_candidate	originally 1353,1352,1355,1029,1354,1351 but ignoring	absent_unmined	none	0.0	0.0	0		same work			佛說安宅陀羅尼呪經
+528	1351	D528	T1351			unclear	other	Dharmamitra catalogue match only	csv_note_candidate	originally 1353,1352,1355,1029,1354,1351 but ignoring	absent_unmined	none	0.0	0.0	0		same work			佛說持句神呪經
+528	1352	D528	T1352			unclear	other	Dharmamitra catalogue match only	csv_note_candidate	originally 1353,1352,1355,1029,1354,1351 but ignoring	absent_unmined	none	0.0	0.0	0		same work			佛說陀隣尼鉢經
+528	1353	D528	T1353			unclear	other	Dharmamitra catalogue match only	csv_note_candidate	originally 1353,1352,1355,1029,1354,1351 but ignoring	absent_unmined	none	0.0	0.0	0		same work			東方最勝燈王陀羅尼經
+528	1354	D528	T1354			unclear	other	Dharmamitra catalogue match only	csv_note_candidate	originally 1353,1352,1355,1029,1354,1351 but ignoring	absent	none	0.0	0.0	0		same work			東方最勝燈王如來經
+2	1422b	D2	T1422b			unclear	dharmamitra_new	mitra aligns them but Dharmamitra keeps them as separate related versions			mitra_equivalent	equivalent	0.614	0.712	251		related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		
+2	1436	D2	T1436			unclear	dharmamitra_new	mitra aligns them but Dharmamitra keeps them as separate related versions			mitra_equivalent	equivalent	0.776	0.787	392		related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		十誦比丘波羅提木叉戒本
+2	1454	D2	T1454			unclear	other	mitra aligns them but Dharmamitra keeps them as separate related versions	csv_imported		confirmed_same	equivalent	0.936	0.979	505	D4	related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus parallel mining; DharmaNexus vetting	curated target of a detached file	根本說一切有部戒經
+2	1460	D2	T1460			unclear	dharmamitra_new	mitra aligns them but Dharmamitra keeps them as separate related versions			mitra_equivalent	equivalent	0.709	0.763	358		related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		解脫戒經
+682	1093	D682	T1093			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	weak	shared_passages	0.208	0.223	67		same work			不空羂索呪經
+682	1094	D682	T1094			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	partial	partial_overlap	0.341	0.308	79		same work			不空羂索神呪心經
+682	1095	D682	T1095			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	partial_mutual_best	partial_overlap	0.45	0.464	128		same work			不空羂索呪心經
+682	1099	D682	T1099			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	partial	partial_overlap	0.39	0.357	82		same work			佛說聖觀自在菩薩不空王祕密心陀羅尼經
+346	128	D346	T128			unclear	dharmamitra_new	Dharmamitra catalogue match only									same work			須摩提女經
+346	129	D346	T129			unclear	dharmamitra_new	Dharmamitra catalogue match only									same work			佛說三摩竭經
+346	130	D346	T130			unclear	dharmamitra_new	Dharmamitra catalogue match only			mitra_shared_passages	shared_passages	0.207	0.134	42		same work			佛說給孤長者女得度因緣經
+516	1356	D516	T1356			unclear	other	Dharmamitra catalogue match only	csv_noted	Dharani	partial	partial_overlap	0.55	0.332	21		same work			佛說華積陀羅尼神呪經
+516	1358	D516	T1358			unclear	other	Dharmamitra catalogue match only	csv_noted	Dharani	absent_unmined	none	0.0	0.0	0		same work			佛說花聚陀羅尼呪經
+516	1359	D516	T1359			unclear	other	Dharmamitra catalogue match only	csv_noted	Dharani	absent_unmined	none	0.0	0.0	0		same work			佛說花積樓閣陀羅尼經
+882	1167	D882	T1167			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	absent_unmined	none	0.0	0.0	0		same work			八大菩薩曼荼羅經
+882	1168	D882	T1168			unclear	dharmamitra_new	Dharmamitra catalogue match only									same work			
+882	1168a	D882	T1168a			unclear	other	mitra aligns them but Dharmamitra keeps them as separate related versions	csv_noted	removing (Dharani)	confirmed_same	equivalent	0.754	0.622	21		related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		
+915	1137	D915	T1137			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	absent_unmined	none	0.0	0.0	0		same work			佛說善法方便陀羅尼經
+915	1138	D915	T1138			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	absent_unmined	none	0.0	0.0	0		same work			
+915	1140	D915	T1140			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	absent_unmined	none	0.0	0.0	0		same work			佛說延壽妙門陀羅尼經
+316	762	D316	T762			unclear	other	noted in the BDRC list, nothing confirms it	csv_noted	125(25),99(403)	absent_unmined	none	0.0	0.0	0					佛說決定義經
+316	763	D316	T763			unclear	other	noted in the BDRC list, nothing confirms it	csv_noted	125(25),99(403)	absent_unmined	none	0.0	0.0	0					佛說法乘義決定經
+3848	1620	D3848	T1620			unclear	other	noted in the BDRC list, nothing confirms it	csv_noted	same oddity?	absent_unmined	none	0.0	0.0	0					解捲論
+3848	1621	D3848	T1621			unclear	other	noted in the BDRC list, nothing confirms it	csv_noted	same oddity?	absent_unmined	none	0.0	0.0	0					掌中論
+44-31	285	D44	T285	31		unclear	other	only partial alignment	csv_imported		weak	shared_passages	0.015	0.231	367					漸備一切智德經
+44-31	286	D44	T286	31		unclear	other	only partial alignment	csv_imported		partial	partial_overlap	0.025	0.326	559					十住經
+506	1005	D506	T1005			unclear	dharmamitra_new	Dharmamitra catalogue match only									same work			
+506	1005a	D506	T1005a			unclear	other	mitra aligns them but Dharmamitra keeps them as separate related versions	csv_imported		confirmed_same	equivalent	0.91	0.647	731		related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus parallel mining		
+594	971	D594	T971			unclear	other	only partial alignment	csv_noted	removing (Dharani)	partial	partial_overlap	0.377	0.527	110		shares passages (parallel mining)	DharmaNexus parallel mining		佛說佛頂尊勝陀羅尼經
+594	978	D594	T978			unclear	other	only partial alignment	csv_noted	removing (Dharani)	partial	partial_overlap	0.417	0.586	105		shares passages (parallel mining)	DharmaNexus parallel mining		佛說一切如來烏瑟膩沙最勝總持經
+897	1058	D897	T1058			unclear	other	mitra aligns them but Dharmamitra only lists shared passages	csv_noted	removing (Dharani)	confirmed_contained	near_equivalent	0.471	0.905	522		shares passages (parallel mining)	DharmaNexus parallel mining		千手千眼觀世音菩薩姥陀羅尼身經
+897	1060	D897	T1060			unclear	other	mitra aligns them but Dharmamitra only lists shared passages	taisho_k_translations		confirmed_contained	near_equivalent	0.356	0.726	299		shares passages (parallel mining)	DharmaNexus parallel mining		千手千眼觀世音菩薩廣大圓滿無礙大悲心陀羅尼經
+1-6	1448	D1	T1448	6		unclear	other	only partial alignment	csv_imported		weak	shared_passages	0.025	0.124	912					根本說一切有部毘奈耶藥事
+1007	1162	D1007	T1162			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	absent_unmined	none	0.0	0.0	0		same work			持世陀羅尼經
+108	1789	D108	T1789			unclear	dharmamitra_new	possibly a commentary embedding the root text			mitra_near_equivalent	near_equivalent	0.929	0.515	2405					楞伽阿跋多羅寶經註解
+169	397(3)	D169	T397		3	unclear	other	only partial alignment	csv_imported		partial	partial_overlap	0.598	0.019	449		shares passages (parallel mining)	BDRC; DharmaNexus parallel mining		大方等大集經
+2093	1190	D2093	T1190			unclear	dharmamitra_new	near-equivalent alignment only, not in either list			mitra_near_equivalent	near_equivalent	0.728	0.482	300					聖妙吉祥真實名經
+277	427	D277	T427			unclear	dharmamitra_new	Dharmamitra catalogue match only									same work			佛說八吉祥神呪經
+313	77	D313	T77			unclear	dharmamitra_new	near-equivalent alignment only, not in either list			mitra_near_equivalent	near_equivalent	0.366	0.651	38					尊上經
+337	109	D337	T109			unclear	other	Dharmamitra catalogue match only	csv_noted	99(379)	absent_unmined	none	0.0	0.0	0		same work			佛說轉法輪經
+359a	1794	D359A	T1794			unclear	dharmamitra_new	mitra aligns them but Dharmamitra keeps them as separate related versions			mitra_equivalent	equivalent	1.0	0.759	250		related version (catalogue says same work; kept separate on checking)	DharmaNexus parallel mining		註四十二章經
+3932	410	D3932	T410			unclear	other	noted in the BDRC list, nothing confirms it	csv_noted	odd, same correspondence as D239...	absent	none	0.0	0.0	0					大方廣十輪經
+4020	1604	D4020	T1604			unclear	other	Dharmamitra keeps them as separate related versions	csv_imported		weak	shared_passages	0.127	0.059	138		related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		大乘莊嚴經論
+4067	1613	D4067	T1613			unclear	dharmamitra_new	near-equivalent alignment only, not in either list			mitra_near_equivalent	near_equivalent	0.463	0.889	415					大乘廣五蘊論
+4179	723	D4179	T723			unclear	other	noted in the BDRC list, nothing confirms it	csv_noted	odd, these are not grouped in the HoboGirin...	absent_unmined	none	0.0	0.0	0					分別業報略經
+4388	1656	D4388	T1656			unclear	other	mitra aligns them but Dharmamitra keeps them as separate related versions	csv_noted	same as D4158, same parallels	confirmed_contained	containment	0.92	0.045	43		related version (catalogue says same work; kept separate on checking)	BDRC; DharmaNexus catalogue (Chinese); DharmaNexus catalogue (Tibetan); DharmaNexus parallel mining		寶行王正論
+512	1334	D512	T1334			unclear	other	Dharmamitra catalogue match only	csv_noted	same as D270 so same parallels	partial	partial_overlap	0.283	0.456	91		same work	BDRC		如來方便善巧呪經
+565	1257	D565	T1257			unclear	other	only partial alignment	csv_noted	removing (Dharani)	weak	shared_passages	0.227	0.037	55					佛說大摩里支菩薩經
+597	967	D597	T967			unclear	other	only partial alignment	csv_noted	removing (Dharani)	partial	partial_overlap	0.301	0.199	53					佛頂尊勝陀羅尼經
+66	591	D66	T591			unclear	dharmamitra_new	mitra aligns them but Dharmamitra only lists shared passages			mitra_near_equivalent	near_equivalent	0.396	0.934	533		shares passages (parallel mining)	DharmaNexus parallel mining		商主天子所問經
+674	937	D674	T937			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	absent_unmined	none	0.0	0.0	0		same work			佛說大乘聖無量壽決定光明王如來陀羅尼經
+699	1037	D699	T1037			unclear	other	only partial alignment	csv_noted	removing (Dharani)	partial	partial_overlap	0.495	0.483	33		shares passages (parallel mining)	DharmaNexus parallel mining		觀自在菩薩說普賢陀羅尼經
+772	1377	D772	T1377			unclear	other	mitra aligns them but Dharmamitra only lists shared passages	csv_noted	removing (Dharani)	confirmed_contained	near_equivalent	0.429	0.641	68		shares passages (parallel mining)	DharmaNexus parallel mining		佛說寶帶陀羅尼經
+849	937	D849	T937			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	absent_unmined	none	0.0	0.0	0		same work			佛說大乘聖無量壽決定光明王如來陀羅尼經
+904	1038	D904	T1038			unclear	other	Dharmamitra catalogue match only	csv_noted	removing (Dharani)	absent_unmined	none	0.0	0.0	0		same work			清淨觀世音普賢陀羅尼經
+974	77	D974	T77			unclear	dharmamitra_new	near-equivalent alignment only, not in either list			mitra_near_equivalent	near_equivalent	0.372	0.659	35					尊上經
